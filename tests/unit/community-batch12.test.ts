@@ -20,6 +20,7 @@ import {
   IUMeanReversionSystem,
   ScalpmapEmaPivotTargets,
   IntradayVsOvernightChangeTracker,
+  MovingVwapKamaCloud,
   FourierSeriesModelOfTheMarket,
   UptrickRsiMaSignals,
   MarketStructureTrend,
@@ -68,6 +69,7 @@ const ports: Array<[string, Port, string, Record<string, number>?, Record<string
   ['iu-mean-reversion-system', IUMeanReversionSystem, 'plot0'],
   ['scalpmap-ema-pivot-targets', ScalpmapEmaPivotTargets, 'plot0'],
   ['intraday-vs-overnight-change-tracker', IntradayVsOvernightChangeTracker, 'plot0'],
+  ['moving-vwap-kama-cloud', MovingVwapKamaCloud, 'plot0'],
   ['fourier-series-model-of-the-market', FourierSeriesModelOfTheMarket, 'plot0'],
   ['uptrick-rsi-ma-buying-selling-signals', UptrickRsiMaSignals, 'plot0'],
   ['market-structure-trend', MarketStructureTrend, 'plot0'],
@@ -104,5 +106,17 @@ describe.each(ports)('%s', (id, port, mainPlot, leftOffsets, rightOffsets) => {
       : (result.plots[mainPlot] as Array<{ value: number }>).map((p) => p.value).filter((v) => !isNaN(v));
     expect(vals.length).toBeGreaterThan(0);
     vals.forEach((v) => expect(isFinite(v)).toBe(true));
+  });
+});
+
+describe('moving-vwap-kama-cloud timeframe limit', () => {
+  it('throws on intraday bars (ta.vwap needs the exchange session there)', () => {
+    const hourly = bars.slice(0, 200).map((b, i) => ({ ...b, time: 1262304000 + i * 3600 }));
+    expect(() => MovingVwapKamaCloud.calculate(hourly, {})).toThrow(/daily and higher timeframes only/);
+  });
+
+  it('accepts weekly bars', () => {
+    const weekly = bars.slice(0, 200).map((b, i) => ({ ...b, time: 1262304000 + i * 7 * 86400 }));
+    expect(() => MovingVwapKamaCloud.calculate(weekly, {})).not.toThrow();
   });
 });
