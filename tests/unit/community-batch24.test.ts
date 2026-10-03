@@ -113,9 +113,10 @@ describe.each(ports)('%s', (id, port, mainPlot, leftOffsets, rightOffsets) => {
 
 
 describe('clustering-volatility Zscore with a changing window', () => {
-  it('throws for Zscore with the auto window on intraday bars (ta.sma / ta.stdev with a series length)', () => {
-    const hourly = bars.slice(0, 600).map((b, i) => ({ ...b, time: 1262304000 + i * 3600 }));
-    expect(() => ClusteringVolatility.calculate(hourly, { clustMethod: 'Zscore', autoWindow: true })).toThrow(/series length/);
+  it('runs Zscore with the auto window on intraday bars (ta.sma / ta.stdev with a series length)', () => {
+    const hourly = bars.slice(0, 600).map((b, i) => ({ ...b, time: 1262304000 + i * 3600 + (i >= 300 ? 7200 : 0) }));
+    const r = ClusteringVolatility.calculate(hourly, { clustMethod: 'Zscore', autoWindow: true });
+    expect(r.plots.plot0.some((p) => Number.isFinite(p.value))).toBe(true);
   });
 
   it('runs Zscore with the auto window on daily bars (window 20 on every bar)', () => {
