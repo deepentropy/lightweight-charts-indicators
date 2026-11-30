@@ -209,4 +209,32 @@ describe('a live render', () => {
     expect(overlays().every((el) => el.removed)).toBe(true);
     expect(observers[0].disconnected).toBe(true);
   });
+
+  it('cuts a table taller than its pane at the pane edges (#42)', () => {
+    vi.stubGlobal('document', {
+      createElement: () => {
+        // every table is 1000 px tall: more than the 400 px pane
+        const el = node({ removed: false, offsetWidth: 200, offsetHeight: 1000, remove: () => { el.removed = true; } });
+        tableElements.push(el);
+        return el;
+      },
+    });
+    const f = fakeChart();
+    const r = new IndicatorRenderer(f.chart);
+    const e = entry('fibonacci-extension-retracement-pivot-points');
+    const result = e.calculate(bars, {}) as { tables: Array<Record<string, unknown>> };
+    result.tables = [{ ...result.tables[0], position: 'top_right' }, { ...result.tables[0], position: 'bottom_left' }];
+    r.render(e, result as never, bars);
+    frames.splice(0).forEach((fr) => fr());
+    const boxes = overlays() as unknown as Array<{ style: Record<string, string> }>;
+    expect(boxes.length).toBe(2);
+    for (const box of boxes) {
+      expect(box.style.cssText).toContain('overflow:hidden');
+      expect(box.style).toMatchObject({ left: '0px', top: '0px', width: '800px', height: '400px', visibility: 'visible' });
+    }
+    // the tables inside their boxes: the top one runs past the bottom edge, the bottom one past the top edge
+    const tables = tableElements.filter((el) => el.className !== 'chart-table-overlay') as unknown as Array<{ style: Record<string, string> }>;
+    const placed = tables.filter((t) => t.style.position === 'absolute').map((t) => [t.style.left, t.style.top]);
+    expect(placed).toEqual([['592px', '8px'], ['8px', '-608px']]);
+  });
 });

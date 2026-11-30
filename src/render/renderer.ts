@@ -1145,7 +1145,7 @@ export class IndicatorRenderer {
       if (getComputedStyle(host).position === 'static') host.style.position = 'relative';
       const el = document.createElement('div');
       el.className = 'chart-table-overlay';
-      el.style.cssText = 'position:absolute;z-index:10;pointer-events:none;visibility:hidden';
+      el.style.cssText = 'position:absolute;z-index:10;pointer-events:none;visibility:hidden;overflow:hidden';
       host.appendChild(el);
       this.tables.push({ table, pane: at, el, key });
       changed = true;
@@ -1188,13 +1188,18 @@ export class IndicatorRenderer {
       const pr = (panes[pane] ?? panes[0])?.getHTMLElement()?.getBoundingClientRect() ?? cr;
       // plotting area of the pane (without the price scales)
       const area = { left: pr.left - cr.left + leftScale, top: pr.top - cr.top, width: pr.width - leftScale - rightScale, height: pr.height };
-      el.replaceChildren(buildTable(table, area));
+      // the overlay is the plotting area and cuts what does not fit: a table taller than its pane never covers the
+      // next one (#42)
+      Object.assign(el.style, { left: `${area.left}px`, top: `${area.top}px`, width: `${Math.max(0, area.width)}px`, height: `${area.height}px` });
+      const t = buildTable(table, area);
+      t.style.position = 'absolute';
+      el.replaceChildren(t);
       const margin = 8;
       const [v, h] = table.position.split('_');
-      const left = h === 'left' ? margin : h === 'right' ? area.width - el.offsetWidth - margin : (area.width - el.offsetWidth) / 2;
-      const top = v === 'top' ? margin : v === 'bottom' ? area.height - el.offsetHeight - margin : (area.height - el.offsetHeight) / 2;
-      el.style.left = `${area.left + left}px`;
-      el.style.top = `${area.top + top}px`;
+      const left = h === 'left' ? margin : h === 'right' ? area.width - t.offsetWidth - margin : (area.width - t.offsetWidth) / 2;
+      const top = v === 'top' ? margin : v === 'bottom' ? area.height - t.offsetHeight - margin : (area.height - t.offsetHeight) / 2;
+      t.style.left = `${left}px`;
+      t.style.top = `${top}px`;
       el.style.visibility = 'visible';
     }
   }
