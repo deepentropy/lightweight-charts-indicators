@@ -2,7 +2,7 @@
  * registerIndicator(): an indicator made with defineIndicator() of oakscriptjs/script in the registry and the loader.
  */
 import { describe, it, expect, afterEach } from 'vitest';
-import { defineIndicator, indicator, input, plot, hline, plotshape, alertcondition, ta, close, color } from 'oakscriptjs/script';
+import { defineIndicator, defineIndicatorFromJson, indicator, input, plot, hline, plotshape, alertcondition, ta, close, color } from 'oakscriptjs/script';
 import type { Bar } from 'oakscriptjs';
 import { indicatorRegistry, registerIndicator, unregisterIndicator } from '../../src/index';
 import { loadIndicator, registerIndicator as registerInLoader } from '../../src/loader';
@@ -78,6 +78,19 @@ describe('registerIndicator', () => {
     expect(next.from).toBe(149);
     expect(next.plots).toEqual(entry.calculate(BARS.slice(0, 151), { length: 10 }).plots);
     expect(() => entry.calculate(BARS, { lenght: 10 })).toThrow('There is no input "lenght". Did you mean "length"?');
+  });
+
+  it('takes an indicator described in JSON', () => {
+    const entry = registerIndicator(defineIndicatorFromJson({
+      title: 'Average cross',
+      inputs: { fast: 9, slow: 21 },
+      values: { fastLine: 'ema(close, fast)', slowLine: 'ema(close, slow)' },
+      plots: [{ title: 'Fast', value: 'fastLine', color: 'teal' }, { title: 'Slow', value: 'slowLine', color: 'orange' }],
+      signals: [{ title: 'Buy', when: 'crossover(fastLine, slowLine)', position: 'below', color: 'green', alert: true }],
+    }, { onWarning: null }), { id: 'rsi-mine' });
+    expect(entry).toMatchObject({ id: 'rsi-mine', overlay: true, category: 'Trend', defaultInputs: { fast: 9, slow: 21 } });
+    expect(entry.alertConditions!.map((a) => a.title)).toEqual(['Buy']);
+    expect(entry.calculate(BARS, { fast: 5 }).markers.length).toBeGreaterThan(0);
   });
 
   it('is found by the loader once registered there', async () => {

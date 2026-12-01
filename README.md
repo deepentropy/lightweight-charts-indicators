@@ -504,7 +504,8 @@ entry.id;                                  // 'my-rsi' (from the title; or { id:
 entry.calculate(bars, { length: 10 });     // a wrong input name or value throws a message that says what to change
 ```
 
-Registering the same id again replaces it (after an edit); `unregisterIndicator(id)` removes it. A worker that uses
+An indicator described in JSON (`defineIndicatorFromJson` of `oakscriptjs/script`, no code: settings, formulas, plots,
+signals) registers the same way. Registering the same id again replaces it (after an edit); `unregisterIndicator(id)` removes it. A worker that uses
 `lightweight-charts-indicators/loader` registers it there too (`registerIndicator` of the loader).
 
 ### Settings dialog
