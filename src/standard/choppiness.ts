@@ -5,6 +5,8 @@
  * High values (>61.8) indicate choppy/ranging markets.
  * Low values (<38.2) indicate trending markets.
  * CI = 100 * log10(sum(ATR, n) / (highest - lowest)) / log10(n)
+ *
+ * Reference: E. W. Dreiss.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type FillConfig, type Bar } from 'oakscriptjs';

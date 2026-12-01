@@ -3,6 +3,8 @@
  *
  * Hand-optimized implementation using oakscriptjs.
  * Momentum oscillator measuring the speed and magnitude of price changes.
+ *
+ * Reference: J. Welles Wilder Jr., New Concepts in Technical Trading Systems (1978).
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type FillConfig, type FillData, type Bar, type SourceType } from 'oakscriptjs';
@@ -32,10 +34,10 @@ export const defaultInputs: RSIInputs = {
 export const inputConfig: InputConfig[] = [
   { id: 'length', type: 'int', title: 'RSI Length', defval: 14, min: 1, group: 'RSI Settings' },
   { id: 'src', type: 'source', title: 'Source', defval: 'close', group: 'RSI Settings' },
-  { id: 'calculateDivergence', type: 'bool', title: 'Calculate Divergence', defval: false, group: 'RSI Settings', tooltip: 'Calculating divergences is needed in order for divergence alerts to fire.', display: 'none' },
+  { id: 'calculateDivergence', type: 'bool', title: 'Calculate Divergence', defval: false, group: 'RSI Settings', tooltip: 'Turn on to find divergences; the divergence alerts need it.', display: 'none' },
   { id: 'maType', type: 'string', title: 'Type', defval: 'SMA', options: ['None', 'SMA', 'SMA + Bollinger Bands', 'EMA', 'SMMA (RMA)', 'WMA', 'VWMA'], group: 'Smoothing', display: 'none' },
   { id: 'maLength', type: 'int', title: 'Length', defval: 14, group: 'Smoothing', display: 'none', active: { input: 'maType', ne: 'None' } },
-  { id: 'bbMult', type: 'float', title: 'BB StdDev', defval: 2.0, min: 0.001, max: 50, group: 'Smoothing', tooltip: 'Only applies when \'SMA + Bollinger Bands\' is selected. Determines the distance between the SMA and the bands.', display: 'none', step: 0.5, active: { input: 'maType', eq: 'SMA + Bollinger Bands' } },
+  { id: 'bbMult', type: 'float', title: 'BB StdDev', defval: 2.0, min: 0.001, max: 50, group: 'Smoothing', tooltip: 'Width of the bands around the SMA, in standard deviations (with \'SMA + Bollinger Bands\' only).', display: 'none', step: 0.5, active: { input: 'maType', eq: 'SMA + Bollinger Bands' } },
 ];
 
 export const plotConfig: PlotConfig[] = [
@@ -80,8 +82,8 @@ export const metadata = {
 
 /** Reference alertconditions (bullCond / bearCond: false while "Calculate Divergence" is off) */
 export const alertConditions: AlertConditionDecl[] = [
-  { id: 'alert0', title: 'Regular Bullish Divergence', message: 'Found a new Regular Bullish Divergence, `Pivot Lookback Right` number of bars to the left of the current bar.' },
-  { id: 'alert1', title: 'Regular Bearish Divergence', message: 'Found a new Regular Bearish Divergence, `Pivot Lookback Right` number of bars to the left of the current bar.' },
+  { id: 'alert0', title: 'Regular Bullish Divergence', message: 'Regular bullish divergence at the pivot `Pivot Lookback Right` bars before this bar.' },
+  { id: 'alert1', title: 'Regular Bearish Divergence', message: 'Regular bearish divergence at the pivot `Pivot Lookback Right` bars before this bar.' },
 ];
 
 type Point = { time: number; value: number; color?: string };

@@ -4,6 +4,8 @@
  * A momentum oscillator based on True Strength Index.
  * SMI = EMA(EMA(pc, longLen), shortLen) / EMA(EMA(|pc|, longLen), shortLen)
  * Signal = EMA(SMI, signalLen)
+ *
+ * Reference: William Blau, Momentum, Direction, and Divergence (1995).
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

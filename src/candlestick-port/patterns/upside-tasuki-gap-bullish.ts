@@ -1,5 +1,7 @@
 /**
  * Port of "Upside Tasuki Gap - Bullish.pine".
+ *
+ * Reference: Steve Nison, Japanese Candlestick Charting Techniques (1991).
  */
 import type { PatternDef } from '../pattern-runner';
 
@@ -11,7 +13,7 @@ export const upsideTasukiGapBullish: PatternDef = {
   candles: 3,
   needsTrend: true,
   tooltip:
-    'Upside Tasuki Gap\nUpside Tasuki Gap is a three-candle pattern found in an uptrend that usually hints at the continuation of the uptrend. The first candle is long and green, followed by a smaller green candle with its opening price that gaps above the body of the previous candle. The third candle is red and it closes inside the gap created by the first two candles, unable to close it fully. The bear’s inability to close the gap hints that the uptrend might continue.',
+    'Upside Tasuki Gap\nContinuation in a rising trend: a green candle, a second green candle that gaps up, then a red candle that opens inside the second body and closes inside the gap without filling it.',
   // if C_LongBody[2] and C_SmallBody[1] and C_UpTrend and C_WhiteBody[2]
   //    and C_BodyLo[1] > C_BodyHi[2] and C_WhiteBody[1] and C_BlackBody
   //    and C_BodyLo >= C_BodyHi[2] and C_BodyLo <= C_BodyLo[1]

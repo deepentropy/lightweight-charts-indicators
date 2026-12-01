@@ -1,5 +1,7 @@
 /**
  * Port of "Engulfing - Bearish.pine".
+ *
+ * Reference: Steve Nison, Japanese Candlestick Charting Techniques (1991).
  */
 import { close, open } from 'oakscriptjs/script';
 import type { PatternDef } from '../pattern-runner';
@@ -12,7 +14,7 @@ export const engulfingBearish: PatternDef = {
   candles: 2,
   needsTrend: true,
   tooltip:
-    'Engulfing\nAt the end of a given uptrend, a reversal pattern will most likely appear. During the first day, this candlestick pattern uses a small body. It is then followed by a day where the candle body fully overtakes the body from the day before it and closes in the trend’s opposite direction. Although similar to the outside reversal chart pattern, it is not essential for this pattern to fully overtake the range (high to low), rather only the open and the close.',
+    'Engulfing\nIn a rising trend, a red candle whose body covers the whole body of the previous green candle. A possible bearish reversal.',
   // C_UpTrend and C_BlackBody and C_LongBody and C_WhiteBody[1] and C_SmallBody[1]
   // and close <= open[1] and open >= close[1] and (close < open[1] or open > close[1])
   detect: (c, t) =>

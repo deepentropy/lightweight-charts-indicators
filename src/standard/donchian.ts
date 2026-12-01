@@ -4,6 +4,8 @@
  * Hand-optimized implementation using oakscriptjs.
  * A trend-following indicator that shows the highest high and lowest low
  * over a specified period, with a midline (basis).
+ *
+ * Reference: Richard Donchian.
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type FillData, type Bar } from 'oakscriptjs';

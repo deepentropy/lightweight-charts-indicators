@@ -3,6 +3,8 @@
  *
  * Price envelope with a moving average basis and upper/lower bands
  * at a fixed percentage distance from the basis.
+ *
+ * Reference: common definition, no single author.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type FillData, type Bar, type SourceType } from 'oakscriptjs';

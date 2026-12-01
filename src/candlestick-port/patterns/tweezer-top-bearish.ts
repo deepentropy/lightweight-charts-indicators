@@ -1,5 +1,7 @@
 /**
  * Port of "Tweezer Top - Bearish.pine".
+ *
+ * Reference: Steve Nison, Japanese Candlestick Charting Techniques (1991).
  */
 import { high, math, Series } from 'oakscriptjs/script';
 import type { PatternDef } from '../pattern-runner';
@@ -12,7 +14,7 @@ export const tweezerTopBearish: PatternDef = {
   candles: 2,
   needsTrend: true,
   tooltip:
-    'Tweezer Top\nTweezer Top is a two-candle pattern that signifies a potential bearish reversal. The pattern is found during an uptrend. The first candle is long and green, the second candle is red, and its high is nearly identical to the high of the previous candle. The virtually identical highs, together with the inverted directions, hint that bears might be taking over the market.',
+    'Tweezer Top\nTwo candles in a rising trend with the same or almost the same high, a green one then a red one. The repeated high suggests resistance: a possible bearish reversal.',
   // if C_UpTrend[1] and (not C_IsDojiBody or (C_HasUpShadow and C_HasDnShadow))
   //    and math.abs(high-high[1]) <= C_BodyAvg*0.05 and C_WhiteBody[1] and C_BlackBody and C_LongBody[1]
   detect: (c, t) =>

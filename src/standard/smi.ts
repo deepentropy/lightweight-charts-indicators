@@ -13,6 +13,8 @@
  * SMI and 0 above 40 (green) and below -40 (red).
  *
  * Based on the standard Stochastic Momentum Index indicator.
+ *
+ * Reference: William Blau (Stochastic Momentum Index).
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type FillConfig, type FillData, type Bar } from 'oakscriptjs';

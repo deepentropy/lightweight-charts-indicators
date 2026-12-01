@@ -3,6 +3,8 @@
  *
  * Identifies the start of a new trend or the continuation of an existing trend.
  * Consists of two oscillators: VI+ (positive) and VI- (negative).
+ *
+ * Reference: Etienne Botes and Douglas Siepman, Technical Analysis of Stocks & Commodities (2010).
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

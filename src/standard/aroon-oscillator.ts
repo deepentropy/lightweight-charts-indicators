@@ -6,6 +6,8 @@
  * at or above zero, red below.
  *
  * Based on the standard "Aroon Oscillator" indicator.
+ *
+ * Reference: Tushar Chande (1995).
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type Bar } from 'oakscriptjs';

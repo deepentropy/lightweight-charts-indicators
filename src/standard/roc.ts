@@ -3,6 +3,8 @@
  *
  * Hand-optimized implementation using oakscriptjs.
  * Measures the percentage change in price over a specified period.
+ *
+ * Reference: common definition, no single author.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type Bar, type SourceType } from 'oakscriptjs';

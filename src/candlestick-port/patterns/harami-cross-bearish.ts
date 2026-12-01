@@ -1,5 +1,7 @@
 /**
  * Port of "Harami Cross - Bearish.pine".
+ *
+ * Reference: Steve Nison, Japanese Candlestick Charting Techniques (1991).
  */
 import { high, low } from 'oakscriptjs/script';
 import type { PatternDef } from '../pattern-runner';
@@ -12,7 +14,7 @@ export const haramiCrossBearish: PatternDef = {
   candles: 2,
   needsTrend: true,
   tooltip:
-    'Harami Cross\nThis candlestick pattern is a variation of the Harami Bearish pattern. It is found during an uptrend. This is a two-day candlestick pattern with a Doji candle that is entirely encompassed within the body that was once a green-bodied candle. The Doji shows that some indecision has entered the minds of sellers, and the pattern hints that the trend might reverse.',
+    'Harami Cross\nA bearish Harami whose second candle is a doji, inside the body of the previous long green candle, in a rising trend.',
   // C_LongBody[1] and C_WhiteBody[1] and C_UpTrend[1] and C_IsDojiBody
   // and high <= C_BodyHi[1] and low >= C_BodyLo[1]
   detect: (c, t) =>

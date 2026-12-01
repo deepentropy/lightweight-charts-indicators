@@ -4,6 +4,8 @@
  * Measures directional consistency using Spearman's rank correlation,
  * scaled to -100 to 100 (ta.rci). Includes SMA smoothing (enabled by default),
  * with Bollinger Bands for 'SMA + Bollinger Bands'.
+ *
+ * Reference: Spearman's rank correlation (statistics).
  */
 
 import { Series, ta, getSourceSeries, type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type FillConfig, type FillData, type Bar, type SourceType } from 'oakscriptjs';
@@ -29,7 +31,7 @@ export const inputConfig: InputConfig[] = [
   { id: 'length', type: 'int', title: 'RCI Length', defval: 10, min: 1 },
   { id: 'maType', type: 'string', title: 'Type', defval: 'SMA', options: ['None', 'SMA', 'SMA + Bollinger Bands', 'EMA', 'SMMA (RMA)', 'WMA', 'VWMA'], group: 'Smoothing', display: 'none' },
   { id: 'maLength', type: 'int', title: 'Length', defval: 14, group: 'Smoothing', display: 'none', active: { input: 'maType', ne: 'None' } },
-  { id: 'bbMult', type: 'float', title: 'BB StdDev', defval: 2.0, min: 0.001, max: 50, step: 0.5, group: 'Smoothing', tooltip: 'Only applies when \'SMA + Bollinger Bands\' is selected. Determines the distance between the SMA and the bands.', display: 'none', active: { input: 'maType', eq: 'SMA + Bollinger Bands' } },
+  { id: 'bbMult', type: 'float', title: 'BB StdDev', defval: 2.0, min: 0.001, max: 50, step: 0.5, group: 'Smoothing', tooltip: 'Width of the bands around the SMA, in standard deviations (with \'SMA + Bollinger Bands\' only).', display: 'none', active: { input: 'maType', eq: 'SMA + Bollinger Bands' } },
 ];
 
 export const plotConfig: PlotConfig[] = [

@@ -21,7 +21,7 @@ export interface PatternDef {
   candles: number;
   /** Whether the original script declares the trend detection input. */
   needsTrend: boolean;
-  /** Original tooltip text of the Pine script. */
+  /** Tooltip: the pattern name, then a short description of the pattern. */
   tooltip: string;
   /** Detection condition: truthy (1) on the last bar of the pattern. */
   detect(c: CandleProps, t: TrendFlags): Series;

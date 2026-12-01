@@ -6,6 +6,8 @@
  * when the median is above the EMA, fuchsia otherwise.
  *
  * Based on the standard "Median" indicator.
+ *
+ * Reference: common definition, no single author.
  */
 
 import { taCore, taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

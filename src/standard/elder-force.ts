@@ -4,6 +4,8 @@
  * Measures the power behind price movements using
  * price change and volume.
  * EFI = EMA(change(close) * volume, length)
+ *
+ * Reference: Alexander Elder, Trading for a Living (1993).
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type Bar } from 'oakscriptjs';

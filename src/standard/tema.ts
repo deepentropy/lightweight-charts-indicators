@@ -3,6 +3,8 @@
  *
  * Hand-optimized implementation using oakscriptjs.
  * Further reduces lag: TEMA = 3*EMA - 3*EMA(EMA) + EMA(EMA(EMA))
+ *
+ * Reference: Patrick Mulloy, Technical Analysis of Stocks & Commodities (1994).
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

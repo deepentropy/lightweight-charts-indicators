@@ -1,5 +1,7 @@
 /**
  * Port of "Morning Star - Bullish.pine".
+ *
+ * Reference: Steve Nison, Japanese Candlestick Charting Techniques (1991).
  */
 import type { PatternDef } from '../pattern-runner';
 
@@ -11,7 +13,7 @@ export const morningStarBullish: PatternDef = {
   candles: 3,
   needsTrend: true,
   tooltip:
-    'Morning Star\nA three-day bullish reversal pattern, which consists of three candlesticks will look something like this: The first being a long-bodied red candle that extends the current downtrend. Next comes a short, middle candle that gaps down on the open. After comes a long-bodied green candle, which gaps up on the open and closes above the midpoint of the body of the first day.',
+    'Morning Star\nThree candles at the bottom of a falling trend: a long red candle, a small body that gaps down, then a long green candle that closes well into the first body.',
   // if C_LongBody[2] and C_SmallBody[1] and C_LongBody
   //   if C_DownTrend and C_BlackBody[2] and C_BodyHi[1] < C_BodyLo[2] and C_WhiteBody
   //      and C_BodyHi >= C_BodyMiddle[2] and C_BodyHi < C_BodyHi[2] and C_BodyHi[1] < C_BodyLo

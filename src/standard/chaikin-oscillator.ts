@@ -6,6 +6,8 @@
  *
  * AD = cumulative sum of: clv * volume
  * where clv = ((close - low) - (high - close)) / (high - low)
+ *
+ * Reference: Marc Chaikin.
  */
 
 import { Series, ta, type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type Bar } from 'oakscriptjs';

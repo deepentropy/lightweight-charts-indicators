@@ -1,5 +1,7 @@
 /**
  * Port of "Tri-Star - Bullish.pine".
+ *
+ * Reference: Steve Nison, Japanese Candlestick Charting Techniques (1991).
  */
 import type { PatternDef } from '../pattern-runner';
 
@@ -11,7 +13,7 @@ export const triStarBullish: PatternDef = {
   candles: 3,
   needsTrend: true,
   tooltip:
-    'Tri-Star\nA bullish TriStar candlestick pattern can form when three doji candlesticks materialize in immediate succession at the tail-end of an extended downtrend. The first doji candle marks indecision between bull and bear. The second doji gaps in the direction of the leading trend. The third changes the attitude of the market once the candlestick opens in the direction opposite to the trend. Each doji candle has a shadow, all comparatively shallow, which signify an interim cutback in volatility.',
+    'Tri-Star\nThree dojis in a row at the bottom of a falling trend, the middle one below the other two. A rare sign of a possible bottom.',
   // C_3DojisBullish = C_Doji[2] and C_Doji[1] and C_Doji
   // C_BodyGapUpBullish = C_BodyHi[1] < C_BodyLo
   // C_BodyGapDnBullish = C_BodyLo[1] > C_BodyHi

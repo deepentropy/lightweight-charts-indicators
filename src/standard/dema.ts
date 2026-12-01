@@ -3,6 +3,8 @@
  *
  * Hand-optimized implementation using oakscriptjs.
  * Reduces lag by applying EMA twice: DEMA = 2*EMA - EMA(EMA)
+ *
+ * Reference: Patrick Mulloy, Technical Analysis of Stocks & Commodities (1994).
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

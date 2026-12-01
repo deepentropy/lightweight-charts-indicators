@@ -7,6 +7,8 @@
  * The moving averages are EMA or SMA.
  *
  * Based on the standard "Volume Oscillator" indicator (Percentage Volume Oscillator).
+ *
+ * Reference: common definition, no single author.
  */
 
 import { Series, ta, type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type Bar } from 'oakscriptjs';

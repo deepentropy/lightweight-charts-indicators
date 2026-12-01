@@ -3,6 +3,8 @@
  *
  * Identifies fractal highs and lows - local peaks and troughs in price action.
  * Handles equal-value ties (up to 4 consecutive) on the historical side.
+ *
+ * Reference: Bill Williams, Trading Chaos (1995).
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

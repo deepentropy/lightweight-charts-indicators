@@ -3,6 +3,8 @@
  *
  * Hand-optimized implementation using oakscriptjs.
  * Measures the strength of buyers vs sellers by comparing close-open to high-low range.
+ *
+ * Reference: Igor Livshin, Technical Analysis of Stocks & Commodities (2001).
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

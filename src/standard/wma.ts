@@ -3,6 +3,8 @@
  *
  * Hand-optimized implementation using oakscriptjs.
  * A moving average that assigns linearly increasing weights to more recent data.
+ *
+ * Reference: common definition, no single author.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

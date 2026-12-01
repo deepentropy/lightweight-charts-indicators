@@ -1,5 +1,7 @@
 /**
  * Port of "Morning Doji Star - Bullish.pine".
+ *
+ * Reference: Steve Nison, Japanese Candlestick Charting Techniques (1991).
  */
 import type { PatternDef } from '../pattern-runner';
 
@@ -11,7 +13,7 @@ export const morningDojiStarBullish: PatternDef = {
   candles: 3,
   needsTrend: true,
   tooltip:
-    'Morning Doji Star\nThis candlestick pattern is a variation of the Morning Star pattern. A three-day bullish reversal pattern, which consists of three candlesticks will look something like this: The first being a long-bodied red candle that extends the current downtrend. Next comes a Doji that gaps down on the open. After that comes a long-bodied green candle, which gaps up on the open and closes above the midpoint of the body of the first day. It is more bullish than the regular morning star pattern because of the existence of the Doji.',
+    'Morning Doji Star\nA Morning Star whose middle candle is a doji: a long red candle, a doji that gaps down, then a long green candle that closes well into the first body.',
   // if C_LongBody[2] and C_IsDojiBody[1] and C_LongBody and C_DownTrend and C_BlackBody[2]
   //   and C_BodyHi[1] < C_BodyLo[2] and C_WhiteBody and C_BodyHi >= C_BodyMiddle[2]
   //   and C_BodyHi < C_BodyHi[2] and C_BodyHi[1] < C_BodyLo

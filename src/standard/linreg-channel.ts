@@ -16,6 +16,8 @@
  * alert conditions of the original are not ported.
  *
  * Based on the standard Linear Regression Channel indicator.
+ *
+ * Reference: common definition, no single author.
  */
 
 import { str, color, type Bar, type IndicatorResult, type InputConfig, type PlotConfig, getSource } from 'oakscriptjs';
@@ -92,9 +94,9 @@ const eq = (a: number, b: number) => Math.abs(a - b) <= 1e-10;
  * bar (its value on a live chart), computed here from the window ending on it.
  */
 export const alertConditions: AlertConditionDecl[] = [
-  { id: 'alert0', title: 'Regression Channel Exited', message: "The price movement has exited Regression Channel's bounds" },
-  { id: 'alert1', title: 'Switched to Uptrend', message: 'The Regression Channel trend switched from Downtrend to Uptrend' },
-  { id: 'alert2', title: 'Switched to Downtrend', message: 'The Regression Channel trend switched from Uptrend to Downtrend' },
+  { id: 'alert0', title: 'Regression Channel Exited', message: "Price left the regression channel" },
+  { id: 'alert1', title: 'Switched to Uptrend', message: 'Regression channel turned up' },
+  { id: 'alert2', title: 'Switched to Downtrend', message: 'Regression channel turned down' },
 ];
 
 export function calculate(

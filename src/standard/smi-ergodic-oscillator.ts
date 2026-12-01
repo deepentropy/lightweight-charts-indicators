@@ -3,6 +3,8 @@
  *
  * The difference between SMI Ergodic and its signal line, displayed as a histogram.
  * Oscillator = SMI - Signal
+ *
+ * Reference: William Blau, Momentum, Direction, and Divergence (1995).
  */
 
 import { Series, ta, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

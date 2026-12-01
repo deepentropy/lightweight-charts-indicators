@@ -16,6 +16,9 @@
  *
  * The original formats prices with format.mintick (syminfo.mintick). The port reads the symbol tick from the optional
  * third argument (see src/chart-context.ts); without it the tick is 0.01 (prices rounded to 2 decimals).
+ *
+ * Reference: common definition, no single author.
+ * Licence: the zigzag follows the ZigZag library, Mozilla Public License 2.0 (https://mozilla.org/MPL/2.0/).
  */
 
 import {

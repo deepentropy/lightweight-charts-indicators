@@ -2,6 +2,8 @@
  * Standard Deviation Indicator
  *
  * Measures volatility by calculating the standard deviation of price.
+ *
+ * Reference: common definition, no single author.
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

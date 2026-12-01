@@ -5,6 +5,8 @@
  * Designed to capture momentum across short, medium, and long-term periods.
  *
  * Based on the standard Ultimate Oscillator indicator.
+ *
+ * Reference: Larry Williams.
  */
 
 import type { Bar, InputConfig, PlotConfig } from 'oakscriptjs';

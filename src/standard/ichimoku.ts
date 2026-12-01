@@ -7,6 +7,8 @@
  * Leading Spans is green when Leading Span A is above Leading Span B, red otherwise.
  *
  * Based on the standard "Ichimoku Cloud" indicator.
+ *
+ * Reference: Goichi Hosoda (Ichimoku Kinko Hyo).
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

@@ -3,6 +3,8 @@
  *
  * Cumulative volume indicator that relates volume to price change:
  * vt = ta.cum(ta.change(close) / close[1] * volume). The first bar has no change, so it is na.
+ *
+ * Reference: common definition, no single author.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

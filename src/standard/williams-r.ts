@@ -4,6 +4,8 @@
  * A momentum indicator showing the level of the close relative to the highest high
  * over a lookback period. Range: -100 to 0.
  * Williams %R = -100 * (highest - close) / (highest - lowest)
+ *
+ * Reference: Larry Williams.
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type FillConfig, type Bar, type SourceType } from 'oakscriptjs';

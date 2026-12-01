@@ -3,6 +3,8 @@
  *
  * Hand-optimized implementation using oakscriptjs.
  * Reduces lag while maintaining smoothness using weighted moving averages.
+ *
+ * Reference: Alan Hull (2005).
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

@@ -7,6 +7,8 @@
  *
  * Based on the standard "Moving Average Convergence Divergence" indicator. Its two alertcondition() calls
  * (histogram sign changes) are not ported.
+ *
+ * Reference: Gerald Appel.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type Bar, type SourceType } from 'oakscriptjs';

@@ -24,6 +24,8 @@
  * - 'Target Currency': "Default" (no conversion) and the currency of the symbol (rate 1) are ported. The original
  *   converts to another currency with daily exchange rates that the port does not have: it throws an Error.
  * - As the original, an Error is thrown when the volume of every bar is 0 or missing.
+ *
+ * Reference: common definition, no single author.
  */
 
 import {
@@ -50,7 +52,7 @@ export const defaultInputs: TwentyFourHourVolumeInputs = {
 export const inputConfig: InputConfig[] = [
   {
     id: 'price', type: 'source', title: 'Price Source', defval: 'close',
-    tooltip: "If the symbol's volume is expressed in base units, it is multiplied by this value to convert it into a price.",
+    tooltip: "Multiplier that turns a volume counted in base units into a value in price units.",
   },
   {
     id: 'currency', type: 'string', title: 'Target Currency', defval: 'Default',
@@ -68,7 +70,7 @@ export const metadata = {
   overlay: false,
 };
 
-const NO_VOLUME_ERROR = "The data vendor doesn't provide volume data for this symbol.";
+const NO_VOLUME_ERROR = "This symbol has no volume data.";
 /** msIn24h = 24 * 60 * 60 * 1000 */
 const MS_IN_24H = 24 * 60 * 60 * 1000;
 

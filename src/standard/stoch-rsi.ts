@@ -3,6 +3,8 @@
  *
  * Applies the Stochastic formula to RSI values.
  * More sensitive than standard RSI.
+ *
+ * Reference: Tushar Chande and Stanley Kroll, The New Technical Trader (1994).
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type FillConfig, type Bar, type SourceType } from 'oakscriptjs';

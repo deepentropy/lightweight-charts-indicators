@@ -4,6 +4,8 @@
  * Long-term momentum indicator calculated as a weighted moving average
  * of the sum of two rate of change periods.
  * Coppock = WMA(ROC(long) + ROC(short), wmaLength)
+ *
+ * Reference: Edwin Coppock, Barron's (1962).
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

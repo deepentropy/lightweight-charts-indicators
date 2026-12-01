@@ -1,5 +1,7 @@
 /**
  * Port of "On Neck - Bearish.pine".
+ *
+ * Reference: Steve Nison, Japanese Candlestick Charting Techniques (1991).
  */
 import { math, Series, close, open, low } from 'oakscriptjs/script';
 import type { PatternDef } from '../pattern-runner';
@@ -12,7 +14,7 @@ export const onNeckBearish: PatternDef = {
   candles: 2,
   needsTrend: true,
   tooltip:
-    "On Neck\nOn Neck is a two-line continuation pattern found in a downtrend. The first candle is long and red, the second candle is short and has a green body. The closing price of the second candle is close or equal to the first candle's low price. The pattern hints at a continuation of a downtrend, and penetrating the low of the green candlestick is sometimes considered a confirmation. ",
+    'On Neck\nContinuation in a falling trend: a long red candle, then a green candle that opens lower and closes near the low of the first one.',
   // if C_DownTrend and C_BlackBody[1] and C_LongBody[1] and C_WhiteBody and open < close[1]
   //   and C_SmallBody and C_Range!=0 and math.abs(close-low[1])<=C_BodyAvg*0.05
   detect: (c, t) =>

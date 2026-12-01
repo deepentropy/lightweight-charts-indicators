@@ -9,6 +9,8 @@
  *
  * Based on the standard Chandelier Exit indicator. The function chandelier of the standard "ta" library is ported in
  * this file.
+ *
+ * Reference: Chuck LeBeau.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

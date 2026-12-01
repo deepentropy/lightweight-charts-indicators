@@ -13,6 +13,8 @@
  * builds the time of the moon phase (timestamp) in the exchange time zone. With the exchange time zone and the
  * session of the symbol in the optional third argument (see src/chart-context.ts) the port does the same. Without
  * them it uses the open time of the bar and UTC.
+ *
+ * Reference: mean synodic month (astronomy).
  */
 
 import { array, time as pineTime, periodClose, type SessionContext, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

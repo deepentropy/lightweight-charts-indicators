@@ -1,5 +1,7 @@
 /**
  * Port of "Kicking - Bearish.pine" (no trend detection input).
+ *
+ * Reference: Steve Nison, Japanese Candlestick Charting Techniques (1991).
  */
 import { high, low } from 'oakscriptjs/script';
 import type { PatternDef } from '../pattern-runner';
@@ -14,7 +16,7 @@ export const kickingBearish: PatternDef = {
   candles: 2,
   needsTrend: false,
   tooltip:
-    'Kicking\nA bearish kicking pattern will occur, subsequently signaling a reversal for a new downtrend. The first day candlestick is a bullish marubozu. The second day gaps down extensively and opens below the opening price of the day before. There is a gap between day one and two’s bearish candlesticks.',
+    'Kicking\nA green marubozu followed by a red marubozu that gaps below it. A sharp change of sentiment: a possible bearish reversal.',
   // C_MarubozuBearishKicking = C_LongBody and C_UpShadow <= C_MarubozuBullishShadowPercent/100*C_Body
   //   and C_DnShadow <= C_MarubozuBullishShadowPercent/100*C_Body
   // C_MarubozuWhiteBearish = C_MarubozuBearishKicking and C_WhiteBody

@@ -1,5 +1,7 @@
 /**
  * Port of "Shooting Star - Bearish.pine".
+ *
+ * Reference: Steve Nison, Japanese Candlestick Charting Techniques (1991).
  */
 import { hl2 } from 'oakscriptjs/script';
 import { C_FACTOR } from '../candle-props';
@@ -13,7 +15,7 @@ export const shootingStarBearish: PatternDef = {
   candles: 1,
   needsTrend: true,
   tooltip:
-    'Shooting Star\nThis single day pattern can appear during an uptrend and opens high, while it closes near its open. It trades much higher as well. It is bearish in nature, but looks like an Inverted Hammer.',
+    'Shooting Star\nIn a rising trend, a small body at the bottom of the range with a long upper shadow and little or no lower shadow. A possible bearish reversal.',
   // if C_SmallBody and C_Body > 0 and C_BodyHi < hl2 and C_UpShadow >= C_Factor * C_Body and not C_HasDnShadow
   //   if C_UpTrend
   detect: (c, t) =>

@@ -7,6 +7,8 @@
  * The moving averages are EMA or SMA (oscillator and signal types chosen separately).
  *
  * Based on the standard "Percentage Price Oscillator" indicator.
+ *
+ * Reference: common definition, no single author.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type Bar, type SourceType } from 'oakscriptjs';

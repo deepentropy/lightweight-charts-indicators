@@ -3,6 +3,8 @@
  *
  * An adaptive moving average that adjusts to market speed: it starts from the EMA of the source and then
  * follows MD = MD[1] + (src - MD[1]) / (length * (src / MD[1])^4).
+ *
+ * Reference: John McGinley.
  */
 
 import { getSourceSeries, ta, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

@@ -10,6 +10,8 @@
  * periods from the UTC calendar and the bars (see src/anchor-period.ts): exact on UTC 24x7 symbols and on symbols
  * whose trading day is inside the UTC day (e.g. US stocks), after the first period of the bars; not on sessions
  * that cross 00:00 UTC.
+ *
+ * Reference: common definition, no single author.
  */
 
 import {

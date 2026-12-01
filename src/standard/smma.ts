@@ -3,6 +3,8 @@
  *
  * Also known as RMA or Wilder's Smoothing.
  * SMMA = (prev_smma * (length - 1) + src) / length
+ *
+ * Reference: J. Welles Wilder Jr., New Concepts in Technical Trading Systems (1978), smoothing of the RSI and ATR.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

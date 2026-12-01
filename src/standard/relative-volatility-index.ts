@@ -5,6 +5,8 @@
  * RVI = upper / (upper + lower) * 100
  * where upper = EMA of stddev when price rises, lower = EMA of stddev when price falls.
  * Includes SMA smoothing (enabled by default). BB bands excluded (display=none).
+ *
+ * Reference: Donald Dorsey, Technical Analysis of Stocks & Commodities (1993).
  */
 
 import { Series, ta, type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type FillConfig, type FillData, type Bar } from 'oakscriptjs';
@@ -30,7 +32,7 @@ export const inputConfig: InputConfig[] = [
   { id: 'offset', type: 'int', title: 'Offset', defval: 0, min: -500, max: 500 },
   { id: 'maType', type: 'string', title: 'Type', defval: 'SMA', options: ['None', 'SMA', 'SMA + Bollinger Bands', 'EMA', 'SMMA (RMA)', 'WMA', 'VWMA'], group: 'Smoothing', display: 'none' },
   { id: 'maLength', type: 'int', title: 'Length', defval: 14, group: 'Smoothing', display: 'none', active: { input: 'maType', ne: 'None' } },
-  { id: 'bbMult', type: 'float', title: 'BB StdDev', defval: 2.0, min: 0.001, max: 50, group: 'Smoothing', tooltip: 'Only applies when \'SMA + Bollinger Bands\' is selected. Determines the distance between the SMA and the bands.', display: 'none', step: 0.5, active: { input: 'maType', eq: 'SMA + Bollinger Bands' } },
+  { id: 'bbMult', type: 'float', title: 'BB StdDev', defval: 2.0, min: 0.001, max: 50, group: 'Smoothing', tooltip: 'Width of the bands around the SMA, in standard deviations (with \'SMA + Bollinger Bands\' only).', display: 'none', step: 0.5, active: { input: 'maType', eq: 'SMA + Bollinger Bands' } },
 ];
 
 export const plotConfig: PlotConfig[] = [

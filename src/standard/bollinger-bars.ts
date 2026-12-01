@@ -8,6 +8,8 @@
  * PineScript reference:
  *   plotcandle(high, high, low, low, "Bollinger Bars Wicks", color=#0D349E, bordercolor=#0D349E, wickcolor=na)
  *   plotcandle(open, high, low, close, "Bollinger Bars Body", color=col, bordercolor=col, wickcolor=na)
+ *
+ * Reference: John Bollinger.
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

@@ -1,5 +1,7 @@
 /**
  * Port of "Evening Doji Star - Bearish.pine".
+ *
+ * Reference: Steve Nison, Japanese Candlestick Charting Techniques (1991).
  */
 import type { PatternDef } from '../pattern-runner';
 
@@ -11,7 +13,7 @@ export const eveningDojiStarBearish: PatternDef = {
   candles: 3,
   needsTrend: true,
   tooltip:
-    'Evening Doji Star\nThis candlestick pattern is a variation of the Evening Star pattern. It is bearish and continues an uptrend with a long-bodied, green candle day. It is then followed by a gap and a Doji candle and concludes with a downward close. The close would be below the first day’s midpoint. It is more bearish than the regular evening star pattern because of the existence of the Doji.',
+    'Evening Doji Star\nAn Evening Star whose middle candle is a doji: a long green candle, a doji that gaps up, then a long red candle that closes well into the first body.',
   // if C_LongBody[2] and C_IsDojiBody[1] and C_LongBody and C_UpTrend and C_WhiteBody[2]
   //    and C_BodyLo[1] > C_BodyHi[2] and C_BlackBody and C_BodyLo <= C_BodyMiddle[2]
   //    and C_BodyLo > C_BodyLo[2] and C_BodyLo[1] > C_BodyHi

@@ -7,6 +7,8 @@
  * (starts at 1000), with an EMA (255) of it as signal line.
  *
  * Based on the standard "Negative Volume Index" indicator.
+ *
+ * Reference: Paul Dysart; Norman Fosback, Stock Market Logic (1976).
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

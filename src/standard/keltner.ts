@@ -4,6 +4,8 @@
  * Hand-optimized implementation using oakscriptjs.
  * Volatility-based envelope set above and below an exponential moving average.
  * Uses ATR (Average True Range) to set channel distance.
+ *
+ * Reference: Chester Keltner, How to Make Money in Commodities (1960).
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type FillData, type Bar, type SourceType } from 'oakscriptjs';

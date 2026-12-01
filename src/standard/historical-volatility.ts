@@ -4,6 +4,8 @@
  * Measures the annualized standard deviation of log returns.
  * HV = 100 * stdev(ln(close/close[1]), length) * sqrt(annual/per), annual = 365,
  * per = 1 on intraday and 1-day bars, 7 on longer bars (taken from the bar interval).
+ *
+ * Reference: common definition, no single author.
  */
 
 import { Series, ta, barInterval, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

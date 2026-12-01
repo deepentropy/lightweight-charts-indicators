@@ -5,6 +5,8 @@
  * Uses the difference between two EMAs of signed volume.
  *
  * Based on the standard Klinger Oscillator indicator.
+ *
+ * Reference: Stephen Klinger.
  */
 
 import { taStep, type Bar, type IndicatorResult, type InputConfig, type PlotConfig } from 'oakscriptjs';

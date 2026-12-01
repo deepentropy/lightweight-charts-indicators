@@ -4,6 +4,8 @@
  * Hand-optimized implementation using oakscriptjs.
  * A trend-following indicator that provides potential entry and exit points.
  * SAR stands for "Stop and Reverse".
+ *
+ * Reference: J. Welles Wilder Jr., New Concepts in Technical Trading Systems (1978).
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

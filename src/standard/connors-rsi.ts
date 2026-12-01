@@ -3,6 +3,8 @@
  *
  * Composite momentum oscillator combining RSI, streak RSI, and percent rank of ROC.
  * CRSI = avg(RSI(close,3), RSI(updown(close),2), percentrank(ROC(close,1),100))
+ *
+ * Reference: Larry Connors.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type FillConfig, type Bar } from 'oakscriptjs';

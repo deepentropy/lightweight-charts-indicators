@@ -1,7 +1,7 @@
 /**
  * Reference regression of the candlestick patterns: every reference run (dataset x input variant) of the 45
  * candlestick scripts must stay equal: detection bars of each alert, the labels the reference keeps (bar, text, style,
- * colour, tooltip), the background colours and the alertcondition titles / messages. From bar 0 on daily datasets,
+ * colour, pattern name of the tooltip: the description that follows is our own wording), the background colours and the alertcondition titles / messages. From bar 0 on daily datasets,
  * from bar 300 on intraday datasets (the reference was computed on hidden earlier bars). Local data (README.md).
  */
 import { describe, it, expect } from 'vitest';
@@ -62,6 +62,9 @@ function rgba(c: string | null | undefined): number[] | null {
   }
   throw new Error(`colour ${c}`);
 }
+/** Pattern name: the first line of a tooltip (the rest is our own description) */
+const tipName = (t: string | null | undefined) => (t == null ? null : t.split('\n')[0]);
+
 function sameColour(a: string | null | undefined, b: string | null | undefined): boolean {
   const x = rgba(a), y = rgba(b);
   if (x === null || y === null) return x === y;
@@ -113,7 +116,7 @@ function checkRun(slug: string, run: Run): string[] {
   tl.forEach((a, j) => {
     const b = pm[j];
     if (!b) return;
-    if (a.bar !== t2i.get(b.time) || a.text !== b.text || a.shape !== b.shape || (a.tooltip ?? null) !== (b.tooltip ?? null)
+    if (a.bar !== t2i.get(b.time) || a.text !== b.text || a.shape !== b.shape || tipName(a.tooltip) !== tipName(b.tooltip)
       || !sameColour(a.color, b.color) || !sameColour(a.textcolor, '#ffffff')) diffs.push(`label ${j} (bar ${a.bar}) differs`);
   });
 

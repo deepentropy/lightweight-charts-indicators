@@ -30,6 +30,8 @@
  * Chart values read: the chart timeframe, the ticker id (host bars), the exchange time zone and session (periods, year of a period), the symbol
  * tick (prices of the labels) and the state of the last bar (the levels are drawn from the first bar when no period
  * starts on the chart).
+ *
+ * Reference: floor-trader pivot formulas (traditional, Fibonacci, Woodie, classic, DeMark, Camarilla).
  */
 
 import {

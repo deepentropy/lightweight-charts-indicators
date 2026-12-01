@@ -1,5 +1,7 @@
 /**
  * Port of "Spinning Top White.pine" (neutral, no trend detection input).
+ *
+ * Reference: Steve Nison, Japanese Candlestick Charting Techniques (1991).
  */
 import type { PatternDef } from '../pattern-runner';
 
@@ -13,7 +15,7 @@ export const spinningTopWhite: PatternDef = {
   candles: 1,
   needsTrend: false,
   tooltip:
-    'Spinning Top White\nWhite spinning tops are candlestick lines that are small, green-bodied, and possess shadows (upper and lower) that end up exceeding the length of candle bodies. They often signal indecision between buyer and seller.',
+    'Spinning Top White\nA small green body with upper and lower shadows longer than the body. Neither buyers nor sellers are in control.',
   // C_IsSpinningTopWhite = C_DnShadow >= C_Range / 100 * C_SpinningTopWhitePercent
   //   and C_UpShadow >= C_Range / 100 * C_SpinningTopWhitePercent and not C_IsDojiBody
   // C_SpinningTopWhite = C_IsSpinningTopWhite and C_WhiteBody

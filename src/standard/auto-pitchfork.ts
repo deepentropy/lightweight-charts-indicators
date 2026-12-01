@@ -16,6 +16,8 @@
  *   to P2 use the median line colour, width and style.
  *
  * Based on the standard Auto Pitchfork indicator.
+ *
+ * Licence: the zigzag follows the ZigZag library, Mozilla Public License 2.0 (https://mozilla.org/MPL/2.0/).
  */
 
 import { barTime, color, type Bar, type IndicatorResult, type InputConfig, type PlotConfig } from 'oakscriptjs';

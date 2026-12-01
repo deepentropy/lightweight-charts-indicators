@@ -3,6 +3,8 @@
  *
  * Measures momentum on both up and down days.
  * Range: -100 to +100
+ *
+ * Reference: Tushar Chande, The New Technical Trader (1994).
  */
 
 import type { IndicatorResult, InputConfig, PlotConfig, HLineConfig, Bar, SourceType } from 'oakscriptjs';

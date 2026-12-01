@@ -10,6 +10,8 @@
  * Drawn with an equality line at 1.
  *
  * Based on the standard Advance/Decline Ratio (Bars) indicator.
+ *
+ * Reference: common definition, no single author.
  */
 
 import { math, type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type Bar } from 'oakscriptjs';

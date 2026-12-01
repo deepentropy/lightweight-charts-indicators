@@ -4,6 +4,8 @@
  * Shows trend direction and strength using +DI, -DI, and ADX lines.
  *
  * Based on the standard DMI indicator.
+ *
+ * Reference: J. Welles Wilder Jr., New Concepts in Technical Trading Systems (1978).
  */
 
 import { taStep, type Bar, type IndicatorResult, type InputConfig, type PlotConfig } from 'oakscriptjs';
@@ -23,7 +25,7 @@ export const defaultInputs: DMIInputs = {
 };
 
 export const inputConfig: InputConfig[] = [
-  { id: 'adxSmoothing', type: 'int', title: 'ADX Smoothing', defval: 14, min: 1, tooltip: 'The time period to be used in calculating the ADX which has a smoothing component.' },
+  { id: 'adxSmoothing', type: 'int', title: 'ADX Smoothing', defval: 14, min: 1, tooltip: 'Smoothing period of the ADX line.' },
   { id: 'diLength', type: 'int', title: 'DI Length', defval: 14, min: 1, tooltip: 'The time period to be used in calculating the DI (Directional Indicator).' },
 ];
 

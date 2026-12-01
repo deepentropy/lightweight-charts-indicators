@@ -3,6 +3,8 @@
  *
  * Measures trend strength regardless of direction.
  * ADX of the Directional Movement Index (ta.dmi): RMA of |+DI - -DI| / (+DI + -DI) * 100.
+ *
+ * Reference: J. Welles Wilder Jr., New Concepts in Technical Trading Systems (1978).
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';
@@ -22,7 +24,7 @@ export const defaultInputs: ADXInputs = {
 };
 
 export const inputConfig: InputConfig[] = [
-  { id: 'adxSmoothing', type: 'int', title: 'ADX Smoothing', defval: 14, tooltip: 'The time period to be used in calculating the ADX which has a smoothing component.' },
+  { id: 'adxSmoothing', type: 'int', title: 'ADX Smoothing', defval: 14, tooltip: 'Smoothing period of the ADX line.' },
   { id: 'diLength', type: 'int', title: 'DI Length', defval: 14, tooltip: 'The time period to be used in calculating the DI (Directional Indicator).' },
 ];
 

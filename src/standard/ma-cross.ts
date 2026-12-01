@@ -3,6 +3,8 @@
  *
  * Shows two moving averages and their crossover signals.
  * Uses SMA by default.
+ *
+ * Reference: common definition, no single author.
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

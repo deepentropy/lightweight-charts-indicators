@@ -5,6 +5,8 @@
  * for both long and short positions.
  *
  * Based on the standard Chande Kroll Stop indicator.
+ *
+ * Reference: Tushar Chande and Stanley Kroll, The New Technical Trader (1994).
  */
 
 import { taStep, type Bar, type IndicatorResult, type InputConfig, type PlotConfig } from 'oakscriptjs';

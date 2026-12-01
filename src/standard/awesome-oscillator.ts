@@ -3,6 +3,8 @@
  *
  * Measures market momentum using the difference between
  * 5-period and 34-period simple moving averages of the median price.
+ *
+ * Reference: Bill Williams, New Trading Dimensions (1998).
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';
@@ -28,8 +30,8 @@ export const metadata = {
 
 /** Reference alertconditions: changeToGreen = ta.crossover(diff, 0), changeToRed = ta.crossunder(diff, 0) */
 export const alertConditions: AlertConditionDecl[] = [
-  { id: 'alert0', title: 'AO color changed to green', message: "Awesome Oscillator's color has changed to green" },
-  { id: 'alert1', title: 'AO color changed to red', message: "Awesome Oscillator's color has changed to red" },
+  { id: 'alert0', title: 'AO color changed to green', message: "Awesome Oscillator turned green" },
+  { id: 'alert1', title: 'AO color changed to red', message: "Awesome Oscillator turned red" },
 ];
 
 type Point = { time: number; value: number; color?: string };

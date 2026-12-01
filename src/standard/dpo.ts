@@ -3,6 +3,8 @@
  *
  * Removes trend from price to identify cycles.
  * DPO = Close - SMA(Close, length)[length/2 + 1]
+ *
+ * Reference: common definition, no single author.
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type Bar } from 'oakscriptjs';

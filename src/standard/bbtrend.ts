@@ -3,6 +3,8 @@
  *
  * Uses the difference between short and long Bollinger Bands
  * to identify trend direction and strength.
+ *
+ * Reference: John Bollinger.
  */
 
 import { taCore, type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type Bar } from 'oakscriptjs';

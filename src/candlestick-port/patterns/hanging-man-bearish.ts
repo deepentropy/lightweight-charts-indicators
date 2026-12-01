@@ -1,5 +1,7 @@
 /**
  * Port of "Hanging Man - Bearish.pine".
+ *
+ * Reference: Steve Nison, Japanese Candlestick Charting Techniques (1991).
  */
 import { hl2 } from 'oakscriptjs/script';
 import { C_FACTOR } from '../candle-props';
@@ -13,7 +15,7 @@ export const hangingManBearish: PatternDef = {
   candles: 1,
   needsTrend: true,
   tooltip:
-    'Hanging Man\nWhen a specified security notably moves lower after the open, but continues to rally to close above the intraday low, a Hanging Man candlestick will form. The candlestick will resemble a square, attached to a long stick-like figure. It is referred to as a Hanging Man if the candlestick forms during an advance.',
+    'Hanging Man\nThe shape of a Hammer (small body at the top of the range, long lower shadow) after a rise. A possible bearish reversal.',
   // if C_SmallBody and C_Body > 0 and C_BodyLo > hl2 and C_DnShadow >= C_Factor * C_Body and not C_HasUpShadow
   //   if C_UpTrend
   detect: (c, t) =>

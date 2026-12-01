@@ -12,6 +12,8 @@
  * - A series without intraday bars (sources that publish one open interest a day, as futures exchanges do) is read
  *   on the daily timeframe on an intraday chart: each intraday bar shows the day's value.
  * - No bars at all (a symbol without open interest, a stock): an error.
+ *
+ * Reference: common definition, no single author.
  */
 
 import { timeframe, type Bar, type IndicatorResult, type InputConfig, type PlotConfig } from 'oakscriptjs';

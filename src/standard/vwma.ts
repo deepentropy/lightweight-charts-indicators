@@ -3,6 +3,8 @@
  *
  * Hand-optimized implementation using oakscriptjs.
  * A moving average weighted by volume.
+ *
+ * Reference: common definition, no single author.
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

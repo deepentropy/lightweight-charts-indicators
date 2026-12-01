@@ -9,6 +9,8 @@
  *
  * Based on the standard Kaufman's Adaptive Moving Average indicator. The functions kama, er and ewma of the standard
  * "ta" library are ported in this file.
+ *
+ * Reference: Perry Kaufman, Smarter Trading (1995).
  */
 
 import { taStep, math, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

@@ -3,6 +3,8 @@
  *
  * Volume-weighted RSI that measures buying and selling pressure.
  * Range: 0 to 100
+ *
+ * Reference: Gene Quong and Avrum Soudack.
  */
 
 import { compare, taStep, type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type FillConfig, type Bar } from 'oakscriptjs';

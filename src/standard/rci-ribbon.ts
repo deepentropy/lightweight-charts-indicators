@@ -6,6 +6,8 @@
  * rank correlation coefficient, scaled to -100 to 100.
  *
  * Based on the standard RCI Ribbon indicator.
+ *
+ * Reference: Spearman's rank correlation (statistics).
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type FillConfig, type Bar, type SourceType } from 'oakscriptjs';

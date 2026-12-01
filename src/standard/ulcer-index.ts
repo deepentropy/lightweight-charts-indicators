@@ -9,6 +9,8 @@
  *   UI        = sqrt( sma(drawdown^2, length) )
  *
  * Based on the standard "Ulcer Index" indicator.
+ *
+ * Reference: Peter Martin and Byron McCann, The Investor's Guide to Fidelity Funds (1989).
  */
 
 import type { IndicatorResult, InputConfig, PlotConfig, HLineConfig, Bar, SourceType } from 'oakscriptjs';

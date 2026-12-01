@@ -3,6 +3,8 @@
  *
  * Measures the strength of buyers (bulls) and sellers (bears)
  * relative to an exponential moving average.
+ *
+ * Reference: Alexander Elder, Trading for a Living (1993), Elder-ray.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type Bar } from 'oakscriptjs';

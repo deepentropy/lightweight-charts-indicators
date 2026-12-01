@@ -1,5 +1,7 @@
 /**
  * Port of "Long Upper Shadow - Bearish.pine" (no trend detection input).
+ *
+ * Reference: Steve Nison, Japanese Candlestick Charting Techniques (1991).
  */
 import type { PatternDef } from '../pattern-runner';
 
@@ -13,7 +15,7 @@ export const longUpperShadowBearish: PatternDef = {
   candles: 1,
   needsTrend: false,
   tooltip:
-    'Long Upper Shadow\nTo indicate buyer domination of the first part of a session, candlesticks will present with long upper shadows, as well as short lower shadows, consequently raising bidding prices.',
+    'Long Upper Shadow\nA candle whose upper shadow is much longer than its body: buyers led early in the session, then sellers took back most of the move. A bearish sign.',
   // C_LongUpperShadowBearish = C_UpShadow > C_Range/100*C_LongShadowPercent
   detect: (c) => c.upShadow.gt(c.range.div(100).mul(C_LONG_SHADOW_PERCENT)),
 };

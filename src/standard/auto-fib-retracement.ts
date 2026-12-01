@@ -20,6 +20,8 @@
  * Alerts (alert() calls, `alertCalls` of the result): on each bar with a last leg, each level switched on that the
  * close crossed since the previous close (the level strictly between the two closes) makes the call
  * "Autofib: <ticker> crossing level <ratio>", once per bar.
+ *
+ * Licence: the zigzag follows the ZigZag library, Mozilla Public License 2.0 (https://mozilla.org/MPL/2.0/).
  */
 
 import {

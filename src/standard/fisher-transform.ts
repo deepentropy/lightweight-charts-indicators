@@ -5,6 +5,8 @@
  * turning points easier to identify.
  *
  * Based on the standard Fisher Transform indicator.
+ *
+ * Reference: John Ehlers, Technical Analysis of Stocks & Commodities (2002).
  */
 
 import { type Bar, type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig } from 'oakscriptjs';

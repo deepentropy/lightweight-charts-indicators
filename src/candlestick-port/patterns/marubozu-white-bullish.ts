@@ -1,5 +1,7 @@
 /**
  * Port of "Marubozu White - Bullish.pine" (no trend detection input).
+ *
+ * Reference: Steve Nison, Japanese Candlestick Charting Techniques (1991).
  */
 import type { PatternDef } from '../pattern-runner';
 
@@ -13,7 +15,7 @@ export const marubozuWhiteBullish: PatternDef = {
   candles: 1,
   needsTrend: false,
   tooltip:
-    'Marubozu White\nA Marubozu White Candle is a candlestick that does not have a shadow that extends from its candle body at either the open or the close. Marubozu is Japanese for “close-cropped” or “close-cut.” Other sources may call it a Bald or Shaven Head Candle.',
+    'Marubozu White\nA long green candle with little or no shadow: it opens at the low and closes at the high. Buyers held control for the whole session.',
   // C_MarubozuWhiteBullish = C_WhiteBody and C_LongBody
   //   and C_UpShadow <= C_MarubozuShadowPercentWhite/100*C_Body
   //   and C_DnShadow <= C_MarubozuShadowPercentWhite/100*C_Body

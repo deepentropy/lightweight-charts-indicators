@@ -3,6 +3,8 @@
  *
  * Hand-optimized implementation using oakscriptjs.
  * Uses a Gaussian distribution to reduce lag while maintaining smoothness.
+ *
+ * Reference: Arnaud Legoux and Dimitrios Kouzis-Loukas (2009).
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

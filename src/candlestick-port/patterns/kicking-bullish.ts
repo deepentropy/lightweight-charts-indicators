@@ -1,5 +1,7 @@
 /**
  * Port of "Kicking - Bullish.pine" (no trend detection input).
+ *
+ * Reference: Steve Nison, Japanese Candlestick Charting Techniques (1991).
  */
 import { high, low } from 'oakscriptjs/script';
 import type { PatternDef } from '../pattern-runner';
@@ -14,7 +16,7 @@ export const kickingBullish: PatternDef = {
   candles: 2,
   needsTrend: false,
   tooltip:
-    'Kicking\nThe first day candlestick is a bearish marubozu candlestick with next to no upper or lower shadow and where the price opens at the day’s high and closes at the day’s low. The second day is a bullish marubozu pattern, with next to no upper or lower shadow and where the price opens at the day’s low and closes at the day’s high. Additionally, the second day gaps up extensively and opens above the opening price of the day before. This gap or window, as the Japanese call it, lies between day one and day two’s bullish candlesticks.',
+    'Kicking\nA red marubozu followed by a green marubozu that gaps above it. A sharp change of sentiment: a possible bullish reversal.',
   // C_Marubozu = C_LongBody and C_UpShadow <= C_MarubozuShadowPercent/100*C_Body
   //   and C_DnShadow <= C_MarubozuShadowPercent/100*C_Body
   // C_MarubozuWhiteBullishKicking = C_Marubozu and C_WhiteBody

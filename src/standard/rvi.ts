@@ -3,6 +3,8 @@
  *
  * Measures the conviction of a recent price action.
  * Based on the relationship between close-open and high-low.
+ *
+ * Reference: John Ehlers (Relative Vigor Index).
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

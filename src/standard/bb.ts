@@ -3,6 +3,8 @@
  *
  * Hand-optimized implementation using oakscriptjs.
  * Volatility bands placed above and below a moving average, using standard deviation.
+ *
+ * Reference: John Bollinger, Bollinger on Bollinger Bands (2001).
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type FillData, type Bar, type SourceType } from 'oakscriptjs';
@@ -42,7 +44,7 @@ export const defaultInputs: BBInputs = {
 export const inputConfig: InputConfig[] = [
   { id: 'length', type: 'int', title: 'Length', defval: 20, min: 1, tooltip: 'The time period to be used in calculating the MA which creates the base for the Upper and Lower Bands.' },
   { id: 'maType', type: 'string', title: 'Basis MA Type', defval: 'SMA', options: ['SMA', 'EMA', 'SMMA (RMA)', 'WMA', 'VWMA'], tooltip: 'Determines the type of Moving Average that is applied to the basis plot line.' },
-  { id: 'src', type: 'source', title: 'Source', defval: 'close', tooltip: 'Determines what data from each bar will be used in calculations.' },
+  { id: 'src', type: 'source', title: 'Source', defval: 'close', tooltip: 'The price of each bar used in the calculation.' },
   { id: 'mult', type: 'float', title: 'StdDev', defval: 2, min: 0.001, max: 50, tooltip: 'The number of Standard Deviations away from the MA that the Upper and Lower Bands should be.' },
   { id: 'offset', type: 'int', title: 'Offset', defval: 0, min: -500, max: 500, tooltip: 'Changing this number will move the Bollinger Bands either Forwards or Backwards relative to the current market.', display: 'none' },
 ];

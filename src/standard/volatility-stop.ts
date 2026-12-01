@@ -11,6 +11,8 @@
  *
  * The stop is drawn as crosses, teal in an uptrend and red in a downtrend.
  * Based on the standard "Volatility Stop" indicator.
+ *
+ * Reference: J. Welles Wilder Jr., New Concepts in Technical Trading Systems (1978), volatility system.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

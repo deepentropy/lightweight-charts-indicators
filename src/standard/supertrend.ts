@@ -10,6 +10,8 @@
  *   bodyMiddle = plot((open + close) / 2, display = display.none)
  *   fill(bodyMiddle, upTrend,   color = color.new(color.green, 90), fillgaps = false)
  *   fill(bodyMiddle, downTrend, color = color.new(color.red,   90), fillgaps = false)
+ *
+ * Reference: Olivier Seban.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type FillData, type Bar } from 'oakscriptjs';
@@ -67,9 +69,9 @@ export const metadata = {
  */
 /** Reference alertconditions on the direction (-1 up, 1 down) */
 export const alertConditions: AlertConditionDecl[] = [
-  { id: 'alert0', title: 'Downtrend to Uptrend', message: 'The Supertrend value switched from Downtrend to Uptrend ' },
-  { id: 'alert1', title: 'Uptrend to Downtrend', message: 'The Supertrend value switched from Uptrend to Downtrend' },
-  { id: 'alert2', title: 'Trend Change', message: 'The Supertrend value switched from Uptrend to Downtrend or vice versa' },
+  { id: 'alert0', title: 'Downtrend to Uptrend', message: 'Supertrend turned up' },
+  { id: 'alert1', title: 'Uptrend to Downtrend', message: 'Supertrend turned down' },
+  { id: 'alert2', title: 'Trend Change', message: 'Supertrend changed direction' },
 ];
 
 type Point = { time: number; value: number };

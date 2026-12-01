@@ -4,6 +4,8 @@
  * Hand-optimized implementation using oakscriptjs.
  * Measures the variation of a security's price from its statistical mean.
  * High values show the price is unusually high compared to average, low values show it's unusually low.
+ *
+ * Reference: Donald Lambert, Commodities magazine (1980).
  */
 
 import { taStep, taCore, compare, type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type FillConfig, type FillData, type Bar, type SourceType } from 'oakscriptjs';
@@ -31,7 +33,7 @@ export const inputConfig: InputConfig[] = [
   { id: 'src', type: 'source', title: 'Source', defval: 'hlc3' },
   { id: 'maType', type: 'string', title: 'Type', defval: 'SMA', options: ['None', 'SMA', 'SMA + Bollinger Bands', 'EMA', 'SMMA (RMA)', 'WMA', 'VWMA'], group: 'Smoothing', display: 'none' },
   { id: 'maLength', type: 'int', title: 'Length', defval: 14, group: 'Smoothing', display: 'none', active: { input: 'maType', ne: 'None' } },
-  { id: 'bbMult', type: 'float', title: 'BB StdDev', defval: 2.0, min: 0.001, max: 50, group: 'Smoothing', tooltip: 'Only applies when \'SMA + Bollinger Bands\' is selected. Determines the distance between the SMA and the bands.', display: 'none', step: 0.5, active: { input: 'maType', eq: 'SMA + Bollinger Bands' } },
+  { id: 'bbMult', type: 'float', title: 'BB StdDev', defval: 2.0, min: 0.001, max: 50, group: 'Smoothing', tooltip: 'Width of the bands around the SMA, in standard deviations (with \'SMA + Bollinger Bands\' only).', display: 'none', step: 0.5, active: { input: 'maType', eq: 'SMA + Bollinger Bands' } },
 ];
 
 export const plotConfig: PlotConfig[] = [

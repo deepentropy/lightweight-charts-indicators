@@ -12,6 +12,8 @@
  *
  * Based on the standard Price Momentum Oscillator indicator. The functions pmo, ema2 and ewma of the standard "ta"
  * library are ported in this file.
+ *
+ * Reference: Carl Swenlin.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type Bar, type SourceType } from 'oakscriptjs';

@@ -1,5 +1,7 @@
 /**
  * Port of "Falling Three Methods - Bearish.pine".
+ *
+ * Reference: Steve Nison, Japanese Candlestick Charting Techniques (1991).
  */
 import { close, open, high, low } from 'oakscriptjs/script';
 import type { PatternDef } from '../pattern-runner';
@@ -12,7 +14,7 @@ export const fallingThreeMethodsBearish: PatternDef = {
   candles: 5,
   needsTrend: true,
   tooltip:
-    'Falling Three Methods\nFalling Three Methods is a five-candle bearish pattern that signifies a continuation of an existing downtrend. The first candle is long and red, followed by three short green candles with bodies inside the range of the first candle. The last candle is also red and long and it closes below the close of the first candle. This decisive fifth strongly bearish candle hints that bulls could not reverse the prior downtrend and that bears have regained control of the market.',
+    'Falling Three Methods\nFive candles that continue a fall: a long red candle, three small candles drifting up inside its range, then a long red candle that closes below the first close.',
   // C_DownTrend[4] and (C_LongBody[4] and C_BlackBody[4])
   // and (C_SmallBody[3] and C_WhiteBody[3] and open[3]>low[4] and close[3]<high[4])
   // and (C_SmallBody[2] and C_WhiteBody[2] and open[2]>low[4] and close[2]<high[4])

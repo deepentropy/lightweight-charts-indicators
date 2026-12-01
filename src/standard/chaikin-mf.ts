@@ -4,6 +4,8 @@
  * Measures the amount of Money Flow Volume over a specific period.
  * CMF = Sum(Money Flow Volume, n) / Sum(Volume, n)
  * where Money Flow Volume = ((Close - Low) - (High - Close)) / (High - Low) * Volume
+ *
+ * Reference: Marc Chaikin.
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type Bar } from 'oakscriptjs';

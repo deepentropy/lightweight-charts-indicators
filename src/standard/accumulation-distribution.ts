@@ -9,6 +9,8 @@
  * is provided by the data vendor."; the port throws the same message.
  *
  * Based on the standard Accumulation/Distribution indicator.
+ *
+ * Reference: Marc Chaikin (accumulation/distribution line).
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';
@@ -65,7 +67,7 @@ function study(): BarStudy<AdRun, IndicatorResult> {
     result(s, bars) {
       // runtime error on the last bar when cumVol is 0
       if (bars.length > 0 && eq(s.vars.cumVol, 0)) {
-        throw new Error('No volume is provided by the data vendor.');
+        throw new Error('This symbol has no volume data.');
       }
       return {
         metadata: { title: metadata.title, shorttitle: metadata.shortTitle, overlay: metadata.overlay },

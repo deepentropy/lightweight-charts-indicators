@@ -26,6 +26,8 @@
  * the VWAP and bands are na on every bar, as the original gives on a symbol without these events.
  *
  * Based on the standard "Volume Weighted Average Price" indicator.
+ *
+ * Reference: common definition, no single author.
  */
 
 import { barInterval, barTime, chartSessions, periodTime, time as pineTime, timeframe as pineTimeframe, type SessionContext, type FillData, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';
@@ -68,7 +70,7 @@ export const defaultInputs: VWAPInputs = {
   bandMult3: 3.0,
 };
 
-const CALC_MODE_TOOLTIP = "Determines the units used to calculate the distance of the bands. When 'Percentage' is selected, a multiplier of 1 means 1%.";
+const CALC_MODE_TOOLTIP = "Unit of the band distance: standard deviations, or percent of the VWAP with 'Percentage' (a multiplier of 1 = 1%).";
 
 export const inputConfig: InputConfig[] = [
   { id: 'hideOnDWM', type: 'bool', title: 'Hide VWAP on 1D or Above', defval: false, group: 'VWAP Settings', display: 'none' },

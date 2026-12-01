@@ -18,6 +18,8 @@
  * The design (plot colour, zero line) is the one of the standard indicator.
  *
  * Based on the standard Net Volume indicator.
+ *
+ * Reference: common definition, no single author.
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type Bar } from 'oakscriptjs';

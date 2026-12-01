@@ -4,6 +4,8 @@
  * Relates price change to volume, showing how easily price moves.
  * EOM = SMA((high + low)/2 - (prev_high + prev_low)/2) * (high - low) / volume, length)
  * The divisor is used to normalize the volume.
+ *
+ * Reference: Richard W. Arms Jr..
  */
 
 import { Series, ta, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

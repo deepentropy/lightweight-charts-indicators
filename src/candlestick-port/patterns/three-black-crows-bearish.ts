@@ -1,5 +1,7 @@
 /**
  * Port of "Three Black Crows - Bearish.pine" (no trend detection input).
+ *
+ * Reference: Steve Nison, Japanese Candlestick Charting Techniques (1991).
  */
 import { close, open } from 'oakscriptjs/script';
 import type { PatternDef } from '../pattern-runner';
@@ -14,7 +16,7 @@ export const threeBlackCrowsBearish: PatternDef = {
   candles: 3,
   needsTrend: false,
   tooltip:
-    'Three Black Crows\nThis is a bearish reversal pattern that consists of three long, red-bodied candles in immediate succession. For each of these candles, each day opens within the body of the day before and closes either at or near its low.',
+    'Three Black Crows\nAfter a rise, three long red candles in a row, each opening inside the previous body and closing near its low. A possible bearish reversal.',
   // C_3BCrw_HaveNotDnShadow = C_Range * C_3BCrw_ShadowPercent / 100 > C_DnShadow
   // if C_LongBody and C_LongBody[1] and C_LongBody[2]
   //   if C_BlackBody and C_BlackBody[1] and C_BlackBody[2]

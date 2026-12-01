@@ -4,6 +4,8 @@
  * Two CCIs of the close: CCI Turbo (length 6) and CCI 14 (length 14).
  * CCI 14 is also drawn as a histogram: teal when the last 5 CCI 14 values (bars 1 to 5 back) are all above 0,
  * red when they are all below 0, otherwise teal when CCI 14 is below 0 and red when not.
+ *
+ * Reference: Ken Wood (Woodie), on Donald Lambert's CCI.
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type FillConfig, type Bar } from 'oakscriptjs';

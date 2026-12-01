@@ -5,6 +5,8 @@
  * - Jaw (Blue): 13-period SMMA, shifted 8 bars
  * - Teeth (Red): 8-period SMMA, shifted 5 bars
  * - Lips (Green): 5-period SMMA, shifted 3 bars
+ *
+ * Reference: Bill Williams, Trading Chaos (1995).
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

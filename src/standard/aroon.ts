@@ -5,6 +5,8 @@
  * how long since the highest high and lowest low within the period.
  * Aroon Up = 100 * (length - bars since highest high) / length
  * Aroon Down = 100 * (length - bars since lowest low) / length
+ *
+ * Reference: Tushar Chande (1995).
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

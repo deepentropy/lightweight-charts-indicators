@@ -11,6 +11,8 @@
  *   weight:  1   2   3   4 |  1   2   3   4 |   1   2   3   4
  *
  * Based on the standard "Pring's Special K" indicator.
+ *
+ * Reference: Martin Pring.
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type Bar } from 'oakscriptjs';

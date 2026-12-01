@@ -11,6 +11,8 @@
  * - patterns are evaluated and labelled in the composite's order;
  * - a bearish Kicking label also draws a neutral "Collection" label below the bar
  *   (the Pine source creates it inside the Kicking - Bearish block).
+ *
+ * Reference: Steve Nison, Japanese Candlestick Charting Techniques (1991).
  */
 import { indicator, alertcondition, plotshape, input, color } from 'oakscriptjs/script';
 import { candleProps, trendInputs } from './candle-props';

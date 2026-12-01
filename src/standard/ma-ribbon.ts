@@ -4,6 +4,8 @@
  * Hand-optimized implementation using oakscriptjs.
  * Displays up to 4 moving averages to visualize trend direction and momentum.
  * Based on the standard MA Ribbon indicator.
+ *
+ * Reference: common definition, no single author.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

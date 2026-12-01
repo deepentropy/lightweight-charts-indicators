@@ -4,6 +4,8 @@
  * Shows where price is relative to the Bollinger Bands.
  * %B = (Price - Lower Band) / (Upper Band - Lower Band)
  * Values above 1 = price above upper band, below 0 = price below lower band
+ *
+ * Reference: John Bollinger, Bollinger on Bollinger Bands (2001).
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type FillConfig, type Bar, type SourceType } from 'oakscriptjs';
@@ -27,7 +29,7 @@ export const defaultInputs: BBPercentBInputs = {
 
 export const inputConfig: InputConfig[] = [
   { id: 'length', type: 'int', title: 'Length', defval: 20, min: 1, tooltip: 'The time period to be used in calculating the SMA which creates the base for the Upper and Lower Bands' },
-  { id: 'src', type: 'source', title: 'Source', defval: 'close', tooltip: 'Determines what data from each bar will be used in calculations.' },
+  { id: 'src', type: 'source', title: 'Source', defval: 'close', tooltip: 'The price of each bar used in the calculation.' },
   { id: 'mult', type: 'float', title: 'StdDev', defval: 2, min: 0.001, max: 50, tooltip: 'The number of Standard Deviations away from the SMA that the Upper and Lower Bands should be.' },
 ];
 

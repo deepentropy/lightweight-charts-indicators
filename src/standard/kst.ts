@@ -3,6 +3,8 @@
  *
  * Momentum oscillator based on rate of change for four different timeframes,
  * smoothed by SMAs. Signal line is SMA of KST.
+ *
+ * Reference: Martin Pring.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type Bar } from 'oakscriptjs';

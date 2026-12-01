@@ -286,10 +286,10 @@ export function calculate(bars: Bar[], inputs: Partial<RsiDivergenceIndicatorInp
 
 /** Reference alertconditions */
 export const alertConditions: AlertConditionDecl[] = [
-  { id: 'alert0', title: 'Regular Bullish Divergence', message: 'Found a new Regular Bullish Divergence, `Pivot Lookback Right` number of bars to the left of the current bar' },
-  { id: 'alert1', title: 'Hidden Bullish Divergence', message: 'Found a new Hidden Bullish Divergence, `Pivot Lookback Right` number of bars to the left of the current bar' },
-  { id: 'alert2', title: 'Regular Bearish Divergence', message: 'Found a new Regular Bearish Divergence, `Pivot Lookback Right` number of bars to the left of the current bar' },
-  { id: 'alert3', title: 'Hidden Bearish Divergence', message: 'Found a new Hidden Bearish Divergence, `Pivot Lookback Right` number of bars to the left of the current bar' },
+  { id: 'alert0', title: 'Regular Bullish Divergence', message: 'Regular bullish divergence at the pivot `Pivot Lookback Right` bars before this bar' },
+  { id: 'alert1', title: 'Hidden Bullish Divergence', message: 'Hidden bullish divergence at the pivot `Pivot Lookback Right` bars before this bar' },
+  { id: 'alert2', title: 'Regular Bearish Divergence', message: 'Regular bearish divergence at the pivot `Pivot Lookback Right` bars before this bar' },
+  { id: 'alert3', title: 'Hidden Bearish Divergence', message: 'Hidden bearish divergence at the pivot `Pivot Lookback Right` bars before this bar' },
 ];
 
 /** Reference outputs: the RSI, then each divergence line followed by its label. */

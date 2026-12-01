@@ -12,6 +12,8 @@
  * lookahead, no gaps; repeated on chart bars where the other symbol has no bar). The close times and trading days
  * come from the time zone and session of both symbols (`chart` and `chart.symbolInfo(symbol)`); without them the
  * UTC rule of the library is used.
+ *
+ * Reference: Pearson's correlation coefficient (statistics).
  */
 
 import { ta, Series, type Bar, type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type SourceType, getSource } from 'oakscriptjs';

@@ -3,6 +3,8 @@
  *
  * A momentum oscillator that uses double-smoothed price changes.
  * TSI = 100 * (double_smooth(pc) / double_smooth(|pc|))
+ *
+ * Reference: William Blau, Momentum, Direction, and Divergence (1995).
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type Bar } from 'oakscriptjs';
