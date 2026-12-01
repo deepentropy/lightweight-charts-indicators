@@ -12,6 +12,7 @@ import type { Bar } from 'oakscriptjs';
 import type { IndicatorRun } from './live-run';
 import { INDICATOR_MODULES } from './indicator-modules';
 import { withStampedIds } from './style-apply';
+import { customEntry, customIndicators, type IndicatorDefinitionLike, type RegisterIndicatorOptions } from './custom-indicators';
 
 export { setPackedSeries } from './packed-series';
 
@@ -25,7 +26,19 @@ type StudyModule = { calculate: LoadedIndicator['calculate']; createRun?: Loaded
 
 const loaded = new Map<string, Promise<LoadedIndicator | null>>();
 
+/**
+ * Adds an indicator made with `defineIndicator()` of `oakscriptjs/script` to what `loadIndicator` finds (the registry's
+ * `registerIndicator`, for a worker that calculates with the loader). The same id again replaces it.
+ */
+export function registerIndicator(definition: IndicatorDefinitionLike, options: RegisterIndicatorOptions = {}): void {
+  const entry = customEntry(definition, options);
+  customIndicators.set(entry.id, entry);
+  loaded.delete(entry.id);
+}
+
 async function load(id: string): Promise<LoadedIndicator | null> {
+  const custom = customIndicators.get(id);
+  if (custom) return { id, calculate: custom.calculate, ...(custom.createRun ? { createRun: custom.createRun } : {}) };
   const own = INDICATOR_MODULES[id];
   let m: StudyModule | undefined;
   if (own) m = (await own()) as StudyModule;

@@ -482,6 +482,31 @@ const result = sma?.calculate(bars, sma.defaultInputs);
 const oscillators = indicatorRegistry.filter(i => i.category === 'Oscillators');
 ```
 
+### Your own indicators
+
+Write an indicator as a script with `defineIndicator` of `oakscriptjs/script` (see its pages "Your first indicator in
+5 minutes" and "Recipes") and add it to the registry: it is listed, calculated and drawn like the built-in ones
+(group `custom`).
+
+```typescript
+import { defineIndicator, indicator, input, plot, hline, ta, close, color } from 'oakscriptjs/script';
+import { registerIndicator } from 'lightweight-charts-indicators';
+
+const entry = registerIndicator(defineIndicator(() => {
+  indicator('My RSI');
+  const length = input.int(14, 'Length', { minval: 1 });
+  plot(ta.rsi(close, length), 'RSI', { color: color.purple });
+  hline(70, 'Overbought');
+  hline(30, 'Oversold');
+}), { category: 'Oscillators' });
+
+entry.id;                                  // 'my-rsi' (from the title; or { id: '...' })
+entry.calculate(bars, { length: 10 });     // a wrong input name or value throws a message that says what to change
+```
+
+Registering the same id again replaces it (after an edit); `unregisterIndicator(id)` removes it. A worker that uses
+`lightweight-charts-indicators/loader` registers it there too (`registerIndicator` of the loader).
+
 ### Settings dialog
 
 Each registry entry gives its inputs in `inputConfig`, in the order, with the titles, limits and layout of the

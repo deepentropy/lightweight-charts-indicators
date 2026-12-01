@@ -7,6 +7,7 @@
  * library for better performance and more idiomatic TypeScript code.
  */
 
+import { customEntry, customIndicators, type IndicatorDefinitionLike, type RegisterIndicatorOptions } from './custom-indicators';
 import type { Bar, InputConfig, PlotConfig, HLineConfig, FillConfig, ArrowConfig, ShapeConfig, BarColorConfig } from 'oakscriptjs';
 import type { PlotCandleDecl } from './style-apply';
 import type { StudyDrawingKind } from './style-outputs';
@@ -7629,7 +7630,8 @@ export type IndicatorCategory =
  */
 export interface IndicatorRegistryEntry {
   id: string;
-  group: 'standard' | 'community' | 'candlestick';
+  /** 'custom': an indicator added with registerIndicator() */
+  group: 'standard' | 'community' | 'candlestick' | 'custom';
   name: string;
   shortName: string;
   description?: string;
@@ -34222,6 +34224,46 @@ const registryPart12: IndicatorRegistryEntry[] = [
 ];
 
 export const indicatorRegistry: IndicatorRegistryEntry[] = [...registryPart1, ...registryPart11, ...registryPart2, ...registryPart3, ...registryPart4, ...registryPart5, ...registryPart6, ...registryPart7, ...registryPart8, ...registryPart9, ...registryPart10, ...registryPart12].map(withReferenceNames).map(withValueFormat).map(withStyleOutputs).map(withAlertConditions);
+
+// Your own indicators (an indicator made with defineIndicator() of oakscriptjs/script)
+export { type IndicatorDefinitionLike, type RegisterIndicatorOptions } from './custom-indicators';
+
+/**
+ * Adds an indicator made with `defineIndicator()` of `oakscriptjs/script` to `indicatorRegistry` (group `custom`), so a
+ * host lists, calculates and draws it like the built-in ones. Registering the same id again replaces the previous
+ * version (after an edit); the id of a built-in indicator throws. Returns the registry entry.
+ *
+ * ```ts
+ * import { defineIndicator, indicator, input, plot, ta, close } from 'oakscriptjs/script';
+ * registerIndicator(defineIndicator(() => {
+ *   indicator('My RSI');
+ *   plot(ta.rsi(close, input.int(14, 'Length', { minval: 1 })), 'RSI');
+ * }), { category: 'Oscillators' });
+ * ```
+ *
+ * A worker that calculates with `lightweight-charts-indicators/loader` registers it there too (`registerIndicator` of
+ * the loader).
+ */
+export function registerIndicator(definition: IndicatorDefinitionLike, options: RegisterIndicatorOptions = {}): IndicatorRegistryEntry {
+  const entry = customEntry(definition, options);
+  const at = indicatorRegistry.findIndex((e) => e.id === entry.id);
+  if (at >= 0 && indicatorRegistry[at]!.group !== 'custom') {
+    throw new Error(`registerIndicator(): "${entry.id}" is the id of a built-in indicator; give another one, e.g. registerIndicator(definition, { id: 'my-${entry.id}' }).`);
+  }
+  if (at >= 0) indicatorRegistry[at] = entry;
+  else indicatorRegistry.push(entry);
+  customIndicators.set(entry.id, entry);
+  return entry;
+}
+
+/** Removes an indicator added with {@link registerIndicator}; false when there is none with this id. */
+export function unregisterIndicator(id: string): boolean {
+  const at = indicatorRegistry.findIndex((e) => e.id === id && e.group === 'custom');
+  if (at < 0) return false;
+  indicatorRegistry.splice(at, 1);
+  customIndicators.delete(id);
+  return true;
+}
 
 // Chart context (third argument of calculate)
 export type { ChartContext, VisibleRange, SymbolRequest, SymbolInfo } from './chart-context';

@@ -55,6 +55,10 @@ A whole app consuming the library (lazy import, one layer per study, error handl
 
 ## Add an indicator
 
+A user's own indicator (not part of the package): write it with `defineIndicator()` of `oakscriptjs/script` and add it
+at run time with `registerIndicator(definition, { id?, category? })` (group `custom`; the same id replaces it,
+`unregisterIndicator(id)` removes it). The steps below are for indicators of the package.
+
 Read [adding an indicator](references/adding-an-indicator.md) before you start, and copy the closest example:
 
 | Example | Shows |
