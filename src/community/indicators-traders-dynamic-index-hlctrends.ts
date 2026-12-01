@@ -7,7 +7,7 @@
  * between the upper and the middle band, green fill between the middle and the lower band.
  *
  * Reference: "Indicators: Traders Dynamic Index, HLCTrends and Trix Ribbon" by LazyBear
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import {

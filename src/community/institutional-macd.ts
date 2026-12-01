@@ -8,7 +8,7 @@
  * threshold, crossing over 0 and crossing under 0.
  *
  * Reference: "Institutional MACD (Z-Score Edition) [VolumeVigilante]" by VolumeVigilante
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: © VolumeVigilante | Trade Smart. Trade Vigilantly.
  */
 

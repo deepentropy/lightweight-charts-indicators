@@ -10,7 +10,7 @@
  * band crosses over the source, Sell when the upper band crosses under it.
  *
  * Reference: "LGMM (flat buffers) — multivariate poly + latent states" by vsov
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, array, color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

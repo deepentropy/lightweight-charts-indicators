@@ -5,7 +5,7 @@
  * A green circle below the bar marks a crossover of EMA 12 above EMA 26, a red circle above the bar a crossunder.
  *
  * Reference: "12/26 EMA Inflection Zones by Korax" by Korax
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

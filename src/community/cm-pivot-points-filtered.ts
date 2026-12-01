@@ -23,7 +23,7 @@
  * is the chart timeframe; without it the chart timeframe is read from the bar spacing.
  *
  * Reference: "CM_Pivot Points_M-W-D-4H-1H_Filtered" by ChrisMoody
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import {

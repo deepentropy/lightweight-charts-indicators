@@ -37,7 +37,7 @@
  *   "W" / "M" for one day / week / month; chart context `timeframe`, else from the bar spacing).
  *
  * Reference: "Bjorgum SuperScript" by Bjorgum
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { ta, Series, getSourceSeries, color, str, array, heikinAshi, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

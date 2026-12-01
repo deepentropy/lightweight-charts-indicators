@@ -8,7 +8,7 @@
  * average, as the original does.
  *
  * Reference: "Madrid MA Ribbon Bar v2" by Madrid
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, color, type Bar, type IndicatorResult, type InputConfig, type PlotConfig } from 'oakscriptjs';

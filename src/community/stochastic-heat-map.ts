@@ -6,6 +6,7 @@
  * Heat map coloring based on average stochastic value.
  *
  * Reference: "Stochastic Heat Map" by Violent
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

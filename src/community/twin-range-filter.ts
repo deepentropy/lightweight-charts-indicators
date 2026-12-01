@@ -11,6 +11,7 @@
  * As the original, only the two labels are drawn (no filter line, fills or bar colours).
  *
  * Reference: "Twin Range Filter" by colinmck
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { taCore, taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

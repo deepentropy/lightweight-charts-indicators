@@ -18,7 +18,7 @@
  * `timeframe`, when given, is the chart timeframe; without it the chart timeframe is read from the bar spacing.
  *
  * Reference: "CM_OldSchool_Projected_high_Low" by ChrisMoody
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: Created by ChrisMoody 7-21-2014. Daily, Weekly, Monthly, Quarterly, Yearly Projected Highs and
  * Lows. Obtained formula from Larry Williams, original formula from Owen Taylor.
  */

@@ -7,7 +7,7 @@
  * Alerts (alertcondition, `alerts` of the result): 'LONG Entry' and 'SHORT Entry', true on the entry bars.
  *
  * Reference: "EMA + RSI Autotrade Webhook - Varun" by varuns_back
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

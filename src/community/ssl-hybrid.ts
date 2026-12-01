@@ -14,7 +14,7 @@
  * from the baseline), false breakout warning (the diamond condition) and extreme volatility (percentile above 90).
  *
  * Reference: "SSL Hybrid" by Mihkel00
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import {

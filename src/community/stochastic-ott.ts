@@ -8,6 +8,7 @@
  * the OTT two bars back.
  *
  * Reference: "Stochastic Optimized Trend Tracker" by KivancOzbilgic
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { taCore, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

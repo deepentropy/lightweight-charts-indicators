@@ -6,6 +6,7 @@
  * Highlights when WVF exceeds upper Bollinger Band or percentile range.
  *
  * Reference: "CM_Williams_Vix_Fix" by ChrisMoody
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

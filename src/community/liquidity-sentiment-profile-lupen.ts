@@ -9,7 +9,7 @@
  * Alerts (alertcondition, `alerts` of the result): 'LSP Buy' / 'LSP Sell' when the LSP crosses over / under its signal.
  *
  * Reference: "Liquidity Sentiment Profile | LUPEN" by Horazio
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: @LUPEN
  */
 

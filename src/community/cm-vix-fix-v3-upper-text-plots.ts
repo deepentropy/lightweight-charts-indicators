@@ -14,7 +14,7 @@
  * Four alert lines are 1 on the bars of their rule when their input is on, else 0.
  *
  * Reference: "CM_Williams_Vix_Fix_V3_Upper_Text-Plots" by ChrisMoody
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: Created By ChrisMoody on 3-3-2015 To Go With Lower Indicator...Or Use Seperately
  */
 

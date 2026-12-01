@@ -7,6 +7,7 @@
  * Total: 13 plots (midline + 6 up + 6 down).
  *
  * Reference: "Fibonacci levels" (community)
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

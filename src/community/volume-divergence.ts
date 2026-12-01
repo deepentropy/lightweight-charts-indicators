@@ -5,6 +5,7 @@
  * Custom WMA weights by candle direction, pivot detection on volume to find divergences.
  *
  * Reference: "Volume Divergence by MM" by baymucuk
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

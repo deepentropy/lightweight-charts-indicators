@@ -5,6 +5,7 @@
  * source over a short, a middle and a long interval, with dashed high / low lines.
  *
  * Reference: "RCI3lines" by Jadbrother (modified by gero)
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

@@ -12,6 +12,7 @@
  * short one); none on other symbol types (`chart.symbolType`).
  *
  * Reference: "Bjorgum AutoTrail" by Bjorgum (simplified for auto mode)
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, str, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

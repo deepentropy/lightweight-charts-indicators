@@ -8,6 +8,7 @@
  * low, 0). Pine plots the value on every bar and gives it an na colour on the bars where it changes.
  *
  * Reference: "Bill Williams. Alligator, Fractals & Res-Sup combined" by vlkvr (Pine v3)
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

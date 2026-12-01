@@ -7,6 +7,7 @@
  * 'UT Short' when the stop crosses over the close (and the close is below it).
  *
  * Reference: "UT Bot Alerts"
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

@@ -10,7 +10,8 @@
  * compares false).
  *
  * Reference: "Sine Weighted Moving Average" by everget
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: GNU General Public License v3.0, as the original Pine script (https://www.gnu.org/licenses/gpl-3.0.html).
+ * This file is not covered by the MIT licence of the package.
  * Original notice: Copyright (c) 2018-present, Alex Orekhov (everget). Sine Weighted Moving Average script may be
  * freely distributed under the terms of the GPL-3.0 license.
  */

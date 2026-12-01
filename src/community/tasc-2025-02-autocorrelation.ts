@@ -11,7 +11,7 @@
  * (rgb(255, 255 * (1 + c), 0)). The first line of the 0-32 range (lag 0) is transparent.
  *
  * Reference: "TASC 2025.02 Autocorrelation Indicator" by PineCodersTASC
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

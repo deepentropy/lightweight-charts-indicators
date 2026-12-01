@@ -21,8 +21,10 @@ Library modules a port may use: `../types` (output types), `../chart-context` (c
 In this order, as in every file of `src/standard` and `src/community`:
 
 1. **Header comment**: what it computes, the meaning of its outputs. For a port: `Reference: "<original title>" by
-   <author>` and the licence of the original (`Licence: Mozilla Public License 2.0, as the original Pine script
-   (https://mozilla.org/MPL/2.0/).` when it is MPL), plus its copyright notice when it has one.
+   <author>` and the licence read in the original's source (`Licence: Mozilla Public License 2.0, as the original Pine
+   script (https://mozilla.org/MPL/2.0/).` when it is MPL; any other licence, or none, is written as it is, followed by
+   `This file is not covered by the MIT licence of the package.`), plus its copyright notice when it has one. Then
+   run `node scripts/licences.mjs` to update THIRD_PARTY_LICENSES.txt.
 2. **`export interface <Name>Inputs`** with a doc comment per field.
 3. **`export const defaultInputs: <Name>Inputs`**.
 4. **`export const inputConfig: InputConfig[]`**: one row per input, `id` = the key in `defaultInputs`, `defval` =

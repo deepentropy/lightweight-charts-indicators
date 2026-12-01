@@ -6,7 +6,7 @@
  * by 0.01 and the maximum step by 0.10.
  *
  * Reference: "CM_Parabolic SAR" by ChrisMoody
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: Created By ChrisMoody on 7/25/2014
  */
 

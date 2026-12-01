@@ -11,7 +11,7 @@
  * The filters start on bar_index 4.
  *
  * Reference: "TASC 2026.04 A Synthetic Oscillator" by PineCodersTASC
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

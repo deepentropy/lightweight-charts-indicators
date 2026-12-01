@@ -7,7 +7,7 @@
  * 65 / 35 with a zone fill; gradient fills between the RSI and 50 above 65 (green) and below 35 (red).
  *
  * Reference: "Ehlers Adaptive RSI" by Julien_Exe
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: @ Julien_Eche
  */
 

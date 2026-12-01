@@ -7,7 +7,8 @@
  * below the lower band and gray between the bands.
  *
  * Reference: "Entropy Bands (TechnoBlooms)" by TechnoBlooms
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none granted, the original Pine script is marked "All rights reserved" by its author. This file is not
+ * covered by the MIT licence of the package.
  * Original notice: © TechnoBlooms
  */
 

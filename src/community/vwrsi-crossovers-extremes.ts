@@ -7,7 +7,7 @@
  * comes back above the oversold level (Up) or below the overbought level (Dn), with an orange background flash.
  *
  * Reference: "VWRSI Crossovers & Extremes [The AI Trading Desk]" by TheAITradingDesk
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

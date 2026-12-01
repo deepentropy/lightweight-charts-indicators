@@ -21,7 +21,8 @@
  * below the chart timeframe needs data the chart bars do not have: the port throws an Error.
  *
  * Reference: "Mix1 : Ema Cross + Trend Channel [Gu5]" by gu5tavo71
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: Creative Commons Attribution-NonCommercial 4.0 International, as the original Pine script
+ * (https://creativecommons.org/licenses/by-nc/4.0/). This file is not covered by the MIT licence of the package.
  * Original notice: © gu5tavo71 (Gustavo Cardelle)
  */
 

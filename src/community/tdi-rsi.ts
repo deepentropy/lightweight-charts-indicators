@@ -13,6 +13,7 @@
  * bars: "Regular Bullish. Price <close>", "Hidden Bullish. Price <close>", ...
  *
  * Reference: "TDI - Traders Dynamic Index [Goldminds]" by thienlovv (TDI by Goldminds, modified by Jakub a Babo)
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, str, type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type FillConfig, type Bar } from 'oakscriptjs';

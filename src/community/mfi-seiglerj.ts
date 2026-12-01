@@ -6,7 +6,7 @@
  * red above the upper level and green below the lower level, and the area between the two levels is filled.
  *
  * Reference: "MFI [seiglerj]" by seiglerj
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import {

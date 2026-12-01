@@ -26,7 +26,7 @@
  * Color?" is not read by the original (the bars are always coloured), nor are the section header inputs.
  *
  * Reference: "Angle Attack Follow Line Indicator" by Dreadblitz
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: © Dreadblitz
  */
 

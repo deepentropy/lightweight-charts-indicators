@@ -7,7 +7,7 @@
  * Alerts (alertcondition, `alerts` of the result): 'Buy Condition' and 'Sell Condition', true on the signal bars.
  *
  * Reference: "Super SMA 5 8 13 + EMA 20/200 Regime Filter (ALIZET)" by afdzjr69
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: Owner: ALIZET
  */
 

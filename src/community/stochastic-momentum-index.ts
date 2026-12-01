@@ -5,6 +5,7 @@
  * SMI = 100 * EMA(EMA(close - midpoint, s1), s2) / (0.5 * EMA(EMA(HH-LL, s1), s2))
  *
  * Reference: "Stochastic Momentum Index (SMI)"
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

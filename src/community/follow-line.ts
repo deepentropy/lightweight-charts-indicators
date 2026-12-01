@@ -14,6 +14,7 @@
  * Alerts (alertcondition, `alerts` of the result): 'Sell', 'Buy' and 'Buy/Sell' on the bars where the trend turns.
  *
  * Reference: "Follow Line Indicator" by Dreadblitz
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taCore, callsite, color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

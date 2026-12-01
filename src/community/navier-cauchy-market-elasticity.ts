@@ -14,7 +14,8 @@
  * Compression"), with the bands as computed (also when they are not shown).
  *
  * Reference: "Navier-Cauchy Market Elasticity [PhenLabs]" by PhenLabs
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International, as the original Pine script
+ * (https://creativecommons.org/licenses/by-nc-sa/4.0/). This file is not covered by the MIT licence of the package.
  * Original notice: © PhenLabs
  */
 

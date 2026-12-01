@@ -7,6 +7,7 @@
  * Signal = custom EMA of PMO (period = signalLength)
  *
  * Reference: "DecisionPoint Price Momentum Oscillator [LazyBear]"
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

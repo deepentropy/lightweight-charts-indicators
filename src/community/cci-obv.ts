@@ -10,6 +10,7 @@
  * Color coding: OBV line is green when CCI >= threshold, red otherwise.
  *
  * Reference: "CCI coded OBV" by LazyBear
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

@@ -11,7 +11,7 @@
  * Colours are those of Pine version 1; version 1 plots have a default transparency of 35.
  *
  * Reference: "ADX by cobra" by binary_trader66
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import {

@@ -10,6 +10,7 @@
  * are shown).
  *
  * Reference: "MOST on RSI" (community, Pine v5)
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type FillData, type Bar, type SourceType } from 'oakscriptjs';

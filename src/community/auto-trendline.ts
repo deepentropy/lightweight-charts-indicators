@@ -9,6 +9,8 @@
  * crossed' (the close crosses one of the two most recent trendlines, whether the crosses are shown or not).
  *
  * Reference: "Auto Trendline [DojiEmoji]" (community, Pine v5)
+ * Licence: unknown, the original Pine script could not be located. This file is not covered by the MIT licence of the
+ * package.
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

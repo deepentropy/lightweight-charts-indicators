@@ -14,6 +14,7 @@
  * chart timeframe uses the chart bars (the lower-timeframe data is not available).
  *
  * Reference: "VuManChu Cipher B + Divergences" (community)
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import {

@@ -10,7 +10,7 @@
  * histogram normalised by its range over the last `normPeriod` bars.
  *
  * Reference: "Accumulation/Distribution Money Flow v1.3" by kypexin
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: original calculation author (c) cI8DH, see "Accumulation/Distribution Money Flow" indicator;
  * modified (c) kypexin
  */

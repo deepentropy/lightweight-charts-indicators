@@ -9,6 +9,7 @@
  * J = 3K - 2D
  *
  * Reference: "KDJ Indicator" by KingThies
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import type { Bar, IndicatorResult, InputConfig, PlotConfig } from 'oakscriptjs';

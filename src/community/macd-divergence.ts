@@ -6,6 +6,7 @@
  * the pivot of each divergence (lbR bars after the pivot, where the label is drawn).
  *
  * Reference: "MACD Divergences by @DaviddTech" (community, Pine v4)
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

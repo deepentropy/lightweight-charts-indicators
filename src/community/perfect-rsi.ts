@@ -11,7 +11,7 @@
  * Alerts (alertcondition, `alerts` of the result): 'RSI Oversold' / 'RSI Overbought', true on the bars of each zone.
  *
  * Reference: "Perfect RSI" by HabibiBudo
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type InputConfig, type PlotConfig, type Bar, type IndicatorResult, type SourceType } from 'oakscriptjs';

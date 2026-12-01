@@ -10,6 +10,7 @@
  * limit) and 'Buy/Sale Swing Signal' (SMA / EMA cross with the bar condition), from the original's expressions.
  *
  * Reference: "SWING CALLS" by nicks1008
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

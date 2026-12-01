@@ -15,6 +15,7 @@
  * region and close inside it; without it the bar opens outside and its high / low reaches the region.
  *
  * Reference: "Intraday Volume Swings" by rumpypumpydumpy
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { ta, Series, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

@@ -11,7 +11,7 @@
  * the percentile is at or beyond the threshold (and the alert switch of that kind is on).
  *
  * Reference: "Percentile Rank Oscillator (Price + VWMA)" by exploretranspose
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, math, type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type FillConfig, type Bar } from 'oakscriptjs';

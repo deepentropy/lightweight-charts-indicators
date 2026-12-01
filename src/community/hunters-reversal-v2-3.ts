@@ -17,7 +17,7 @@
  * per direction), true on the bar the signal is found (not moved back by the plot offsets).
  *
  * Reference: "Hunters Reversal v2.3" by d_jaeger
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { ta, Series, color, callsite, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

@@ -8,7 +8,7 @@
  * inside the period. Three empty characters at the top carry the buy total, the sell total and their ratio.
  *
  * Reference: "Buy/Sell Volume Totals for Period" by vace117
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { type Bar, type BarColorConfig, type IndicatorResult, type InputConfig, type PlotConfig, type ShapeConfig } from 'oakscriptjs';

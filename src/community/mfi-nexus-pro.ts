@@ -13,7 +13,7 @@
  * three combined by OR and by AND, as the original declares them.
  *
  * Reference: "MFI Nexus Pro [trade_lexx]" by trade_lexx
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, color, type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type FillConfig, type Bar } from 'oakscriptjs';

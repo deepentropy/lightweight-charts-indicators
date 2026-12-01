@@ -6,7 +6,7 @@
  * drawn too.
  *
  * Reference: "HTH - WD Gann Square Root Levels" by tamillselvan
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { math, color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

@@ -9,6 +9,8 @@
  * Each plot colored green when close >= level, red otherwise.
  *
  * Reference: "Automatic Support & Resistance by getmohsin.py" (community)
+ * Licence: unknown, the original Pine script could not be located. This file is not covered by the MIT licence of the
+ * package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

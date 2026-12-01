@@ -7,7 +7,7 @@
  * red, orange, fuchsia. Gray when the SMA is not available. The volume is a hidden plot.
  *
  * Reference: "Volume Candle Coloring v5 (BARCOLOR STABLE)" by sugogou
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

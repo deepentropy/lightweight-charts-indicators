@@ -4,6 +4,7 @@
  * Single MA line colored by direction: green when rising, red when falling.
  *
  * Reference: "Moving Average Colored EMA/SMA" (community)
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

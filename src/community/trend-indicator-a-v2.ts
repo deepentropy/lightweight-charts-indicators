@@ -14,7 +14,8 @@
  * in the original, the type "WMA" computes the volume weighted average, the same as "VWMA".
  *
  * Reference: "Trend Indicator A (v2.3)" by DZIV
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International, as the original Pine script
+ * (https://creativecommons.org/licenses/by-nc-sa/4.0/). This file is not covered by the MIT licence of the package.
  * Original notice: Author DZIV (dzi_v_)
  */
 

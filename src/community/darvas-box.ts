@@ -6,6 +6,7 @@
  * Box persists until price breaks above top or below bottom.
  *
  * Reference: "DARVAS BOX" (community)
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

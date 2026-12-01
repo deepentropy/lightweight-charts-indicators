@@ -31,7 +31,7 @@
  * date of the first trade is written in UTC, as the reference does.
  *
  * Reference: "[imba]lance algo" by IMBA_TRADER
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import {

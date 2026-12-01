@@ -9,7 +9,7 @@
  * and "Bearish Cross at <suite 2 line>" on the crosses.
  *
  * Reference: "Advanced Dual Hull Cross Suite v6 - Precision Signals" by NitMan279
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, color, str, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

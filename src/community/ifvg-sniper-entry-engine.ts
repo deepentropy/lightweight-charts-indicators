@@ -18,7 +18,7 @@
  * fallback, prices in the tooltips and the dashboard) and whether the last bar is still open.
  *
  * Reference: "IFVG Sniper Entry Engine [trade_w_samet]" by tradewsamet
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import {

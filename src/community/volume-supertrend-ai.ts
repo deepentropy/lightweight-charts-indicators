@@ -14,8 +14,8 @@
  * Alerts (alertcondition, `alerts` of the result): bullish / bearish / any trend start and trend signal.
  *
  * Reference: "Volume SuperTrend AI (Expo)" by Zeiierman
- * Licence: Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0), as the original
- * (https://creativecommons.org/licenses/by-nc-sa/4.0/).
+ * Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International, as the original Pine script
+ * (https://creativecommons.org/licenses/by-nc-sa/4.0/). This file is not covered by the MIT licence of the package.
  * Original notice: © Zeiierman
  */
 

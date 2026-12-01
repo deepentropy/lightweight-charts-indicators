@@ -7,6 +7,8 @@
  * Optional SMA smoothing of oscillator.
  *
  * Reference: "GMMA Oscillator" community indicator
+ * Licence: unknown, the original Pine script could not be located. This file is not covered by the MIT licence of the
+ * package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

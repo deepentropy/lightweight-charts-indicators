@@ -14,7 +14,7 @@
  * default plot / shape transparency of that version (35).
  *
  * Reference: "Price Divergence Detector V3.2 revised by JustUncleL" by JustUncleL (original author RicardoSantos)
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, math, color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

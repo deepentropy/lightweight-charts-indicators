@@ -21,6 +21,7 @@
  * Renko trend turns up / down.
  *
  * Reference: "Renko Chart" by LonesomeTheBlue
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { taStep, color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

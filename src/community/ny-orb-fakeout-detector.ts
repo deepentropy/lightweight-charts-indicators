@@ -7,7 +7,7 @@
  * the bar range. Outside that window (e.g. on daily bars other than 2025-06-03) the plots are na.
  *
  * Reference: "NY ORB + Fakeout Detector" by STEFANGAS
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

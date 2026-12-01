@@ -9,7 +9,7 @@
  * candle (maroon for down, lime for up) and gives a dot at the bottom of the chart once the bar is closed.
  *
  * Reference: "Candlestick Trend Indicator v0.5 by JustUncleL" by JustUncleL
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import {

@@ -6,6 +6,7 @@
  * Includes volume MA and delta direction bar coloring.
  *
  * Reference: "Volume with Market Buy/Sell and Neutral Volume Split" by the_MarketWhisperer
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { ta, Series, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

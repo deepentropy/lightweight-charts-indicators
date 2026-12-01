@@ -9,6 +9,8 @@
  * 'Compras/Ventas' (any of them), with both entry kinds on as the port draws them.
  *
  * Reference: "DOBLE MACD X" community indicator
+ * Licence: unknown, the original Pine script could not be located. This file is not covered by the MIT licence of the
+ * package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

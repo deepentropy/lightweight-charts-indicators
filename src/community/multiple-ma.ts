@@ -4,6 +4,7 @@
  * Six MAs at periods 10, 20, 50, 100, 150, 200 with selectable type.
  *
  * Reference: "Multiple Moving Averages" (community)
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

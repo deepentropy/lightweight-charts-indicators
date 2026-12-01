@@ -5,7 +5,7 @@
  * close), 0.764, 0.618, 0.5, 0.382, 0.236 and 0 (lowest close), with a coloured fill between each pair of levels.
  *
  * Reference: "FibFib" (Auto Fib) by TheYangGuizi
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { color, type IndicatorResult, type InputConfig, type PlotConfig, type FillConfig, type Bar } from 'oakscriptjs';

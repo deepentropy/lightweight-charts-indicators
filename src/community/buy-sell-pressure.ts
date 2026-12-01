@@ -6,6 +6,8 @@
  * plus Buy-to-Sell Convergence/Divergence oscillators: VPO1, VPO2, VPH.
  *
  * Reference: "BUY & SELL VOLUME TO PRICE PRESSURE by @XeL_Arjona" (community)
+ * Licence: the original Pine script asks that changes remain public under Creative Commons, without naming a licence.
+ * This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

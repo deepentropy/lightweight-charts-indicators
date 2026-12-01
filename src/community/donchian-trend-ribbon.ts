@@ -6,6 +6,7 @@
  * Each layer outputs +1 (bullish) or -1 (bearish).
  *
  * Reference: "Donchian Trend Ribbon" by LonesomeTheBlue
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

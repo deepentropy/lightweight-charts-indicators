@@ -38,6 +38,8 @@ npm run test:pinesuite    # reference CSV comparison (needs PINESUITE_TOKEN)
   object; it is registered in `src/index.ts` with a unique kebab-case id and `overlay` equal to `metadata.overlay`.
 - `calculate(bars, inputs?, chart?)` is pure and returns one point per bar for every declared plot (`NaN` = no value).
 - Ports follow their original script; a deliberate difference is commented in the code.
+- A port states the licence of its original script in a `Licence:` header line (none stated is written as such);
+  `node scripts/licences.mjs` then updates `THIRD_PARTY_LICENSES.txt`.
 - Every new indicator gets a unit test and a help text (`node scripts/about/write.mjs`, then `node scripts/about/check.mjs`);
   typecheck, tests and build pass before a commit.
 - Do not bump `version` (in `package.json` and `src/index.ts`) or tag outside a release: a `v*` tag publishes.

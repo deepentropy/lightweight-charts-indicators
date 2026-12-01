@@ -7,6 +7,7 @@
  * Upper and lower bands derived from filter +/- smoothRange.
  *
  * Reference: "Range Filter [DW]"
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

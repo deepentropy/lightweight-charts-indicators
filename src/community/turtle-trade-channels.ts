@@ -6,6 +6,8 @@
  * Exit channel: highest high / lowest low over exitLength bars.
  *
  * Reference: "Turtle Trade Channels" by Richard Dennis / William Eckhardt
+ * Licence: unknown, the original Pine script could not be located. This file is not covered by the MIT licence of the
+ * package.
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

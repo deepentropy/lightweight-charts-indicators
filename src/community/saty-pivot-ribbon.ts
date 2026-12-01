@@ -19,7 +19,7 @@
  * from the chart context (`requiredSymbols`, `bars` accessor); without them the port throws a MissingSymbolDataError.
  *
  * Reference: "Saty Pivot Ribbon" by satymahajan
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: Copyright (C) 2022-2025 Saty Mahajan
  */
 

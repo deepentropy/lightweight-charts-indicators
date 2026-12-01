@@ -5,7 +5,7 @@
  * a 20 SMA and a 21 EMA of the close. The area between MA #1 and MA #2 is filled red when MA #1 >= MA #2, else green.
  *
  * Reference: "Bitcoin Bull/Bear Market Support/Resistance Bands" by JoeSTM
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

@@ -6,7 +6,7 @@
  * the fast ribbon, dark colours for the slow ribbon). The four EMAs are drawn as thin black lines.
  *
  * Reference: "Dual EMA Trend Ribbon (Multi-Timeframe Trend Confirmation)" by Aleksin_Aleksandar
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

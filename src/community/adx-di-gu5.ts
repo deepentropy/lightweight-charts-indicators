@@ -11,6 +11,8 @@
  * strong, buy / sell close. They use the ADX and DI values the port plots.
  *
  * Reference: "ADX Di+ Di- [Gu5]" by Gu5tavo71
+ * Licence: Creative Commons Attribution-NonCommercial 4.0 International, as the original Pine script
+ * (https://creativecommons.org/licenses/by-nc/4.0/). This file is not covered by the MIT licence of the package.
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

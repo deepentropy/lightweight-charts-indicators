@@ -9,6 +9,7 @@
  * optionally smoothed with linear regression.
  *
  * Reference: "Trend Following Moving Averages" by LonesomeTheBlue
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

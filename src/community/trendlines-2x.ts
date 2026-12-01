@@ -33,7 +33,7 @@
  *
  * Reference: "Trendlines 2x +" by Lij_MC (copy of "Trendlines - JD" by Duyck; trend candles from UCS_Trend by
  * ucsgears)
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import {

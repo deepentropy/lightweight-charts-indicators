@@ -4,6 +4,7 @@
  * Stochastic POP: When stochastic is between 40-60, then pops above 60 = buy, below 40 = sell.
  *
  * Reference: "CM_Stochastic POP Method 1" by ChrisMoody
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

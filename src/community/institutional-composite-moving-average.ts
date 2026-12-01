@@ -6,7 +6,7 @@
  * length, colour and show switch.
  *
  * Reference: "Institutional Composite Moving Average (ICMA) [Volume Vigilante]" by VolumeVigilante
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: © VolumeVigilante
  */
 

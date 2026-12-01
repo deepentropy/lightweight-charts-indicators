@@ -7,7 +7,7 @@
  * crossing above / below the EMA 20 (whether the lines are shown or not).
  *
  * Reference: "5 EMA | 20 EMA | 50 SMA | 200 EMA" by vamsinelluri7
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import type { AlertConditionDecl, AlertConditionState } from '../alert-states';

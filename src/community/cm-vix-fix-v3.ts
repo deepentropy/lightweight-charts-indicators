@@ -6,6 +6,8 @@
  * Alerts when WVF exceeds BB upper or percentile range high.
  *
  * Reference: "CM_Williams_Vix_Fix_V3_Ultimate" by ChrisMoody
+ * Licence: unknown, the original Pine script could not be located. This file is not covered by the MIT licence of the
+ * package.
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

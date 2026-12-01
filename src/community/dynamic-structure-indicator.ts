@@ -19,6 +19,7 @@
  * Breakout' (close <= S1). barstate.isconfirmed comes from the chart context, the third argument.
  *
  * Reference: "Dynamic Structure Indicator" (community)
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { ta, color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

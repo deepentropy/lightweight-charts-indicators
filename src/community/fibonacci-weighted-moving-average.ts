@@ -10,7 +10,7 @@
  * compares false).
  *
  * Reference: "Fibonacci Weighted Moving Average" by everget
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: MIT, as the original Pine script.
  * Original notice: Copyright (c) 2018-present, Alex Orekhov (everget). Fibonacci Weighted Moving Average script may
  * be freely distributed under the MIT license.
  */

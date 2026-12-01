@@ -10,7 +10,7 @@
  * - natural logarithmic: proj * exp((max - proj) / proj), proj / exp((proj - min) / proj) and the midpoint.
  *
  * Reference: "Bikini Bottom Levels" by tiprolin
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { math, color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

@@ -5,7 +5,8 @@
  * in red (also while the RSI is na). An optional background is green above 70 and red below 30.
  *
  * Reference: "Stryder's DikFat RSI Candle Bull/Bear Detector" by Midgar-
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: unknown, the original Pine script could not be located. This file is not covered by the MIT licence of the
+ * package.
  */
 
 import { taStep, color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

@@ -9,6 +9,7 @@
  *   long entry on one of the 4 previous bars) or short exit (the mirror rule).
  *
  * Reference: "_CM_RSI_2_HB_MA" by ChrisMoody
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, compare, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

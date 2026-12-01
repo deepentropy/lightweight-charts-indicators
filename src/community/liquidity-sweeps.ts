@@ -6,6 +6,8 @@
  * highlight box are drawn. Levels are mitigated (removed) when price fully breaks through.
  *
  * Reference: "Pure Price Action Liquidity Sweeps [LuxAlgo]" (community)
+ * Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International, as the original Pine script
+ * (https://creativecommons.org/licenses/by-nc-sa/4.0/). This file is not covered by the MIT licence of the package.
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

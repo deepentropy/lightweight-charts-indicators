@@ -7,6 +7,8 @@
  * factors as the final optimized factor.
  *
  * Reference: "SuperTrend AI (Clustering) [LuxAlgo]"
+ * Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International, as the original Pine script
+ * (https://creativecommons.org/licenses/by-nc-sa/4.0/). This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

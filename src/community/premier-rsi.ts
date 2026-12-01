@@ -5,6 +5,7 @@
  * Output oscillates between -1 and +1.
  *
  * Reference: "Premier RSI Oscillator [LazyBear]"
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

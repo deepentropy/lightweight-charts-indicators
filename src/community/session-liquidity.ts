@@ -14,7 +14,7 @@
  * chart context (fallbacks: the computer clock and UTC). At most 50 lines and 50 labels are kept.
  *
  * Reference: "Session Liquidity" by Infinity_Trading_
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: © Infinity_Trading_
  */
 

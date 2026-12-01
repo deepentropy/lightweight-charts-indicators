@@ -24,7 +24,7 @@
  * is the chart timeframe; without it the chart timeframe is read from the bar spacing.
  *
  * Reference: "Saty ATR Levels" by satymahajan
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: Copyright (C) 2022 Saty Mahajan
  */
 

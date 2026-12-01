@@ -8,7 +8,8 @@
  * above it. Fixed lines at 30 and 70.
  *
  * Reference: "RSI cyclic smoothed" by StockMarketCycles
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: Creative Commons Attribution 4.0 International, as the original Pine script
+ * (https://creativecommons.org/licenses/by/4.0/).
  * Original notice: Copyright (C) 2017 CC BY, whentotrade / Lars von Thienen. Source: Book: Decoding The Hidden
  * Market Rhythm - Part 1: Dynamic Cycles (2017), Chapter 4: "Fine-tuning technical indicators".
  */

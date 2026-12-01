@@ -9,7 +9,7 @@
  * filled green when the hl2 acceleration rises, red otherwise. The indicator can be inverted.
  *
  * Reference: "Gaussian Acceleration Array" by NantzOS
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: © NantzOS
  */
 

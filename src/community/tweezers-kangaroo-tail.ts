@@ -8,6 +8,7 @@
  * Bearish' and 'Tweezers Bullish', true on the bars of the K / T labels of each kind.
  *
  * Reference: "Tweezer and Kangaroo Tail" by LonesomeTheBlue
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

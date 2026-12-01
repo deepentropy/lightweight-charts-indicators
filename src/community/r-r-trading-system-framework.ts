@@ -24,7 +24,7 @@
  * Chart context: the symbol tick (`math.round_to_mintick` in the Trade Tracking table; 0.01 without a context).
  *
  * Reference: "R:R Trading System Framework" by carnagecain
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import {

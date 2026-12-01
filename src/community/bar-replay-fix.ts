@@ -7,7 +7,7 @@
  * transparent (hollow up candles). The first bar has no previous bar: no candle.
  *
  * Reference: "Bar Replay Fix" by ivanrdgc
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

@@ -25,7 +25,7 @@
  * state of the last bar (the drawing block runs on the last closed bar and on the last bar).
  *
  * Reference: "Smart Trader, Episode 06, Isotropic Trend Lines" by ata_sabanci
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import {

@@ -12,6 +12,7 @@
  * Alerts (alertcondition, `alerts` of the result): 'Long Signal' and 'Short Signal', true on the bars of each signal.
  *
  * Reference: "Candlestick Reversal System" by LonesomeTheBlue (community)
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

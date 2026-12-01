@@ -16,6 +16,8 @@
  * ta.pivothigh / ta.pivotlow(length, length), and the Atr / Stdev / Linreg slope formulas of the original.
  *
  * Reference: "Trendlines with Breaks [LuxAlgo]" by LuxAlgo
+ * Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International, as the original Pine script
+ * (https://creativecommons.org/licenses/by-nc-sa/4.0/). This file is not covered by the MIT licence of the package.
  */
 
 import { ta, Series, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

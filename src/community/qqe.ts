@@ -13,6 +13,7 @@
  * cross, crossover, crossunder) and with 50.
  *
  * Reference: "Quantitative Qualitative Estimation" (QQE) by KivancOzbilgic
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { taStep, color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

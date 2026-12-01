@@ -7,6 +7,7 @@
  * setup), silver otherwise. Level lines at 100, 0, 90 and 10, the zone between 90 and 10 filled silver.
  *
  * Reference: "_CM_RSI_2_Strat_Low" by ChrisMoody
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, color, compare, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

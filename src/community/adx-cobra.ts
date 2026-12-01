@@ -6,6 +6,8 @@
  * Manual Wilder's smoothing calculation for DM, DI, DX, ADX.
  *
  * Reference: "ADX" by cobra (community)
+ * Licence: unknown, the original Pine script could not be located. This file is not covered by the MIT licence of the
+ * package.
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

@@ -5,6 +5,7 @@
  * Compute RSI, then run SAR-style trailing stop on the RSI series.
  *
  * Reference: "Parabolic RSI"
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

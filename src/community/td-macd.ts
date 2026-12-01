@@ -14,6 +14,8 @@
  *   plot(macd, color = change(macd) <= 0 ? red : lime, style=histogram)
  *   plot(macd, color=black, style=line)
  *   plot(signal, color=change(signal) <= 0 ? red : green, style=line)
+ *
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

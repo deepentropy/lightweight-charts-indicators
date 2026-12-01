@@ -6,6 +6,7 @@
  * (RSI/CCI/MFI/Stoch/CMO), auto-detecting highs/lows over a lookback period.
  *
  * Reference: "Auto Fibo on Indicators" by KivancOzbilgic
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

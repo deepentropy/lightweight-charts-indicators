@@ -18,8 +18,8 @@
  * value of the list; int / int is an integer division (hma half length, ema factor 2 / (length + 1)).
  *
  * Reference: "Supertrend - Ladder ATR - 1909Capital [Trendoscope®]" by Trendoscope
- * Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0), as the
- * original Pine script (https://creativecommons.org/licenses/by-nc-sa/4.0/). Original notice: © Trendoscope Pty Ltd
+ * Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International, as the original Pine script
+ * (https://creativecommons.org/licenses/by-nc-sa/4.0/). This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, array, color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

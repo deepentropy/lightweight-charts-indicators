@@ -8,7 +8,7 @@
  * levels at 100 / 75 / 60 and 40 / 25 / 0 carry the overbought and oversold zone fills.
  *
  * Reference: "OA - SMES" by onurag
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { color, type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type FillConfig, type Bar } from 'oakscriptjs';

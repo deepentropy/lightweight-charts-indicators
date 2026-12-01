@@ -9,7 +9,7 @@
  * Levels at 0.5 and -0.5.
  *
  * Reference: "Inverse Fisher Transform COMBO" by KivancOzbilgic (creator John Ehlers)
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: author @KivancOzbilgic, creator John EHLERS
  */
 

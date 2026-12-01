@@ -8,6 +8,7 @@
  * the D-RSI, can be hidden) and a zero line.
  *
  * Reference: "Delta-RSI Oscillator" by tbiktag
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: © tbiktag
  */
 

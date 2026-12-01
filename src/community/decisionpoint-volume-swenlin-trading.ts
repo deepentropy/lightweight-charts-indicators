@@ -14,7 +14,7 @@
  * shows the value of the other symbol's period it belongs to, also before that period has closed.
  *
  * Reference: "DecisionPoint Volume Swenlin Trading Oscillator [LazyBear]" by LazyBear
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { ta, Series, color, timeframe, type Bar, type IndicatorResult, type InputConfig, type PlotConfig } from 'oakscriptjs';

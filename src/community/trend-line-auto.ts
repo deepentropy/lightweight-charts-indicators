@@ -20,6 +20,7 @@
  * current time (`now` of the chart context, else the clock).
  *
  * Reference: "Trend Line - HarryBot" by HarryBot
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { ta, Series, timeframe, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

@@ -4,7 +4,7 @@
  * Four exponential moving averages (default lengths 50, 100, 200 and 400), each with its own length and source.
  *
  * Reference: "Moving Average Exponential x 4" by krogsgard
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type Bar, type IndicatorResult, type InputConfig, type PlotConfig, type SourceType } from 'oakscriptjs';

@@ -14,6 +14,7 @@
  * mirror below the drawn long stop.
  *
  * Reference: "ATR + Trailing Stops" by SimpleCryptoLife
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

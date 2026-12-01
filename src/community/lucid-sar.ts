@@ -6,6 +6,7 @@
  * one for bearish (SAR above price), providing clear trend direction coloring.
  *
  * Reference: "Lucid SAR"
+ * Licence: MIT, as the original Pine script.
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

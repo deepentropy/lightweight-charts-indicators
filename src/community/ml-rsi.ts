@@ -6,6 +6,7 @@
  * what price did after those readings to compute adaptive OB/OS levels.
  *
  * Reference: "Machine Learning RSI [BullVision]"
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

@@ -32,8 +32,7 @@
  * pressure bars, 'HTF Buy Zone Alert' / 'HTF Sell Zone Alert' on the bars where a higher timeframe zone appears.
  *
  * Reference: "Delta Zones Buy/Sell Pressure" by NathanTradeus
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
- * Library: "ZigLib" by DevLucem (Mozilla Public License 2.0), function zigzag()
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import {

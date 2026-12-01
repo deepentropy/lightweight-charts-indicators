@@ -13,7 +13,7 @@
  * timeframe above one day needs data that the bars do not carry: the port throws an Error.
  *
  * Reference: "CD_Average Daily Range Zones- highs and lows of the day" by cristian.d
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import {

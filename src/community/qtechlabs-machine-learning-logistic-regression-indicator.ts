@@ -9,7 +9,7 @@
  * Alerts (alertcondition, `alerts` of the result): 'Buy Signal' and 'Sell Signal', true on the bars of the labels.
  *
  * Reference: "Q# ML Logistic Regression Indicator [Lite]" by QTechLabsInfo
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: © Q# Tech Labs 2025
  */
 

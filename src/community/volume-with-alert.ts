@@ -6,7 +6,7 @@
  * Alerts (alertcondition, `alerts` of the result): 'Volume exceeds threshold' on the bars with a yellow column.
  *
  * Reference: "Volume with Alert" by BullBearSR
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { color, type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type Bar } from 'oakscriptjs';

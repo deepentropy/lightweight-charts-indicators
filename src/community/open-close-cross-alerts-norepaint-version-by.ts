@@ -14,7 +14,8 @@
  * MA types: SMA, EMA, DEMA, TEMA, WMA, VWMA, SMMA, HullMA, ZEMA (zero-lag EMA), SSMA (Ehlers super smoother), TMA.
  *
  * Reference: "Open Close Cross Alerts NoRepaint Version by JustUncleL" by JustUncleL
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: GNU General Public License v3.0, as the original Pine script (https://www.gnu.org/licenses/gpl-3.0.html).
+ * This file is not covered by the MIT licence of the package.
  * Original notice: Copyright 2017, 2019 JustUncleL
  */
 

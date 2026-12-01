@@ -8,7 +8,7 @@
  * green above 0 and red below. Shaded zones from +0.7 to +1 and from -0.7 to -1, dashed lines at +0.4 / -0.4.
  *
  * Reference: "Rhokeo-VW-RSI Histogram" by nabil007
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

@@ -14,8 +14,8 @@
  * oversold edge, zero and its WMA.
  *
  * Reference: "Machine Learning Momentum Index (MLMI) [Zeiierman]" by Zeiierman
- * Licence: Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0), as the original Pine script
- * (https://creativecommons.org/licenses/by-nc-sa/4.0/).
+ * Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International, as the original Pine script
+ * (https://creativecommons.org/licenses/by-nc-sa/4.0/). This file is not covered by the MIT licence of the package.
  * Original notice: © Zeiierman
  */
 

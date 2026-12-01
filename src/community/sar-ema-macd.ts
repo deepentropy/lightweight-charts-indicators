@@ -7,6 +7,7 @@
  * EMA 200; sell = SAR above the high, the histogram crossing below 0 and ohlc4 below the EMA 200.
  *
  * Reference: "Parabolic SAR + EMA 200 + MACD Signals" (community)
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

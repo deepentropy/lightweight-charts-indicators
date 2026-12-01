@@ -9,7 +9,7 @@
  * the ribbon fills between them; bars closing below the low band are black, above the high band white.
  *
  * Reference: "Reversal Scalper 2.0- Adib Noorani" by AdibNoorani
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, taCore, color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

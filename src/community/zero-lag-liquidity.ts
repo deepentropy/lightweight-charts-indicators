@@ -25,7 +25,7 @@
  * computes ta.ema(ta.hma(close, 7), 21) and never uses it: not ported.
  *
  * Reference: "Zero Lag Liquidity [AlgoAlpha]" by AlgoAlpha
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import {

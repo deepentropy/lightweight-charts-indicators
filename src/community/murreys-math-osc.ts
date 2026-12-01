@@ -6,6 +6,7 @@
  * Key levels at 0, 12.5, 25, 37.5, 50, 62.5, 75, 87.5, 100.
  *
  * Reference: "UCS_Murrey's Math Oscillator V2" (community)
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

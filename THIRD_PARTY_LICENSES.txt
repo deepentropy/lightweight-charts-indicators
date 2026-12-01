@@ -1,0 +1,1769 @@
+Third-party licences
+
+The MIT licence of this package (LICENSE) covers its own code. Each file of src/community/ is a port of a
+community Pine script and keeps the licence of that script, as stated in the header of the file and below.
+A file marked "not covered by the MIT licence of the package" is not licensed by this package.
+
+====================================================================================================
+None stated in the original Pine script (699 files)
+====================================================================================================
+Not covered by the MIT licence of the package.
+src/community/12-26-ema-inflection-zones-by-korax.ts: "12/26 EMA Inflection Zones by Korax" by Korax
+src/community/15-minute-squeeze-scalper.ts: "15-Minute Squeeze Scalper (Traffic Light Edition)" by Universal_Scalper_Pro
+src/community/1m-trend-continuation-signals-ssl-bb-filter.ts: "1m Trend Continuation Signals - SSL + BB Filter" by rhariganesh
+src/community/3-lines-rci-psy-signal-rsi-background.ts: "3 Lines RCI + Psy Signal + RSI Background" by masato19810122
+src/community/5-minute-buy-sell-signal.ts: "5-Minute Buy/Sell Signal" by Waqas_Khalid
+src/community/50-body-candle.ts: "<50% Body Candle" by Dutchinvestor
+src/community/abdullah.ts: "3-in-1 Combined Indicator v6" by royalsherry888
+src/community/abusuhil-bullish-candles.ts: "Abusuhil Bullish Candles" by abusuhil
+src/community/acceleration-bands-htf.ts: "Acceleration Bands HTF" by ZoharCho (© zoharcho. Thanks to © capissimo who provided the base code)
+src/community/activity-and-volume-orderflow-profile.ts: "Activity and Volume Orderflow Profile [AlgoAlpha]" by AlgoAlpha
+src/community/ad-money-flow.ts: "Accumulation/Distribution Money Flow v1.3" by kypexin (original calculation author (c) cI8DH, see "Accumulation/Distribution Money Flow" indicator; modified (c) kypexin)
+src/community/adaptive-alma-2-0.ts: "Adaptive ALMA" by Zomzi
+src/community/adaptive-average-sentiment-oscilator.ts: "Adaptive ASO autoATR" by Zomzi
+src/community/adaptive-gaussian-afr.ts: "Adaptive Gaussian AFR" by Mattes00
+src/community/adaptive-heikin-ashi.ts: "Adaptive Heikin Ashi [CHE]" by chervolino
+src/community/adaptive-nadaraya-watson.ts: "Adaptive Nadaraya-Watson [Metrify]" by Metrify (@Metrify)
+src/community/adaptive-rolling-z-score-channel.ts: "Rolling Z-Score Channel" by B3AR_Trades
+src/community/adaptive-rsi-lyro-rs.ts: "Adaptive RSI | Lyro RS" by LyroRS
+src/community/adr-contraction-tightness.ts: "ADR Contraction Tightness" by etfbreakouts (© etfbreakouts)
+src/community/advanced-dual-hull-cross-suite-v6-precision-signals.ts: "Advanced Dual Hull Cross Suite v6 - Precision Signals" by NitMan279
+src/community/advancedlines-paskal.ts: "AdvancedLines (FiboBands) - PaSKaL" by uPaSKaL
+src/community/adx-and-rsi-combo.ts: "ADX and RSI Combo" by Tracks
+src/community/adx-by-cobra.ts: "ADX by cobra" by binary_trader66
+src/community/adx-trend-strength-filter-trama.ts: "ADX Trend Strength Filter + TRAMA [DotGain]" by DotGain (@ DotGain)
+src/community/adx-trend-visualizer-with-dual-thresholds.ts: "ADX Trend Visualizer with Dual Thresholds" by crankyprofits
+src/community/adx-valma.ts: "ADX-vALMA (N)" by Zomzi
+src/community/adx-with-shaded-zone.ts: "ADX with Shaded Zone" by MathThomas
+src/community/ag-fx-watermark.ts: "AG FX - Watermark" by AGFXTRADING
+src/community/aggressive-volume.ts: "Aggressive Volume" by oDouglasAlex
+src/community/ai-volume-signals.ts: "AI Volume Signals" by szymonsobkowiak
+src/community/ak-trend-id.ts: "AK_TREND ID (M)" by Algokid
+src/community/algo-market-structure.ts: "Algo Market Structure (Nephew_Sam_)" by nephew_sam_
+src/community/all-candlestick-patterns.ts: "All Candlestick Patterns Identifier" (Pine title "Mamona Candles") by Robert N.
+src/community/all-in-one-ma-stack-scalper.ts: "LTF MA Stack Breakout (Ultra Filtered, ADX tuple fix)" by jonesdaniel2112
+src/community/all-in-one-rsi-system.ts: "ALL-IN-ONE RSI System (Cloud Divergence Stoch RSI CM WVF)" by ethem11
+src/community/all-in-one-sessions-weekly-monday-previous.ts: "All-In-One Sessions, Weekly, Monday, Previous Highs/Lows" by Texmoonbeam (© Texmoonbeam)
+src/community/allma-trend-radar.ts: "AllMA Trend Radar [trade_lexx]" by trade_lexx
+src/community/alma-sd-bands-rakoquant.ts: "ALMA SD Bands | RakoQuant" by RakoQuant (© RakoQuant)
+src/community/alpha-trading-signal-up-side-down.ts: "Alpha Trading Signal _ Up side Down" by giaodichdsmart
+src/community/amd-po3-with-live-edge-stats.ts: "AMD Po3 with Live Edge Stats [WillyAlgoTrader]" by WillyAlgoTrader
+src/community/anchored-vwap-pro.ts: "Anchored VWAP Pro (Final Visibility Enhanced)" by ImmortalEmerson
+src/community/anchored-vwap-with-buy-sell-signals.ts: "Anchored VWAP with Buy/Sell Signals" by kmootoo89
+src/community/andromeda-trendsync.ts: "ANDROMEDA - TrendSync" by Pedro_Canto
+src/community/angle-attack-follow-line-indicator.ts: "Angle Attack Follow Line Indicator" by Dreadblitz (© Dreadblitz)
+src/community/anti-volume-stop.ts: "Anti-Volume Stop Loss" (community)
+src/community/arnaud-legoux-gaussian-flow-alphanatt.ts: "Arnaud Legoux Gaussian Flow | AlphaNatt" by AlphaNatt
+src/community/aroon-with-rsi-confirmation.ts: "Aroon with RSI Confirmation (92.86%)" by jaydipali622018
+src/community/asian-london-session-high-low.ts: "Asian & London Session High/Low" by NikolayBorisov
+src/community/asiasessionhighlowmidlines.ts: "AsiaSessionHighLowMidLines" by marekmajer
+src/community/asset-risk-metrics.ts: "Asset risk metrics" by Sweettz
+src/community/atr-based-zigzag-w-ema.ts: "ATR Based Zigzag w EMA" by HabibiBudo
+src/community/atr-normalized-vwma-deviation.ts: "ATR-Normalized VWMA Deviation" by exploretranspose
+src/community/atr-stop-loss-finder.ts: "Average True Range Stop Loss Finder" by veryfid
+src/community/atr-trailing-colored.ts: "Average True Range Trailing Stops Strategy, by Sylvain Vervoort" (community, HPotter)
+src/community/atr-trailing-stop-with-atr-targets.ts: "ATR Trailing Stop with ATR Targets [v6]" by TRDRZone
+src/community/atr-trailing-stops.ts: "ATR + Trailing Stops" by SimpleCryptoLife
+src/community/auto-fib-channels-by-dgt.ts: "Auto Fib Channels by DGT" by dgtrd (© dgtrd)
+src/community/auto-fib-speed-resistance-fans-by-dgt.ts: "Auto Fib Speed Resistance Fans by DGT" by dgtrd (© dgtrd)
+src/community/auto-fib-theyangguizi.ts: "FibFib" (Auto Fib) by TheYangGuizi
+src/community/auto-fibo-indicators.ts: "Auto Fibo on Indicators" by KivancOzbilgic
+src/community/auto-pitchfan-fib-extension-retracement-and.ts: "Auto PitchFan, Fib Extension/Retracement and ZigZag by DGT" by dgtrd (© dgtrd)
+src/community/auto-pitchfork-fib-retracement-zig-zag.ts: "Auto Pitchfork, Fib Retracement and Zig Zag by DGT" by dgtrd (© dgtrd)
+src/community/auto-support.ts: "Auto-Support v 0.3" (community)
+src/community/average-bullish-bearish-percentage-change.ts: "Average Bullish & Bearish Percentage Change" by fract
+src/community/awesome-accelerator-zone-oscillator.ts: "AO_AC_ZONE (Customizable)" by pirooz_trader
+src/community/b-a-d-v0-4.ts: "B + A + D v1" by wepritz84
+src/community/bacap-price-structure-21-ema-trend.ts: "BACAP PRICE STRUCTURE 21 EMA TREND" by Alex_PrimeTrading (Original By BalarezoCapital , Modified by PrimeTrading)
+src/community/backtesting-trading-engine.ts: "Backtesting & Trading Engine [PineCoders]" by PineCoders (@author=LucF, for PineCoders)
+src/community/bar-replay-fix.ts: "Bar Replay Fix" by ivanrdgc
+src/community/bb-fibonacci-ratios.ts: "Bollinger Bands Fibonacci Ratios" (community)
+src/community/bb-stoch-rsi.ts: "Bollinger Bands Stochastic RSI Extreme Signal"
+src/community/beep-boop.ts: "Beep Boop (Original)" by OBSIDE
+src/community/best-support-and-resistance-indicator-v1.ts: "Best S&R Indicator With Candlestick Patterns" by ForexBee
+src/community/better-volume.ts: "Better Volume Indicator [LazyBear]" by LazyBear
+src/community/big-trades-detector-by-hf.ts: "Big Trades Detector [Volume Anomalies] By HF" by Nicolas_Favilla
+src/community/big-trades-whale-detector-by-hk.ts: "Big Trades Whale Detector [Volume Anomalies] By HK" by colacorn (© HK)
+src/community/binary-option-arrows.ts: "Binary Options Arrows (example) [TheMightyChicken]" by TheMightyChicken
+src/community/bitcoin-bull-bear-market-support-resistance-bands.ts: "Bitcoin Bull/Bear Market Support/Resistance Bands" by JoeSTM
+src/community/bitcoin-kill-zones.ts: "Bitcoin Kill Zones v2 [oscarvs]"
+src/community/bitcoin-log-curves.ts: "Bitcoin Logarithmic Growth Curves" by Quantadelic
+src/community/bitcoin-mayer-multiple.ts: "Bitcoin: Mayer Multiple" by sito4713
+src/community/bjorgum-autotrail.ts: "Bjorgum AutoTrail" by Bjorgum (simplified for auto mode)
+src/community/bjorgum-mtf-ma.ts: "Bjorgum MTF MA" by Bjorgum
+src/community/bjorgum-superscript.ts: "Bjorgum SuperScript" by Bjorgum
+src/community/bjorgum-triple-ema.ts: "Bjorgum Triple EMA Strategy"
+src/community/bjorgum-tsi.ts: "Bjorgum TSI" community indicator
+src/community/blacklab84-panel.ts: "EDGE Panel" by blacklab84
+src/community/bnf-25-50-ma-pullback-screener.ts: "BNF 25/50 — Threshold + Debug (Indicator) [v6, price-scale only]" by jackson_g_sheehan
+src/community/bollinger-awesome-alert.ts: "Bollinger Awesome Alert R1.1 by JustUncleL"
+src/community/bollinger-free-bars.ts: "Bollinger Free Bars" by pkuliyi
+src/community/bos-choch-demand-supply.ts: "BOS/CHOCH Demand & Supply" by s3u1l
+src/community/breakdown-or-buyable-dip-pullback-depth-can-help.ts: "Pullback Depth" by TradeStation
+src/community/breakout-pattern-setup.ts: "Breakout Pattern Setup [WillyAlgoTrader]" by WillyAlgoTrader
+src/community/btcusdshorts-btcusdlongs-bitfinex-btc-shorts.ts: "BTCUSDSHORTS BTCUSDLONGS - Bitfinex BTC Shorts & Longs" by autemox
+src/community/bull-bear-power-trend.ts: "Bull Bear Power Trend" (community)
+src/community/bullish-engulfing-finder.ts: "Bullish Engulfing" by HPotter (Copyright by HPotter v1.0 01/04/2014)
+src/community/bullish-volume-anomaly.ts: "Bullish Volume Anomaly" by UnknownUnicorn13336802
+src/community/bulls-bears-control.ts: "CM_TotalConsecutive_Up_Down_V2" by ChrisMoody
+src/community/bulls-v-bears.ts: "Bulls v Bears" by Mihkel00
+src/community/butterworth-filtered-median.ts: "Smoothed Low-Pass Butterworth Filtered Median [AlphaAlgos]" by AlphaNatt
+src/community/buy-on-volume.ts: "Buy Signal with DEMA and Volume Confirmation" by Mando4_27
+src/community/buy-sell-hull-crossover-signals.ts: "Buy/Sell Hull Crossover Signals (Fast & Slow)" by VibeAlgos
+src/community/buy-sell-signal-kelfry98.ts: "Buy Sell Signal" by kelfry98
+src/community/buy-sell-signals-with-support-resistance.ts: "buy/sell signals with Support/Resistance (InvestYourAsset)" by InvestyourAsset
+src/community/buy-sell-volume-totals-for-period.ts: "Buy/Sell Volume Totals for Period" by vace117
+src/community/buyers-sellers-range.ts: "Buyers & Sellers / Range" by fract (© fract)
+src/community/buying-selling-pressure.ts: "Buying & Selling Pressure" by fract
+src/community/buysell-imtiazh-v2.ts: "BuySell%_ImtiazH_v2" by a272a59956
+src/community/cabal-dev-indicator.ts: "Cabal Dev Indicator" by SolanaMemeCoins (Cabal_Dev_Indicator, Author: Senyor, Release: v2.1)
+src/community/candle-color-flip.ts: "Candle Color Flip" by LorPlant
+src/community/candle-count-rsi.ts: "Candle Count RSI" by Sherlock_MacGyver
+src/community/candle-range-theory-by-lucas.ts: "Candle Range Theory (CRT) by Lucas" by lucasfff
+src/community/candle-range-trading.ts: "Candle Range Trading (CRT) with Alerts" by marcostan93
+src/community/candle-state.ts: "Candle State (The Strat)" by Crinklebine ((c) 2026 Crinklebine)
+src/community/candlestick-patterns-identified.ts: "Candlestick Patterns Identified" by repo32 (© repo32)
+src/community/candlestick-trend-indicator.ts: "Candlestick Trend Indicator v0.5 by JustUncleL" by JustUncleL
+src/community/candlesticks-patterns-identified.ts: "Candlesticks Patterns Identified" by repo32 (Created by Robert N. 030715)
+src/community/cardwell-rsi-by-tq.ts: "Cardwell RSI by TQ 1.2" by TradeQUO
+src/community/cci-hash-capital.ts: "CCI [Hash Adaptive]" by Hash_Capital
+src/community/cci-obv.ts: "CCI coded OBV" by LazyBear
+src/community/cci-stochastic.ts: "CCI Stochastic" by Daveatt
+src/community/cct-bbo.ts: "CCT Bollinger Band Oscillator" by LazyBear
+src/community/cd-average-daily-range-zones-highs-and-lows.ts: "CD_Average Daily Range Zones- highs and lows of the day" by cristian.d
+src/community/cdc-action-zone.ts: "CDC Action Zone V.2"
+src/community/chakra-riss-engulfing-candlestick-strategy.ts: "CHAKRA RISS ENGULFING CANDLESTICK STRATEGY" by Tradewith_Riss
+src/community/chandelier-exit.ts: 
+src/community/chandelier-stop.ts: "Chandelier Stop" (community)
+src/community/chn-buy-sell-with-ema-200.ts: "CHN BUY SELL with EMA 200" by CHNTeam
+src/community/cisd-with-alerts.ts: "CISD with Alerts [neo|]" by neommxm
+src/community/clean-volume-bars.ts: "Clean Volume Bars (Green/Red + Above Avg Highlight)" by melospoker80
+src/community/climax-volume-reversal-radar.ts: "Climax Volume Reversal Radar" by Ty_yanse
+src/community/clustering-volatility.ts: "Clustering Volatility (ATR-ADR-ChaikinVol) [Sam SDF-Solutions]" by SDF-Solutions
+src/community/cm-ema-trend-bars.ts: "CM_EMA TrendBars" by ChrisMoody
+src/community/cm-enhanced-ichimoku.ts: "CM_Enhanced Ichimoku Cloud V5" by ChrisMoody (community)
+src/community/cm-gann-swing.ts: "CM_Gann Swing HighLow V2" by ChrisMoody (created with Glaz)
+src/community/cm-guppy-ema.ts: "CM_Guppy EMA" by ChrisMoody
+src/community/cm-heikin-ashi.ts: "CM_Heikin-Ashi" by ChrisMoody
+src/community/cm-high-low-open-close-weekly-intraday.ts: "_CM_High_Low_Open_Close_Weekly-Intraday" by ChrisMoody
+src/community/cm-laguerre-ppo.ts: "CM_Laguerre PPO PercentileRank" by ChrisMoody
+src/community/cm-macd-custom-mtf-v5.ts: "_CM_MacD_Ult_MTF_V2.1" by ChrisMoody
+src/community/cm-macd-custom-mtf.ts: "MacD Custom Indicator-Multiple Time Frame+All Available Options!" by ChrisMoody
+src/community/cm-oldschool-projected-high-low.ts: "CM_OldSchool_Projected_high_Low" by ChrisMoody (Created by ChrisMoody 7-21-2014. Daily, Weekly, Monthly, Quarterly, Yearly Projected Highs and Lows. Obtained formula from Larry Williams, original formula from Owen Taylor.)
+src/community/cm-parabolic-sar.ts: "CM_Parabolic SAR" by ChrisMoody (Created By ChrisMoody on 7/25/2014)
+src/community/cm-pivot-points-custom.ts: "CM_Pivot Points_Custom" by ChrisMoody
+src/community/cm-pivot-points-filtered.ts: "CM_Pivot Points_M-W-D-4H-1H_Filtered" by ChrisMoody
+src/community/cm-price-action.ts: "CM_Price-Action-Bars" by ChrisMoody
+src/community/cm-rsi-2-lower.ts: "_CM_RSI_2_Strat_Low" by ChrisMoody
+src/community/cm-rsi-2-upper.ts: "_CM_RSI_2_HB_MA" by ChrisMoody
+src/community/cm-rsi-ema.ts: "CM_RSI Plus EMA" by ChrisMoody
+src/community/cm-sling-shot.ts: "CM Sling Shot System" by ChrisMoody
+src/community/cm-stoch-highlight.ts: "CM_Stochastic Highlight Bars" by ChrisMoody
+src/community/cm-stochastic-mtf.ts: "CM Stochastic Multi-TimeFrame" by ChrisMoody
+src/community/cm-time-lines.ts: "CM_Time Based Vertical Lines" by ChrisMoody
+src/community/cm-ultimate-ma-mtf-v2.ts: "CM_Ultimate_MA_MTF_V2" by ChrisMoody
+src/community/cm-ultimate-rsi-mtf.ts: "CM_Ultimate RSI Multi Time Frame" by ChrisMoody
+src/community/cm-vix-fix-v3-upper-text-plots.ts: "CM_Williams_Vix_Fix_V3_Upper_Text-Plots" by ChrisMoody (Created By ChrisMoody on 3-3-2015 To Go With Lower Indicator...Or Use Seperately)
+src/community/code-for-all-4-forex-sessions-w-background.ts: "Code for All 4 Forex Sessions W/ Background Highlight!!!" by ChrisMoody (Created by user ChrisMoody 2-17-2014)
+src/community/code-plots-high-low-open-close-daily-weekly.ts: "Code Plots - High, Low, Open, Close—Daily, Weekly, & Monthly!!!" by ChrisMoody
+src/community/colored-volume.ts: "Colored Volume Bars" by LazyBear
+src/community/combined-up-down-with-volume.ts: "Combined Up down with volume" by ChartMantra_
+src/community/combo-oscillator-macd-stoch-rsi-ema.ts: "Combo Oscillator - MACD + Stoch + RSI + EMA" by Gauder84
+src/community/community-moneyline.ts: "Community MoneyLine" by rafstar_kaczmarek
+src/community/consecutive-candles-devisso.ts: "Consecutive Candles DevisSo" by engineerofmoney
+src/community/coral-trend.ts: "Coral Trend Indicator" by LazyBear
+src/community/crossover-emmm.ts: "Crossover EMMM" by NunyadzilaTrading
+src/community/crt-indicator.ts: "CRT indicator" by INTELA
+src/community/custom-buy-and-sell-signal-with-body-ratio-and-rsi.ts: "Custom Buy and Sell Signal with Body Ratio, RSI, and Dynamic Volume Condition" by am-solaris
+src/community/customizable-rsi-stochrsi-double-confirmation.ts: "Customizable RSI/StochRSI Double Confirmation" by smile_bad_day
+src/community/cvd-big-trade-detector-by-hk.ts: "Big Trade CVD (Floating Bars)" by colacorn (© HK)
+src/community/cvd-divergence-background-by-hk.ts: "CVD Divergence Background By HK" by colacorn (© HK)
+src/community/cvd-polarity-indicator.ts: "CVD Polarity Indicator (Rolling Smoothed)" by Cruiser
+src/community/cvd-rupward.ts: "CVD (Cumulative Volume Delta)" by RUpward
+src/community/cycle-low-v5-john-k.ts: "Cycle Low (RSI + StochRSI) – v1.1 (Strict + Score, Overlay)" by John_Kal
+src/community/dan-s-ironclad-ob-simple.ts: "Dan's Ironclad OB - Simple" by hynaxiii
+src/community/decisionpoint-volume-swenlin-trading.ts: "DecisionPoint Volume Swenlin Trading Oscillator [LazyBear]" by LazyBear
+src/community/decode-moving-average-toolkit.ts: "DECODE Moving Average Toolkit" by decodejar
+src/community/delta-manipulation-footprint.ts: "Delta Manipulation Footprint" by destrobr0685
+src/community/delta-rsi-oscillator.ts: "Delta-RSI Oscillator" by tbiktag (© tbiktag)
+src/community/delta-volume-rsi.ts: "Delta Volume RSI" by destrobr0685
+src/community/delta-zones-buy-sell-pressure.ts: "Delta Zones Buy/Sell Pressure" by NathanTradeus
+src/community/demand-index.ts: "Demand Index (James Sibbet)" by conair
+src/community/demand-supply-zones.ts: "Supply & Demand Zones [BacktestBot]" by BacktestBot (© BacktestBot)
+src/community/dip-rip-patterns-the-quant-science.ts: "Dip & Rip Patterns [The Quant Science]" by thequantscience
+src/community/directional-logistic-oscillator.ts: "Directional Logistic Oscillator | GainzAlgo" by GainzAlgo
+src/community/disparity-index.ts: "Disparity Index" by HPotter (Copyright by HPotter v1.0 12/09/2014. The related article is copyrighted material from Stocks & Commodities Dec 2009.)
+src/community/divergence-indicator.ts: "Divergence Indicator (any oscillator)" (community, Pine v4)
+src/community/dmi-adx-levels.ts: "Directional Movement Index + ADX + Ploted KEYLEVEL" by console
+src/community/dmi-delta-by-0xjcf.ts: "DMI Delta by 0xjcf" by J_O_S_E_
+src/community/donchian-custom.ts: "CM_Donchian Channels Modified" by ChrisMoody
+src/community/donchian-reversal-signals-with-labels.ts: "Donchian Reversal Signals with Labels" by Trader-Hitesh
+src/community/dope-dpo.ts: "Dope DPO" by Sherlock_MacGyver
+src/community/dual-ema-trend-ribbon.ts: "Dual EMA Trend Ribbon (Multi-Timeframe Trend Confirmation)" by Aleksin_Aleksandar
+src/community/dynamic-linear-regression-channels.ts: "Dynamic Linear Regression Channels" by iravan
+src/community/dynamic-stop-loss-take-profit.ts: "Dynamic Stop Loss & Take Profit" by criptoblast2
+src/community/dynamic-testing.ts: "Profit Nomad Testing 2 - with Buy and Sell" by ProfitNomad
+src/community/dynamic-volume-profile-oscillator.ts: "Dynamic Volume Profile Oscillator | AlphaAlgos" by AlphaNatt
+src/community/e9-bollinger-range.ts: "E9 Bollinger Range" by E9XBT
+src/community/eagles-compass.ts: "Eagles Compass" by zenmarkets
+src/community/early-pivot-alert-v1a.ts: "Early Pivot Alert (price-quantum reversal) • v1a (arrows only)" by dirkbiebaut
+src/community/effective-fvg-indicator-imran.ts: "Effective FVG Indicator" by imrancrypto
+src/community/efficiency-ratio-trend.ts: "Efficiency Ratio Trend [Achira Meegasthanne]" by achirameegasthanne
+src/community/ehlers-adaptive-rsi.ts: "Ehlers Adaptive RSI" by Julien_Exe (@ Julien_Eche)
+src/community/ehlers-instantaneous-trend.ts: "Ehlers Instantaneous Trend [LazyBear]"
+src/community/ehlers-mesa-ma.ts: "Ehlers MESA Adaptive Moving Average" by LazyBear
+src/community/ehlers-stochastic-cg.ts: "Ehlers Stochastic CG Oscillator [LazyBear]"
+src/community/elite-oscillator-pro.ts: "Elite Oscillator Pro" by Alpha_Wizard (© 2026 Not Alpha)
+src/community/elliott-impulse-engine.ts: "Elliott Impulse Engine [WillyAlgoTrader]" by WillyAlgoTrader
+src/community/elliott-wave-oscillator-lazybear.ts: "Elliot Wave Oscillator [LazyBear]" by LazyBear
+src/community/elliott-wave-oscillator-signals-by-dgt.ts: "Elliott Wave Oscillator Signals by DGT" by dgtrd (© dgtrd)
+src/community/elliott-wave-oscillator.ts: "Elliot Wave Oscillator" by Koryu
+src/community/elliptic-curve-sar.ts: "Elliptic Curve SAR" by TEDCORP2
+src/community/ema-cloud-trend.ts: "EMA Cloud Trend ─ Clean BUY/SELL" by ZkalishTR
+src/community/ema-enveloper.ts: "EMA Enveloper" (community)
+src/community/ema-ma-crossover.ts: "EMA & MA Crossover" (community)
+src/community/ema-multi.ts: "EMA 20/50/100/200" (community)
+src/community/ema-ribbon.ts: "EMA Ribbon" (community)
+src/community/ema-rsi-autotrade-webhook-varun.ts: "EMA + RSI Autotrade Webhook - Varun" by varuns_back
+src/community/ema-vwma-atr-smoothed-buysell-tom-zeng-202509.ts: "EMA + ATR Smoothed BuySell (merged) - Modified" by zengtom
+src/community/ema-wave.ts: "EMA Wave Indicator [LazyBear]" community indicator
+src/community/ema21-pullback-buy.ts: "EMA21 Pullback Buy" by Kennedy08
+src/community/engulfing-candle-indicator.ts: "Engulfing Candle Indicator" by The_Forex_Steward (Created by D'Andre B)
+src/community/engulfing-sweep-v6-bars-only.ts: "Engulfing + Sweep (Confirmed Only) v6 — bars only" by fanta-grapefruit
+src/community/enhanced-klse-banker-flow-oscillator.ts: "Advanced Banker Chip Detector Pro" by Dr_Leong_Yee_Rock
+src/community/enhanced-vfi-buyer-seller-pressure.ts: "Enhanced VFI Buyer/Seller Pressure" by ask2maniish
+src/community/enhanced-vsa-volume-candle-colors-with-ma-selection.ts: "Enhanced VSA Volume & Candle Colors with MA Selection" by ViZiV
+src/community/entry-points.ts: "Entry points" (community)
+src/community/entry-signals-long-short.ts: "Entry Signals (Long/Short)" by tradegear9
+src/community/entry-tp-sl-alert-bands.ts: "Entry / TP / SL Alert Bands (Simple & Stable)" by drlicht1
+src/community/erd-effort-result-diagnostic.ts: "ERD: Effort-Result Diagnostic [Darwinian]" by DarwinDarma
+src/community/eurusd-swing-high-low-projection.ts: "Bikini Bottom Levels" by tiprolin
+src/community/evil-macd-trading-system.ts: "Evil MACD Trading System (Pine Script v6)" by daves723
+src/community/evwma-envelope.ts: "Elastic Volume Weighted Moving Average [LazyBear]" by LazyBear
+src/community/fair-value-gaps-by-dgt.ts: "Fair Value Gaps by DGT" by dgtrd (© dgtrd)
+src/community/faraz-perfect-structure-scalper-long-short.ts: "Faraz Perfect Structure Scalper + Long Short (Indicator Alerts)" by fsaleem03
+src/community/fibonacci-bollinger-bands.ts: "Fibonacci Bollinger Bands" by Rashad
+src/community/fibonacci-entry-bands.ts: "Fibonacci Entry Bands [AlgoAlpha]" by AlgoAlpha (© AlgoAlpha)
+src/community/fibonacci-extension-retracement-pivot-points.ts: "Fibonacci Extention / Retracment / Pivot Points by DGT" by dgtrd (© dgtrd)
+src/community/fibonacci-levels.ts: "Fibonacci levels" (community)
+src/community/fibonacci-structure-engine.ts: "Fibonacci Structure Engine 2.1 [WillyAlgoTrader]" by WillyAlgoTrader
+src/community/fibonacci-time-price-zones.ts: "Fibonacci Time-Price Zones" by xxattaxx
+src/community/fibonacci-zone.ts: "Fibonacci Zone" (community)
+src/community/filter-ribbon.ts: "Filter Ribbon" by c9indicator
+src/community/filter-wave.ts: "Filter Wave" by c9indicator
+src/community/fisher-mpz.ts: "Fisher MPz" by B3AR_Trades
+src/community/fisher-volume-transform-alphanatt.ts: "Fisher Volume Transform | AlphaNatt" by AlphaNatt
+src/community/follow-line.ts: "Follow Line Indicator" by Dreadblitz
+src/community/full-candle-higher-lower.ts: "Full Candle Higher/Lower (No Repeats)" by devtiqo
+src/community/futech-v-spike-v-highlighter.ts: "FuTech : Volume Spike & Volume Highlighter" by Atmiya_aatubhai (© Atmiya_aatubhai)
+src/community/fvg-breakout-breakdown.ts: "FVG Breakout/Breakdown" by ICT_Concept_Trading
+src/community/fvg-candle-highlighter.ts: "FVG Candle Highlighter" by SmellyTaz
+src/community/fx-sniper-t3-cci-copy-strategy.ts: "FX Sniper:  T3-CCI Strategy" by HPotter (Copyright by HPotter v1.0 25/07/2014)
+src/community/fx-sniper-t3-cci.ts: "FX Sniper T3-CCI" community indicator
+src/community/fxn-asian-session-range.ts: "FXN - Asian Session Range" by RobMinty
+src/community/fxn-week-and-day-separator.ts: "FXN - Week and Day Separator" by RobMinty
+src/community/fxshare-cc-reversal.ts: "FxShare - CC Reversal" by FxShareRobots
+src/community/gamma-fibonacci-ema-bands.ts: "Gamma + Fibonacci EMA Bands" by ky_yule1010
+src/community/gamma-hedging-pressure.ts: "Gamma Hedging Pressure PRO (0–100 / 0–100)" by uzair2join
+src/community/gann-high-low.ts: "Gann High Low" by KivancOzbilgic
+src/community/gaussian-acceleration-array.ts: "Gaussian Acceleration Array" by NantzOS (© NantzOS)
+src/community/gaussian-ribbon.ts: "Gaussian Ribbon" by NantzOS (©NantzOS)
+src/community/gbr-micro-kernel-trend.ts: "GBR Micro Kernel Trend [Laplace Smoothing]" by THEGBR
+src/community/gho-t-ema-cloud.ts: "Gho$t EMA Cloud" by Ghostmlt
+src/community/gideons-gold-adx-watchman.ts: "Gideons Gold — ADX Watchman" by gideonsgold
+src/community/global-liquidity-index.ts: "Global Liquidity Index" by QuantitativeAlpha (© QuantitativeAlpha)
+src/community/global-monetary-supply-m2.ts: "Global (World) Monetary Supply M2 (measured in USD)" by miguefinance
+src/community/gmma-daisuke-gewinn.ts: "GMMA" by daisuke_gewinn
+src/community/godmode-4-0-2.ts: "Godmode 4.0.2" by chrysopoetics (Massive thank you to LEGION, LazyBear, xSilas, Ni6HTH4wK, sco77m4r7and, SNOW_CITY, oh92, alexgrover, cI8DH, DonovanWall and shtcoinr for doing the initial builds, building indicators that I incorporated into this script or just generally giving me a hand when needed.)
+src/community/gold-trend-signal-indicator.ts: "Gold Trend Signal" by CsmillrSirrry
+src/community/golden-death-cross-highlighter.ts: "Golden/Death Cross Highlighter" by dripvesting
+src/community/golden-death-cross-with-re-activation.ts: "Golden & Death Cross Re-Activation Ribbon BB [by Oberlunar]" by oberlunar_tr
+src/community/golden-ratio-trend-persistence.ts: "Golden Ratio Trend Persistence [EWT]" by YetAnotherTA (© ZenTrader)
+src/community/gorgo-s-hybrid-oscillator-strategy.ts: "Gorgo's Hybrid Oscillator STrategy" by Gorgomannaro
+src/community/granville-entry-guide.ts: "Granville Entry Guide" by fightpm
+src/community/gridbot-ping-pong.ts: "Gridbot Ping Pong" by xxattaxx
+src/community/guppy-mma.ts: "Guppy MMA [Alpha Extract]" by AlphaExtract
+src/community/guppy-oscillator-revans993.ts: "Guppy Oscillator-REvans993" by REvans993
+src/community/gwap.ts: "GWAP (Gamma Weighted Average Price)" by EdgeTools
+src/community/harmonic-sniper-trigger-pyratime.ts: "Harmonic Sniper Trigger [Fisher]" by PyraTime (© PyraTime)
+src/community/harsi-cbc.ts: "HARSI+CBC" by mehmetbezgincan (This source code is free to use, copy, and alter in any way you choose. ...but credit is always nice :) HARSI Originally by @JayRogers. CBC Flip Originally by @friksa & @AsiaRoo)
+src/community/hash-ribbons.ts: "Hash Ribbons" by capriole_charles
+src/community/heatmap-volume.ts: "Heatmap Volume [xdecow]" by xdecow
+src/community/heiken-ashi-candles.ts: "Heiken Ashi Candles" by CryptoRox
+src/community/heikin-ashi-reversals-with-region-dots.ts: "Heikin-Ashi Reversals with Region & Dots" by theRhinoSlayer
+src/community/heikin-ashi-rsi-oscillator.ts: "Heikin Ashi RSI Oscillator" by JayRogers
+src/community/heikin-line-tb365.ts: "Heikin Line - TB365" by tradebot_365
+src/community/high-low-of-x-bar.ts: "High-Low of X Bar" by sam-austin
+src/community/high-volume-arrow-signals.ts: "High Volume Arrow Signals (Ajustável)" by IdeManson
+src/community/high-volume-buyers-sellers.ts: "High Volume Buyers/Sellers+" by avitawill
+src/community/hilega-milega-rsi-ema-wma-indicator-designed-by-nk.ts: "Hilega-Milega-RSI-EMA-WMA indicator designed by NK" by kshirsagar_n (© NK1356)
+src/community/htc-peppermint-07-cci-w-signal-s-r-rsi.ts: "HTC peppermint_07 CCI w signal + s&r RSI " by peppermint07
+src/community/htf-candles-mini-charts-by-dgt.ts: "HTF Candles by DGT" by dgtrd (© dgtrd)
+src/community/hth-wd-gann-square-root-levels.ts: "HTH - WD Gann Square Root Levels" by tamillselvan
+src/community/hunters-reversal-v2-3.ts: "Hunters Reversal v2.3" by d_jaeger
+src/community/hurst-based-trend-persistence-w-poisson-prediction.ts: "Hurst-Based Trend Persistence w/Poisson Prediction" by garysebastianbrowniii
+src/community/ichimoku-ace-club.ts: "Ichimoku ACE Club" by binhmyco
+src/community/ichimoku-ema-bands.ts: "Ichimoku EMA Bands" (community)
+src/community/ichimoku-hpotter.ts: "Ichimoku2c" (Ichimoku) by HPotter (Copyright by HPotter v1.0 23/05/2014)
+src/community/ichimoku-kinko-hyo.ts: "Moving Averages and Ichimoku Kinko Hyo" by insideandup (© Nathan J. Hart (insideandup). "One Half" color scheme by Son A. Pham.)
+src/community/ict-liquidity-sweep-swing-fail-pattern-v-1.ts: "SMC Target Liquidity V.35 (Manual Distance Control)" by wut_trader
+src/community/ict-rtm-price-action-indicator.ts: "ICT & RTM Price Action Indicator" by behradmojtahedi
+src/community/ict-sessions.ts: "ICT Sessions [Killzones]" by leonsholo (Created By BryceWH, modified by @leonsholo, adapted from Chris Moody's original indicator HLOC)
+src/community/ift-stoch-rsi-cci.ts: "Inverse Fisher Transform COMBO" by KivancOzbilgic (creator John Ehlers) (author @KivancOzbilgic, creator John EHLERS)
+src/community/ifvg-sniper-entry-engine.ts: "IFVG Sniper Entry Engine [trade_w_samet]" by tradewsamet
+src/community/indicador-millo-sma20-sma200-ao-rsi-m1.ts: "Crypto M1 - SMA20 SMA200 RSI50 AO confirm (cooldown)" by hernangarcia_78
+src/community/indicator-elder-impulse-system.ts: "Elder Impulse System [LazyBear]" by LazyBear (@author LazyBear)
+src/community/indicator-hawkeye-volume-indicator.ts: "HawkEye Volume Indicator [LazyBear]" by LazyBear (@author LazyBear. If you use this code, in its original or modified form, do drop me a note. Thx.)
+src/community/indicators-traders-dynamic-index-hlctrends.ts: "Indicators: Traders Dynamic Index, HLCTrends and Trix Ribbon" by LazyBear
+src/community/indicators-volume-weighted-macd-histogram.ts: "Volume Weighted MACD [LazyBear]" by LazyBear
+src/community/infinite-ema-with-alpha-control.ts: "Infinite EMA with Alpha Control" by Sesilya
+src/community/inside-bar-ind-alert.ts: "Inside Bar (Body-based) Ind/Alert" by s_b_j
+src/community/inside-outside-bars.ts: "Inside / Outside Bars" by Iggy-
+src/community/instantaneous-trendline-with-cloud.ts: "Instantaneous Trendline with Cloud v2" by Sesilya
+src/community/institutional-composite-moving-average.ts: "Institutional Composite Moving Average (ICMA) [Volume Vigilante]" by VolumeVigilante (© VolumeVigilante)
+src/community/institutional-macd.ts: "Institutional MACD (Z-Score Edition) [VolumeVigilante]" by VolumeVigilante (© VolumeVigilante | Trade Smart. Trade Vigilantly.)
+src/community/institutional-volume-rsi.ts: "Institutional Volume RSI [Adaptive]" by abgthecoder
+src/community/intraday-ts-bb.ts: "Intraday TS ,BB + Buy/Sell +Squeeze Mom.+ adx-dmi" (community)
+src/community/is-it-time-for-a-pullback-check-bars-since-ma-test.ts: "Is it Time for a Pullback? Check Bars Since MA Test" by TradeStation
+src/community/isolated-peak-bottom.ts: "Isolated Peak and Bottom" (community) by KivancOzbilgic
+src/community/kalman-filter-trend-breakers.ts: "Kalman Filter Trend Breakers v1.1" by kypexin (original Kalman filter calculations (c) loxx; Kalman Filter Trend Breakers (c) kypexin 2025-01-29)
+src/community/kalman-hull-bands-for-loop-rakoquant.ts: "RakoQuant | Kalman Hull Bands For Loop" by RakoQuant (© RakoQuant)
+src/community/kaufman-trend-strength-signal.ts: "Kaufman Trend Strength Signal" by PakunFX
+src/community/kd-newautotrade-for-future-trading-heikin-ashi-candles.ts: "KD-NewAutoTrade for Future Trading - Heikin Ashi candles" by krish16887
+src/community/kdj-indicator-iamaltcoin.ts: "KDJ Indicator - @iamaltcoin" by iamaltcoin (This script is released free of charge with no warranty. Please leave a not to the author of this script if it is used whole or in part.)
+src/community/kdj.ts: "KDJ Indicator" by KingThies
+src/community/kerpd-noise-filter-kaufman-efficiency-ratio-and-price-density.ts: "KERPD Noise Filter - Kaufman Efficiency Ratio and Price Density" by SensitiveSuit
+src/community/key-levels-spacemanbtc-idwm.ts: "Key Levels SpacemanBTC IDWM" by spacemanbtc
+src/community/key-tdi.ts: "Key_TDI" by Fibonacci_Code
+src/community/keyzone.ts: "Keyzone" by Uttaya
+src/community/l1-moving-average-fingerprint-for-long-entry.ts: "L1 Moving Average Fingerprint for Long Entry" by blackcat1402
+src/community/laguerre-kalman-adaptive-filter-alphanatt.ts: "Laguerre-Kalman Adaptive Filter | AlphaNatt" by AlphaNatt
+src/community/laguerre-rsi.ts: "laguerre RSI v4" by TheLark
+src/community/lance-algo.ts: "[imba]lance algo" by IMBA_TRADER
+src/community/leledc-levels.ts: "Leledc Levels" (community)
+src/community/lgmm-multivariate-poly-latent-states.ts: "LGMM (flat buffers) — multivariate poly + latent states" by vsov
+src/community/linear-regression-blend-candles.ts: "Regression Blend Candles [Adaptive]" by B3AR_Trades
+src/community/linear-regression-candles.ts: "Linear Regression Candles" (community)
+src/community/linear-regression-channel-curve-slope-by-dgt.ts: "Linear Regression Channel / Curve / Slope by DGT" by dgtrd (© dgtrd)
+src/community/liquidity-entry-zones.ts: "Liquidity Entry Zones [trade_w_samet]" by tradewsamet
+src/community/liquidity-indicator.ts: "Liquidity Indicator" by The_Forex_Steward (Script created by D'Andre B.)
+src/community/liquidity-pools-pro.ts: "Liquidity Pools Pro [WillyAlgoTrader]" by WillyAlgoTrader
+src/community/liquidity-sentiment-profile-lupen.ts: "Liquidity Sentiment Profile | LUPEN" by Horazio (@LUPEN)
+src/community/liquidity-sweep-confirmation.ts: "Liquidity Sweep Confirmation" by filipiti
+src/community/liquidity-trap-reversal-bot.ts: "Liquidity Trap & Reversal bot [Point algo]" by pointalgo
+src/community/logistic-rsi-stoch-roc-ao-by-dgt.ts: "Logistic RSI, STOCH, ROC, AO, ... by DGT" by dgtrd (© dgtrd)
+src/community/long-short-dom.ts: "Long Short dom" by Robin-Hood-trading
+src/community/luxy-big-beautiful-dynamic-orb.ts: "Luxy BIG beautiful Dynamic ORB" by orenluxy
+src/community/luxy-super-duper-supertrend-predictor-engine.ts: "Luxy Super-Duper SuperTrend Predictor Engine" by orenluxy
+src/community/ma-adx.ts: "Moving Average ADX" (community)
+src/community/ma-colored.ts: "Moving Average Colored EMA/SMA" (community)
+src/community/ma-cross-alert-mtf.ts: "Moving Average Cross Alert, Multi-Timeframe (MTF) (by ChartArt)" by ChartArt
+src/community/ma-cross-with-displacement.ts: "[TehThomas] - MA Cross with Displacement" by TehThomas
+src/community/ma-deviation-rate.ts: "Moving Average Deviation Rate" (community)
+src/community/ma-ribbon-5ema-20ema-50sma-200ema.ts: "5 EMA | 20 EMA | 50 SMA | 200 EMA" by vamsinelluri7
+src/community/ma-shaded-fill.ts: "Moving Average Shaded Fill Area Crossover" (community)
+src/community/macd-4c.ts: "MACD 4C" by vkno422
+src/community/macd-adx-pro-by-eternyworld.ts: "Macd + Adx Pro by @Eternyworld" by ETERNYWORLD
+src/community/macd-bb.ts: "AK MACD BB INDICATOR" by Algokid
+src/community/macd-crossover.ts: "MACD Crossover" community indicator
+src/community/macd-dema.ts: "MACD DEMA" community indicator
+src/community/macd-divergence.ts: "MACD Divergences by @DaviddTech" (community, Pine v4)
+src/community/macd-irtov.ts: "MACD (Buy & Sell signals)" by irtov
+src/community/macd-sniper.ts: "MACD Sniper [trade_lexx]" by trade_lexx
+src/community/macd-v.ts: "MACD-V (Volatility Normalized MACD)" by KivancOzbilgic
+src/community/macd-vxi.ts: "MACD VXI" community indicator
+src/community/macd-with-crossings-and-above-below-zero.ts: "MACD With Crossings and Above Below Zero" by Kgroomes
+src/community/macd-x-more-than-macd-by-dgt.ts: "MACD-X, More Than MACD by DGT" by dgtrd (© dgtrd)
+src/community/macd-xd.ts: "MACD XD" by Zen_Formless
+src/community/macdas.ts: "MACDAS"
+src/community/machine-learning-supertrend.ts: "Machine Learning Supertrend [Aslan]" by Zimord
+src/community/madrid-ma-ribbon-bar-v2.ts: "Madrid MA Ribbon Bar v2" by Madrid
+src/community/madrid-trend-squeeze.ts: "Madrid Trend Squeeze"
+src/community/magnet-force-rsi-filter-v6.ts: "Magnet Force + RSI Filter V6" by mehmetbezgincan
+src/community/maket-strat-absorption-bubbles.ts: "Maket Strat Absorption Bubbles" by samb817
+src/community/mama-fama.ts: "MAMA - FAMA (Ehlers) [KN]" by KatherinaNote
+src/community/manipulation-candle.ts: "[RealEdgeFX] - Manipulation Candle" by DrauzioFx
+src/community/mark-minervini-buy-signal.ts: "Mark Minervini Buy Signal" by Dr_Leong_Yee_Rock
+src/community/market-cipher-a-free-version-1-1.ts: "Market Cipher A free version 1.1" by falconCoin
+src/community/market-cipher-a.ts: "VuManChu Cipher A" (overlay=true)
+src/community/market-cipher-b-free-version-with-buy-and-sell.ts: "Market Cipher B  Free version with Buy and sell" by falconCoin (@author LazyBear. If you use this code in its original/modified form, do drop me a note.)
+src/community/market-cipher-b.ts: "VuManChu Cipher B + Divergences" (community)
+src/community/market-pulse-pro.ts: "Market Pulse-X" by Canhoto-Medium
+src/community/market-structure-confluence.ts: "Market Structure Confluence [AlgoAlpha]" by AlgoAlpha
+src/community/martell-mnq-quantum-scalper-pro.ts: "Martell MNQ Quantum Scalper Pro" by JMartell
+src/community/marubozu-detector.ts: "Marubozu Detector" by toppermost
+src/community/matrix-series.ts: "Matrix Series" (community)
+src/community/mavilimw.ts: "MavilimW" by KivancOzbilgic
+src/community/mechart-moving-average-and-above-v1-1.ts: "MechArt Moving Average and % Above V1.1" by MechArt_
+src/community/mesa-adaptive-ehlers-flow.ts: "MESA Adaptive Ehlers Flow | AlphaNatt" by AlphaNatt
+src/community/mfi-nexus-pro.ts: "MFI Nexus Pro [trade_lexx]" by trade_lexx
+src/community/mfi-seiglerj.ts: "MFI [seiglerj]" by seiglerj
+src/community/minervini-trend-template-screener.ts: "Minervini Trend Template Screener (v5)" by hibinomasakazu1991
+src/community/minimalist-doji-highlighter.ts: "Minimalist Doji Highlighter" by SensitiveSuit
+src/community/mirage-liquidity-sweep-pro.ts: "Mirage Liquidity Sweep Pro [WillyAlgoTrader]" by WillyAlgoTrader
+src/community/modified-heikin-ashi.ts: "CM_Modified_HeikinAshi" by ChrisMoody
+src/community/momentum-acceleration-by-dgt.ts: "Momentum Acceleration by DGT" by dgtrd (© dgtrd)
+src/community/money-flow-extended.ts: "Money Flow Extended" by alexrainman
+src/community/money-flow-index-alerts.ts: "Money Flow Index + Alerts" by DreamsDefined
+src/community/money-flow-pulse.ts: "Money Flow Pulse" by TheLeadingIndicator (Open Source | Designed by Adrian Dyer for "The Leading Indicator", Engineered by PineForge Laboratory (2025))
+src/community/moneyball-ema-macd-indicator.ts: "Moneyball EMA-MACD indicator [VinnieTheFish]" by VinnieTheFish
+src/community/most-moving-average-screener.ts: "MOST + Moving Average Screener" by KivancOzbilgic
+src/community/most-rsi.ts: "MOST on RSI" (community, Pine v5)
+src/community/moving-average-candles.ts: "Moving Average Candles" by aleskxyz
+src/community/moving-average-exponential-x-4.ts: "Moving Average Exponential x 4" by krogsgard
+src/community/moving-average-shaded-fill-area-crossover-ema.ts: "Moving Average Shaded Fill Area Crossover EMA Color - Editable" by aballard11
+src/community/moving-vwap-kama-cloud.ts: "Moving VWAP-KAMA Cloud" by SovereignCharts
+src/community/mtf-order-block-finder.ts: "MTF Order Block Finder" by DasanC
+src/community/multi-kernel-regression.ts: "Multi Kernel Regression [ChartPrime]" by ChartPrime
+src/community/multi-oscillator-adaptive-kernel-alphaalgos.ts: "Multi-Oscillator Adaptive Kernel | Opus" by AlphaNatt
+src/community/multiple-exponential-fibnonacci-moving-averages.ts: "Multiple Exponential Fibnonacci Moving Averages" by LensOfChartist
+src/community/multiple-ma.ts: "Multiple Moving Averages" (community)
+src/community/murreys-math-osc.ts: "UCS_Murrey's Math Oscillator V2" (community)
+src/community/muses-afl-script.ts: "Muses afl script" by mostafa47ab (indicator title "L1 Filter Sig")
+src/community/mushir-s-inside-candle-indicator.ts: "Inside Candle Indicator (Chart Timeframe)" by mushirinamdar
+src/community/no-wick-candles.ts: "No wick candles" by KORD_ (Created by KORD)
+src/community/normalized-candles-rsi.ts: "Normalized Candles RSI [Jamallo]" by Jamallo22
+src/community/normalized-qqe.ts: 
+src/community/ny-orb-fakeout-detector.ts: "NY ORB + Fakeout Detector" by STEFANGAS
+src/community/oa-smes.ts: "OA - SMES" by onurag
+src/community/obv-ad-oscillators-with-dual-smoothing-options.ts: "OBV & AD Oscillators with Dual Smoothing Options" by hollowwick (indicator title "OBV, AD, VPT & CDV Oscillators  |  Jerk Flow Stack")
+src/community/obv-custom-ma-strategy.ts: "OBV + Custom MA Strategy" by Rafiki-is-Trading
+src/community/obv-gizmo.ts: "OBV (Delta or regular)" by GizmoTheInvestor
+src/community/obv-macd.ts: community indicator
+src/community/obv-oscillator-lazybear.ts: "On Balance Volume Oscillator [LazyBear]" by LazyBear
+src/community/obv-oscillator.ts: community indicator
+src/community/obvx-conviction-bias.ts: "OBVX Conviction Bias" by TheLeadingIndicator (Open Source | Designed by Adrian Dyer for "The Leading Indicator", Engineered by PineForge Laboratory (2025))
+src/community/opal.ts: "Opal " by FlyingSeaHorse
+src/community/open-interest-stochastic-money-flow-index.ts: "Open Interest Stochastic Money Flow Index" by Noldo (uses the "LibraryCOT" library)
+src/community/opening-range-breakout-with-2-profit-targets.ts: "Opening Range Breakout with 2 Profit Targets." (_CM_Opening-Range-Final) by ChrisMoody
+src/community/orb-opening-range-breakout.ts: "ORB" by zzzcrypto123
+src/community/order-block-finder-gold-projectsyndicate.ts: "ProjectSyndicate Gold Order Block Finder" by ProjectSyndicate
+src/community/orderblocks-open-source.ts: "Orderblocks (Nephew_Sam_) - Open source" by nephew_sam_
+src/community/oscillator-matrix.ts: "Oscillator Matrix [Alpha Extract]" by AlphaExtract
+src/community/paft.ts: "PAFT — Price Action Follow-Through" by TREESinvest
+src/community/parabolic-stoch-sar-visualizer.ts: "Parabolic Stoch SAR Visualizer" by BOSWaves
+src/community/pcr-market-regime-indicator.ts: "PCR Market Regime Indicator" by Aleksin_Aleksandar
+src/community/percentile-based-bb-trend-mattes.ts: "Percentile-Based BB% Trend - Mattes" by Mattes00
+src/community/percentile-rank-oscillator.ts: "Percentile Rank Oscillator (Price + VWMA)" by exploretranspose
+src/community/perfect-hammer-pattern-indicators-and-alerts.ts: "Perfect Hammer Pattern" by girishptryambakee
+src/community/perfect-rsi.ts: "Perfect RSI" by HabibiBudo
+src/community/pipstocrat-market-participant-analysis.ts: "Pipstocrat Market Participant Analysis" by Delast2
+src/community/pivot-point-hpotter.ts: "Pivot Point" by HPotter (Copyright by HPotter v1.0 10/07/2014)
+src/community/poc-volume-bar.ts: "POC Volume Bar (Highest Volume in Range)" by greatbrownball
+src/community/pocket-pivot-breakout.ts: "Pocket Pivot Breakout" by simatricks
+src/community/polynomial-trend-exhaustion-divergence.ts: "Polynomial Trend Exhaustion & Divergence" by B3AR_Trades
+src/community/ppo-alerts.ts: "PPO Divergence Alerts" community indicator
+src/community/ppo-divergence.ts: "Pekipek's PPO Divergence BETA" by Pekipek
+src/community/precision-sniper.ts: "Precision Sniper [WillyAlgoTrader]" by WillyAlgoTrader
+src/community/premier-rsi.ts: "Premier RSI Oscillator [LazyBear]"
+src/community/premier-stochastic.ts: "Premier Stochastic Oscillator [LazyBear]"
+src/community/premium-trade-zones.ts: "RSI Neon Pipe (14/21/50) — Trade Zones (Customizable)" by ENTRYLAB
+src/community/price-acceleration-indicator.ts: "Price Acceleration Indicator" by PHICAPITALINVESTMENTS (Phi Capital Investments)
+src/community/price-action-signals-filtered-ema.ts: "Price Action Signals Filtered +EMA" by Aleksin_Aleksandar
+src/community/price-contraction-expansion.ts: "Price Contraction / Expansion" by destrobr0685
+src/community/price-divergence-detector.ts: "Price Divergence Detector V3.2 revised by JustUncleL" by JustUncleL (original author RicardoSantos)
+src/community/price-flow-buy-sell.ts: "Price Flow - Buy Sell" by IVTrader1990
+src/community/price-momentum-oscillator.ts: "DecisionPoint Price Momentum Oscillator [LazyBear]"
+src/community/pring-special-k-a2m.ts: "Pring Special K|a2m" by ask2maniish
+src/community/pro-scalper-2-minutestf-by-ayoob.ts: "Pro Scalper - 2 MinutesTF by Ayoob" by FGMNDFBF
+src/community/probabilities-module-the-quant-science.ts: "Win Rate % [The Quant Science]" by thequantscience
+src/community/pullback-sar.ts: "Pullback SAR" by szymonsobkowiak
+src/community/pullback-scalp-trade-v2.ts: "Pullback Scalp Trade V2" by Sinyalbak_App
+src/community/pulse-range.ts: "Pulse Range" by MarketStructureLab
+src/community/pump-dump-detector.ts: "Pump & Dump Detector (sensitive)" by btcpayer
+src/community/q-wave.ts: "Q Wave" by Quantora (© Quantora)
+src/community/qg-particle-oscillator.ts: "QG-Particle Oscillator" by QuantG
+src/community/qqe-cross.ts: "QQE Cross" by JustUncleL
+src/community/qqe-mod.ts: "QQE MOD"
+src/community/qtechlabs-machine-learning-logistic-regression-indicator.ts: "Q# ML Logistic Regression Indicator [Lite]" by QTechLabsInfo (© Q# Tech Labs 2025)
+src/community/quant-vwap-system-3-8.ts: "Quant Z-Score Squeeze [Gold Edition]" by CustomQuantLabs (published as "Quant VWAP System 3.8")
+src/community/quantum-regression-oscillator.ts: "Quantum Regression Oscillator [ICN]" by abgthecoder
+src/community/quantumtrend-swiftedge.ts: "QuantumTrend SwiftEdge" by SwiftEdge
+src/community/quasimodo-pattern.ts: "Quasimodo Pattern" by anodrr2
+src/community/r-r-trading-system-framework.ts: "R:R Trading System Framework" by carnagecain
+src/community/r-trend-exhaustion.ts: "%R Trend Exhaustion [upslidedown]" by upslidedown (© upslidedown)
+src/community/range-filter-buy-sell-5min.ts: "Range Filter Buy and Sell 5min" by PHVNTOM_TRADER (original script by DonovanWall, adapted by guikroth)
+src/community/range-identifier.ts: "Range Identifier [LazyBear]"
+src/community/range-tightening-indicator.ts: "Range Tightening Indicator (RTI)" by Ollie_AllCaps
+src/community/rbt-strategy.ts: "LuckyFX RBtrader strategy" by luckykoshti
+src/community/rci-3lines.ts: "RCI3lines" by Jadbrother (modified by gero)
+src/community/rcyc-bullish-bearish-indicator.ts: "RCYC - Bullish Bearish Indicator" by bizarro29
+src/community/readyfor401ks-just-tell-me-when.ts: "ReadyFor401ks Just Tell Me When!" by ReadyFor401k
+src/community/realtime-volume-bars.ts: "Volume with Market Buy/Sell and Neutral Volume Split" by the_MarketWhisperer
+src/community/relative-strength-index-divergences-libertus.ts: "Relative Strength Index - Divergences - Libertus" by Libertus (Copyright by Libertus - 2021)
+src/community/relative-volume-indicator.ts: "Relative Volume Indicator (RVOL)" by AlgoCollective
+src/community/renko-compression-index.ts: "Renko Compression Index (RCI)" by nasu_is_gaji
+src/community/renko-flip-alert.ts: "Renko Flip Alert (Traditional Only)" by deephrenology
+src/community/renko-moving-average-rmi-alert-r3-by.ts: "Renko+Moving Average+RMI Alert R3 by JustUncleL" by JustUncleL
+src/community/retail-vs-banker-net-positions-symmetry-break.ts: "Retail vs Banker Net Positions – Symmetry Break" by JasonHyde
+src/community/reversal-candle-setup.ts: "Reversal Candle Pattern SetUp" (community)
+src/community/reversal-scalper-2-0-adib-noorani.ts: "Reversal Scalper 2.0- Adib Noorani" by AdibNoorani
+src/community/rhokeo-vw-rsi-histogram-for-cumulative-delta-by-zeiirman.ts: "Rhokeo-VW-RSI Histogram" by nabil007
+src/community/robby-dss-bressert-colored-dots.ts: "Robby DSS Bressert Colored Dots" by huatzhi
+src/community/ross-cameron-inspired-day-trading-strategy.ts: "Ross Cameron-Inspired Day Trading Strategy" by manaziir
+src/community/rrr-ema-ignition-buy-sell.ts: "RRR EMA Ignition BUY & SELL (Sideways-Proof)" by RAGSTER123
+src/community/rsi-adx-atr-18-01-25.ts: "RSI + ADX + ATR 15-01" by dipak11298
+src/community/rsi-adx-atr-combo.ts: "RSI + ADX + ATR Combo" by shawasutosh
+src/community/rsi-bands.ts: "RSI Bands [LazyBear]"
+src/community/rsi-bars-onlyflow.ts: "RSI Bars - OnlyFlow" by ofderk
+src/community/rsi-bb-dispersion.ts: "RSI + BB (EMA) + Dispersion"
+src/community/rsi-bb-stddev-signal.ts: "RSI BB StdDev Signal" by trade_lexx (Pine title "RSI Signal [trade_lexx]")
+src/community/rsi-candles.ts: "RSI Chart Bars" by Glaz
+src/community/rsi-divergence.ts: "RSI Divergence"
+src/community/rsi-entry-engine.ts: "RSI Entry Engine [trade_w_samet]" by tradewsamet
+src/community/rsi-hash-capital.ts: "RSI [Hash Capital Research]" by Hash_Capital
+src/community/rsi-histoalert.ts: "RSI HistoAlert Strategy" by HPotter (Copyright by HPotter v1.0 07/08/2014)
+src/community/rsi-ma-cross-divergence-signal.ts: "RSI MA Cross + Divergence Signal (fixed)" by noxum
+src/community/rsi-modified.ts: "Barchart RSI Modified" by Santos_Trader_PT
+src/community/rsi-perfect-flip-dots.ts: "RSI (Kernel Optimized) | Flux Charts + PERFECT Flip Dots" by debanshuchanda6
+src/community/rsi-snabbel.ts: "RSI Snabbel"
+src/community/rsi-strategy.ts: "Strategy RSI" by HPotter (Copyright by HPotter v1.0 19/05/2014)
+src/community/rsi-supply-demand.ts: "RSI Supply/Demand" by shtcoinr / Lij_MC
+src/community/rsi-support-resistance-by-dgt.ts: "RSI Support & Resistance by DGT" by dgtrd (© dgtrd)
+src/community/rsi-zone-step-lines.ts: "RSI Zone Step Lines" by Devjames
+src/community/rvol-effort-matrix.ts: "RVOL Effort Matrix" by TheLeadingIndicator (Open Source | Designed by Adrian Dyer for "The Leading Indicator", Engineered by PineForge Laboratory (2025))
+src/community/saty-atr-levels.ts: "Saty ATR Levels" by satymahajan (Copyright (C) 2022 Saty Mahajan)
+src/community/saty-pivot-ribbon.ts: "Saty Pivot Ribbon" by satymahajan (Copyright (C) 2022-2025 Saty Mahajan)
+src/community/savitzky-golay-hampel-filter-alphanatt.ts: "Savitzky-Golay Hampel Filter | AlphaNatt" by AlphaNatt
+src/community/scalp-pro.ts: "Scalp Pro" by ovelix
+src/community/scalping-pullback-tool.ts: "Scalping PullBack Tool R1.1 by JustUncleL" by JustUncleL
+src/community/scalping-swing-trading-tool-r1-4-by-justunclel.ts: "Scalping Swing Trading Tool R1-6 by JustUncleL" by JustUncleL
+src/community/scalping-tool-dynamic-tp-sl.ts: "Scalping Tool with Dynamic Take Profit & Stop Loss" by TruFREND
+src/community/scottgo-advanced-macd.ts: "SCOTTGO Advanced MACD" by SCOTTGO (indicator title "MACD: Clean Visuals (Fixed Arrows)")
+src/community/self-aware-trend-system.ts: "Self-Aware Trend System [WillyAlgoTrader]" by WillyAlgoTrader
+src/community/sell-buy-rates.ts: "Sell / Buy Rates" by LonesomeTheBlue
+src/community/session-liquidity.ts: "Session Liquidity" by Infinity_Trading_ (© Infinity_Trading_)
+src/community/setup-9-1-ema-50.ts: "Setup 9.1 (Larry Williams) + EMA 50" by oDouglasAlex
+src/community/sexi-super-exhaustion-indicator.ts: "SExI - Super Exhaustion Indicator [Da_Prof]" by Da_Prof
+src/community/sharpe-ratio-v4.ts: "Sharpe Ratio v4 INDI" by Zettt
+src/community/sharpshooter-30-ema-distance.ts: "Sharpshooter 30" by hrak22
+src/community/simple-moving-averages.ts: "Simple Moving Averages" (community)
+src/community/sl-4-emas-2-smas-crossover-signals.ts: "Enhanced 4EMA, 2SMA with Filters" by MVP202020205
+src/community/slow-heiken-ashi.ts: "Slow Heiken Ashi" (community)
+src/community/slow-stochastic.ts: "Slow Stochastic" by Oshri17
+src/community/sma-angle-alerts.ts: "MA Angle Alerts (SMA, EMA, VWMA, WMA)" by readysetfire
+src/community/sma-dma-crossing-signal.ts: "SMA DMA Market Signals" by tradingqueen18
+src/community/smart-breakout-targets.ts: "Smart Breakout Targets [WillyAlgoTrader]" by WillyAlgoTrader
+src/community/smart-mcdx-final-pro.ts: "Smart MCDX FINAL PRO" by Sachse-1980
+src/community/smart-trader-episode-03-by-ata-sabanci.ts: "Smart Trader, Episode 03, by Ata Sabancı | Candles and Tradelines" by ata_sabanci
+src/community/smart-trader-episode-06-isotropic-trend-lines.ts: "Smart Trader, Episode 06, Isotropic Trend Lines" by ata_sabanci
+src/community/smoothed-heiken-ashi.ts: "Smoothed Heiken Ashi Candles v1" by jackvmk
+src/community/source-aligned-oscillators.ts: "Oscillators for Divergences" by QuantNomad
+src/community/spira-alligator.ts: "Spira Alligator" by Markedsignaler
+src/community/spx500-quick-drop-rise-alerts.ts: "SPX500 Quick Drop & Rise Alerts" by PaperChains
+src/community/squeeze-channel.ts: "Squeeze Channel" by B3AR_Trades
+src/community/squeeze-momentum-indicator-version2-by-k-van.ts: "Squeeze Momentum Indicator [LazyBear] Version2 by KıvanÇ fr3762" by KivancOzbilgic (@author LazyBear, modified by KıvanÇ @fr3762 on twitter)
+src/community/squeeze-momentum-v2.ts: "Squeeze Momentum V2 with Divergence" by JOEXYZzz (based on "Squeeze Momentum Indicator" by LazyBear)
+src/community/squeeze-momentum.ts: "Squeeze Momentum Indicator" by LazyBear
+src/community/ssl-channel.ts: "SSL channel"
+src/community/ssl-hybrid-advanced.ts: "SSL HYBRID Advanced" by traderharikrishna (after "SSL Hybrid" by Mihkel00) (Advanced By Trader Hari Krishna; SSL HYBRID By Mihkel00; VAMA: Copyright © 2019 to present, Joris Duyck (JD); JMA: Copyright © 2018 Alex Orekhov (everget), Copyright © 2017 Jurik Research and Consulting.)
+src/community/ssl-hybrid-scalper.ts: "SSL Hybrid Scalper" by nabeel8369
+src/community/ssl-hybrid.ts: "SSL Hybrid" by Mihkel00
+src/community/statistical-price-deviation-index.ts: "Statistical Price Deviation Index (MAD/VWMA)" by exploretranspose
+src/community/stc-indicator-a-better-macd.ts: "STC Indicator - A Better MACD [SHK]" by shayankm
+src/community/stoch-pop-1.ts: "CM_Stochastic POP Method 1" by ChrisMoody
+src/community/stoch-pop-2.ts: "CM_Stochastic POP Method 2" by ChrisMoody
+src/community/stoch-vx3.ts: "Stoch VX3"
+src/community/stochastic-momentum-index.ts: "Stochastic Momentum Index (SMI)"
+src/community/stop-take-bounds.ts: "Stop/Take Bounds" by Y_Goldman
+src/community/strat-assistant.ts: "Strat Assistant" by rickyzcarroll (© rickyzcarroll)
+src/community/strong-burst-fader-projectsyndicate.ts: "Strong Burst Fader" by ProjectSyndicate
+src/community/strong-demands-supplies-liquidity-zonas-de.ts: "Strong Demands & Supplies + Liquidity | Zonas de Compra e Venda" by Luis_TudoSobreTrading
+src/community/super-sma-5-8-13-ema-20-200-regime-filter.ts: "Super SMA 5 8 13 + EMA 20/200 Regime Filter (ALIZET)" by afdzjr69 (Owner: ALIZET)
+src/community/super-trend-v.ts: "Super trend V" by RafaelZioni
+src/community/supertrend-cci.ts: "BEST Supertrend CCI" by Daveatt
+src/community/supertrend-channels.ts: "SuperTrend Channels" (community)
+src/community/supply-demand-zones-pro.ts: "Supply Demand Zones PRO" by ProjectSyndicate
+src/community/sweep-engulf-2-candle.ts: "Sweep Engulf 2 Candle" by gastrophollic
+src/community/sweep-engulf-choch.ts: "Sweep Engulf CHoCH" by gastrophollic
+src/community/swing-points.ts: "Swing Points" by CrossTradeTeam
+src/community/swing-support-and-resistance.ts: "Swing Support and Resistance [Vijay]" by VSB-2024
+src/community/tasc-2025-02-autocorrelation.ts: "TASC 2025.02 Autocorrelation Indicator" by PineCodersTASC
+src/community/tasc-2025-06-cybernetic-oscillator.ts: "TASC 2025.06 Cybernetic Oscillator" by PineCodersTASC
+src/community/tasc-2025-09-the-continuation-index.ts: "TASC 2025.09 The Continuation Index" by PineCodersTASC
+src/community/tasc-2026-01-the-reversion-index.ts: "TASC 2026.01 The Reversion Index" by PineCodersTASC
+src/community/tasc-2026-04-a-synthetic-oscillator.ts: "TASC 2026.04 A Synthetic Oscillator" by PineCodersTASC
+src/community/tasc-2026-05-the-autotune-filter.ts: "TASC 2026.05 The AutoTune Filter" by PineCodersTASC
+src/community/tasc-2026-09-adaptive-supersmoother.ts: "TASC 2026.09 Adaptive SuperSmoother" by PineCodersTASC
+src/community/td-macd.ts: 
+src/community/tdi-rsi.ts: "TDI - Traders Dynamic Index [Goldminds]" by thienlovv (TDI by Goldminds, modified by Jakub a Babo)
+src/community/tdi-traders-dynamic-index-rsi-divergences-buy.ts: "TDI - Traders Dynamic Index + RSI Divergences + Buy/Sell Signals" by ZyadaCharts (Credits to LazyBear and JustUncleL.. more features added by ZyadaCharts)
+src/community/the-mean-goose-v1.ts: "The Mean Goose v1" by FattyGuinness
+src/community/the-strat.ts: "The Strat" by shayy110
+src/community/three-bar-reversal-continuation.ts: "Three-Bar Reversal/Continuation" by abuzka
+src/community/three-moving-averages.ts: "Three Moving Averages" (community)
+src/community/tight-range-display-with-background.ts: "Tight Range Display with Background" by rakeshhelva
+src/community/tillson-t3.ts: "Tillson T3" by KivancOzbilgic (fr3762)
+src/community/time-based-alerts-for-trading-windows.ts: "Time-based Alerts for Trading Windows" by xhmxdir
+src/community/tma-bands.ts: "TMA Bands"
+src/community/tma-overlay.ts: "TMA Overlay" by ArtyFXC
+src/community/tmo.ts: "TMO (True Momentum Oscillator)" by Coulisnosaj
+src/community/tonyux-ema-scalper.ts: "Tony's EMA Scalper - Buy / Sell" (community)
+src/community/top-bottom-candle.ts: "UCS_Top & Bottom Candle" (community)
+src/community/tops-bottoms.ts: "Tops/Bottoms" (community)
+src/community/traders-dynamic-index-indicator-alert-v0-1-by.ts: "Traders Dynamic Index Indicator Alert v1.3 by JustUncleL" by JustUncleL
+src/community/tradingmoja-sqzmom-adx.ts: "TradingMoja / SQZMOM ADX " by Trading_Moja
+src/community/trailing-stop-loss-indicator-by-k-van-fr3762.ts: "Trailing Stop Loss Indicator by KıvanÇ fr3762" by KivancOzbilgic
+src/community/transient-zones.ts: "Transient Zones v1.1" by Jurij (community)
+src/community/trend-channels-with-liquidity-breaks.ts: "Trend Channels With Liquidity Breaks [ChartPrime]" by ChartPrime
+src/community/trend-direction-helper.ts: "Trend Direction Helper" by Daveatt (zig zag by Ricardo Santos, pivot levels from Backtest Rookies)
+src/community/trend-double-pullback-v1-0.ts: "Trend Double Pullback [Stable 20]" by puduxbt
+src/community/trend-magic.ts: "Trend Magic"
+src/community/trend-meter.ts: "Trend Meter" by Lij_MC
+src/community/trend-predictor-ribbon.ts: "Trend Predictor Ribbon Clone - Fixed" by ronitjain18
+src/community/trend-pulse-oscillator.ts: "[CT] Trend Pulse Oscillator" by ChaosTrader63
+src/community/trend-scalper.ts: "Trend Scalper" by abedmahmood
+src/community/trend-strength-direction.ts: "Trend Strength/Direction" by ddcakez
+src/community/trend-trader.ts: "Trend Trader Strategy" by HPotter
+src/community/trend-with-adx-ema-buy-sell-signals.ts: "Trend with ADX/EMA - Buy & Sell Signals" by RMPM
+src/community/trendlines-2x.ts: "Trendlines 2x +" by Lij_MC (copy of "Trendlines - JD" by Duyck; trend candles from UCS_Trend by ucsgears)
+src/community/trendlines-jd.ts: "Trendlines - JD" by Duyck (© Copyright 2019 to present, Joris Duyck (JD))
+src/community/trendmasterpro-fekonomi.ts: "TrendMasterPro_Fekonomi" by fekonomi
+src/community/trendshift-detector.ts: "TrendShift Detector" by GIANESELLI
+src/community/trendsync-buy-sell-by-simply-dante-fx.ts: "TRENDSYNC BUY/SELL BY SIMPLY_DANTE-FX" by Simply_Dante-fx
+src/community/triple-doji-sequence.ts: "Triple Doji Sequence" by Marc_Thiart
+src/community/triple-ma-forecast.ts: "Triple MA Forecast" by yatrader2 (community)
+src/community/true-high-low-rsi-for-divergence.ts: "True High/Low RSI for Divergence" by Lakt_
+src/community/true-range-expansion.ts: "True Range eXpansion" by Sherlock_MacGyver
+src/community/ttm-squeeze-greeny.ts: "TTM Squeeze" by Greeny
+src/community/ultimate-buy-sell.ts: "Ultimate Buy and Sell Indicator"
+src/community/ultimate-moving-average-mtf.ts: "Ultimate Moving Average-Multi-TimeFrame-7 MA Types" by ChrisMoody
+src/community/unicorn-setup-detector.ts: "Unicorn Setup Detector" by mohammedazizabid
+src/community/universal-large-orders-proxy-fabio-valentini-chat-gpt-recreation.ts: "Universal Large Orders Proxy" by boss11233
+src/community/uptrick-volatility-reversion-bands.ts: "Uptrick: Volatility Reversion Bands" by Uptrick
+src/community/ut-bot-trend-volume.ts: "Pure UT Bot - Signals Only" by BhargavMeghnathi
+src/community/ut-bot.ts: "UT Bot Alerts"
+src/community/variable-ma.ts: "Variable Moving Average" by LazyBear
+src/community/varis-zones.ts: "VARIS Zones" by IAmTheLiquidity2
+src/community/vdub-binary-pro-3-v2.ts: "VDUB_BINARY_PRO_3_V2" by vdubus
+src/community/vdub-sniper.ts: "Vdub FX SniperVX2 Color v2" by Vdubus
+src/community/vdub-trend-master-v-v1-v2-v3.ts: "vdub_Trend_Master_v  /  v1 / v2 / v3" by vdubus
+src/community/vdubus-binarypro.ts: "vdubus BinaryPro - Indicators 1 & 2" (community)
+src/community/vervoort-ha-oscillator.ts: "Vervoort Heiken Ashi Longterm Candlestick Oscillator [LazyBear]"
+src/community/vim.ts: "VIM (Volume in Money)" by tbtb1111
+src/community/volatility-band-cloud-with-overextension-signals.ts: "Volatility Band Cloud with Overextension Signals" by Retire_by_50
+src/community/volatility-quality.ts: "Volatility Quality [Alpha Extract]" by AlphaExtract
+src/community/vold-ratio-histogram.ts: "VOLD Ratio Histogram V2 - [Th16rry] " by Th16rry (© Th16rry)
+src/community/volume-accumulation-pct.ts: "Volume Accumulation Percentage Indicator [LazyBear]"
+src/community/volume-alert.ts: "Volume Alert" by oDouglasAlex
+src/community/volume-and-volatility-ratio-indicator-wodi.ts: "Volume and Volatility Ratio Indicator-WODI" by W0DI
+src/community/volume-bars-color.ts: "Volume Bars Color" by Evgenyc111
+src/community/volume-based-support-resistance-zones.ts: "Volume-based Support & Resistance Zones V2" by tommyf1001 (Original script is thanks to synapticex and additional modifications is thanks to Lij_MC.)
+src/community/volume-buy-sell-split.ts: "[Top] Volume Buy/Sell Split" by LHAMA-Trading
+src/community/volume-candle-coloring-v5.ts: "Volume Candle Coloring v5 (BARCOLOR STABLE)" by sugogou
+src/community/volume-candle-highlighter.ts: "Volume Candle Highlighter" by Dougie_dee
+src/community/volume-colored-bars.ts: "Volume Based Coloured Bars" (community)
+src/community/volume-comparison-with-buyer-seller-pressure.ts: "Volume Comparison with Buyer/Seller Pressure" by ask2maniish
+src/community/volume-flow-indicator.ts: "Volume Flow Indicator [LazyBear]"
+src/community/volume-flow-v3.ts: "Volume Flow v3" by DepthHouse / oh92 (community)
+src/community/volume-profile-free-pro-by-rrb.ts: "Volume Profile Free Pro by RRB" by RagingRocketBull
+src/community/volume-profile-free-ultra-sli.ts: "Volume Profile Free Ultra SLI by RRB" by RagingRocketBull
+src/community/volume-profile-heatmap.ts: "Volume Profile Heatmap [KEYALGOS]" by KeyAlgos (Visuals & Gradient Logic: Original. Performance Optimizations & Architecture: Credited to u/Mess_Hot (Reddit))
+src/community/volume-profile-per-day-with-support.ts: "VP-Period" by juliangonzaconde (© juliangonzaconde)
+src/community/volume-profile-pivot-anchored.ts: "Volume Profile, Pivot Anchored by DGT" by dgtrd (© dgtrd)
+src/community/volume-spike-indicator.ts: "Volume Spike Indicator" by rikyu04
+src/community/volume-variation-index-indicator.ts: "Volume Variation Index [The Quant Science]" by thequantscience
+src/community/volume-weighted-ma-crossover.ts: "Volume-Weighted MA Crossover [AlphaAlgos]" by AlphaNatt
+src/community/volume-weighted-macd-v2-vwmacdv2-by-kivan.ts: "VOLUME WEIGHTED MACD V2" by KivancOzbilgic (created by Buff DORMEIER; author: KIVANC @fr3762 on twitter)
+src/community/volume-weighted-pivot-bands.ts: "Volume-Weighted Pivot Bands" by LeafAlgo
+src/community/volume-weighted-rsi.ts: "Volume Weighted RSI (VW RSI)" by CsokosGeza
+src/community/volume-with-alert.ts: "Volume with Alert" by BullBearSR
+src/community/volume-with-ema-and-coloring-rules.ts: "Volume with EMA and Coloring Rules" by itisfilipe
+src/community/volumetric-compressed-ma.ts: "Volumetric Compressed MA" by serkany88
+src/community/volumetric-entropy-index.ts: "Volumetric Entropy Index" by Sherlock_MacGyver
+src/community/volumetric-tensegrity.ts: "Volumetric Tensegrity" by TheLeadingIndicator (Open Source | Designed by Adrian Dyer for "The Leading Indicator", Engineered by PineForge Laboratory (2025))
+src/community/vw-macd-v2.ts: "Volume Weighted MACD V2" community indicator
+src/community/vwap-dual-ma-ribbon-tracker-pro.ts: "VWAP & Dual MA Ribbon Tracker Pro" by Simon20cent
+src/community/vwap-mtf.ts: "VWAP MTF" by TheYangGuizi
+src/community/vwap-mvwap-ema-crossover.ts: "VWAP/MVWAP/EMA CROSSOVER" by DerrickLaFlame
+src/community/vwap-stdev-bands-v2-mod.ts: "VWAP Stdev Bands v2 Mod" by TheYangGuizi
+src/community/vwap-supply-demand-zones-pro.ts: "VWAP Supply & Demand Zones PRO" by Finntech1
+src/community/vwrsi-crossovers-extremes.ts: "VWRSI Crossovers & Extremes [The AI Trading Desk]" by TheAITradingDesk
+src/community/waddah-attar-explosion.ts: "Waddah Attar Explosion V2 [SHK]" by LazyBear/ShayanKM
+src/community/wae-sniper-scalp-xauusd-m1-tuned.ts: "WAE Sniper Scalp – XAUUSD M1 (Tuned)" by khonthailoei19071983
+src/community/wavelet-trend-ml-integration.ts: "Wavelet-Trend ML Integration [Alpha Extract]" by AlphaExtract
+src/community/wavetrend-oscillator-divergence-direction.ts: "Oscilador WaveTrend" (WaveTrend Oscillator + Divergence + Direction Detection + Alerts) by Dreadblitz
+src/community/wavetrend-oscillator-wt.ts: "WaveTrend [LazyBear]" by LazyBear (@author LazyBear. If you use this code in its original/modified form, do drop me a note.)
+src/community/wavetrend.ts: "WaveTrend with Crosses" by LazyBear
+src/community/weierstrass-function.ts: "Weierstrass Function (Fractal Cycles)" by fract
+src/community/weighted-percentile-nearest-rank.ts: "Weighted percentile nearest rank" by gorx1
+src/community/weis-wave-volume-lazybear.ts: "Weis Wave Volume [LazyBear]" by LazyBear
+src/community/weis-wave-volume.ts: "Weis Wave Volume" (community)
+src/community/whale-activity-impact-oscillator.ts: "Whale Activity Impact Oscillator" by mdeacey
+src/community/whale-volume-absorption-aggression-maxmaserati-3-0.ts: "Whale Volume Absorption & Aggression @MaxMaserati 3.0" by MaxMaserati
+src/community/williams-bbdiv-signal.ts: "Williams Signal [trade_lexx]" by trade_lexx
+src/community/williams-combo.ts: "Bill Williams. Alligator, Fractals & Res-Sup combined" by vlkvr (Pine v3)
+src/community/williams-percent-range-with-threshold.ts: "Williams Percent Range with Threshold" by xdextra
+src/community/williams-vix-fix.ts: "CM_Williams_Vix_Fix" by ChrisMoody
+src/community/wlsma-fast-approximation.ts: "WLSMA: fast approximation" by gorx1
+src/community/xauusd-buy-sell-alerts-with-sl-tp.ts: "XAUUSD Buy/Sell Alerts with SL & TP" by alexandrossolomou1
+src/community/xauusd-family-scalping.ts: "XAUUSD Family Scalping (5min)" by cupra_inc
+src/community/z-score-stdema-bands.ts: "Z-Score STDEMA Bands" by TiagoTF
+src/community/z-score.ts: "Z-Score" by joecalledher
+src/community/zero-lag-ema.ts: "Almost Zero Lag EMA [LazyBear]" by LazyBear (@author LazyBear)
+src/community/zero-lag-hma-trend-suite.ts: "Uptrick: Zero Lag HMA Trend Suite" by Uptrick
+src/community/zero-lag-liquidity.ts: "Zero Lag Liquidity [AlgoAlpha]" by AlgoAlpha
+src/community/zero-lag-macd.ts: "Zero Lag MACD Enhanced - Version 1.2" by AC (based on Glaz)
+src/community/zigzag-multiple-methods-forecast-patterns.ts: "[RS]ZigZag Multiple Methods - Forecast - patterns - labels" by RicardoSantos
+src/community/zigzag-percent-reversal-forecast-patterns.ts: "[RS]ZigZag Percent Reversal - Forecast - patterns - labels" by RicardoSantos
+src/community/zvol-z-score-volume-heatmap.ts: "ZVOL — Z-Score Volume Heatmap" by TheLeadingIndicator (Open Source | Designed by Adrian Dyer for "The Leading Indicator", Engineered by PineForge Laboratory  (2025))
+
+====================================================================================================
+Mozilla Public License 2.0 (653 files)
+====================================================================================================
+src/community/10x-bull-vs-bear-vp-intraday-sessions.ts: "Bull Vs. Bear Market Intraday Sessions [Kioseff Trading]" by KioseffTrading (© KioseffTrading)
+src/community/3-bar-reversal.ts: "3 Bar Reversal" by abbadon9 (© abbadon9)
+src/community/3-confirmation-bear.ts: "3 Confirmation Bear" by AirianM (© AirianM)
+src/community/3-confirmation-bull.ts: "3 Confirmation Bull" by AirianM (© AirianM)
+src/community/3-in-1-custom-moving-average-indicator.ts: "3-in-1 Custom Moving Average Indicator" by Mr-Fish (© Mr-Fish)
+src/community/3rd-wave.ts: "3rd Wave" by LonesomeTheBlue (© LonesomeTheBlue)
+src/community/absorption-arrows-v2.ts: "Absorption Arrows v2" by WaveWalker1
+src/community/absorption-bubbles.ts: "Absorption Bubbles" by profitprotrading (© profitprotrading)
+src/community/accurate-swing-trading.ts: "Accurate Swing Trading System" (community)
+src/community/actually-engulfing-candlesticks.ts: "Actually Engulfing Candlesticks" by llbot (© llbot)
+src/community/adaptive-ehlers-filtered-percentile.ts: "Adaptive Ehlers Filtered Percentile" by SchizoQuant (© SchizoQuant)
+src/community/adaptive-hull-ma.ts: "72s: Adaptive Hull Moving Average+" by io72signals
+src/community/adaptive-ml-trailing-stop.ts: "Adaptive ML Trailing Stop [BOSWaves]" by BOSWaves (© BOSWaves)
+src/community/adaptive-pivot-zones.ts: "Adaptive Pivot Zones" by Uncle_the_shooter (© Uncle_the_shooter)
+src/community/adaptive-trend-flow.ts: "Adaptive Trend Flow [QuantAlgo]" by QuantAlgo
+src/community/adjusted-rsi.ts: "Adjusted RSI - [JTCAPITAL]" by JTCapitalNL (© JTCapitalNL)
+src/community/adr-average-daily-range-by-mikec.ts: "ADR% - Average Daily Range % by MikeC (AKA TheScrutiniser)" by TheScrutiniser (Original: alpine_trader. Amended 08/12/20 by TheScrutiniser, MikeC on advise from GlinckEastwoot)
+src/community/advanced-macd-pro-t3-themed.ts: "Advanced MACD Pro (WhiteStone_Ibrahim) - T3 Themed" by WhiteStone_Ibrahim (© WhiteStone_Ibrahim)
+src/community/advanced-volume-driven-breakout-signals.ts: "Advanced Volume-Driven Breakout Signals" by VolumeVigilante (© VolumeVigilante)
+src/community/adx-and-di.ts: "ADX and DI for v4" by BeikabuOyaji (© BeikabuOyaji)
+src/community/adx-extreme-zones-divergences.ts: "ADX Extreme Zones + Divergences [tradeviZion]" by TradeVizion (© TradeVizion)
+src/community/aegis-prime-flow.ts: "Aegis Prime Flow [wjdtks255]" by wjdtks255 (© wjdtks255)
+src/community/aggregated-scores-oscillator.ts: "Aggregated Scores Oscillator [Alpha Extract]" by AlphaExtract
+src/community/aggressive-pullback-indicator.ts: "Aggressive Pullback Indicator" by ZenAndTheArtOfTrading
+src/community/ai-engulfing.ts: "AI-EngulfingCandle" (community)
+src/community/ai-infinity.ts: "AI Infinity" by jonathanalbrecht_trader (© Jonny86FXPro)
+src/community/ai-trading-assistant-v2.ts: "AI Trading Assistant v2" by Alchemical_Carpenter
+src/community/al-brooks-ii-ioi-oo.ts: "Al Brooks II.IOI.OO" (Pine title "Al Brooks 连续模式") by JimmC98 (© JimmC98)
+src/community/al-po-s-arithmetic-mean.ts: "Enhanced Arithmetic Mean by @nocachy" by sequentialvision (©nocachy)
+src/community/alma-bands.ts: "🌊 ALMA Bands" by B3AR_Trades
+src/community/alpha-sutte-model.ts: "Alpha-Sutte Model" by SegaRKO (© SegaRKO)
+src/community/alpha-trend.ts: "AlphaTrend" by KivancOzbilgic
+src/community/alphatrend-screener.ts: "AlphaTrend - Screener" by KivancOzbilgic (Created & Developed by : Kıvanç Özbilgiç (@KivancOzbilgic); Screener Panel & Adjustments: @dg_factor)
+src/community/anchored-bollinger-band-range.ts: "Anchored Bollinger Band Range [SS]" by Steversteves (© Steversteves)
+src/community/apex-volatility-squeeze-breakout.ts: "Apex Volatility Squeeze & Breakout [Pineify]" by Pineify
+src/community/asdqwe123-2-0.ts: "Purple Cloud 2.0 [ATP]" by luvuoov (algotradepro)
+src/community/ask-weighted-averages.ts: "Ask-Weighted Averages (No Labels)" by DinoTradez (© DinoTradez)
+src/community/atr-bands.ts: "ATR Bands" by TheTrdFloor (© TheTrdFloor)
+src/community/atr-hema.ts: "ATR HEMA [SeerQuant]" by SeerQuant
+src/community/atr-plus.ts: "ATR+ (Stop Loss Indicator)" by ZenAndTheArtOfTrading
+src/community/atr-rope.ts: "ATR Rope" by SamRecio
+src/community/atr-scaled-deviation-oscillator.ts: "ATR-Scaled Deviation Oscillator" by C_H_I_P_A
+src/community/atr-trailing-stoploss.ts: "ATR Trailing Stoploss" by ceyhun (© ceyhun)
+src/community/atr-trend-color.ts: "ATR Trend Color" by Aleksin_Aleksandar (© Aleksin_Aleksandar)
+src/community/atr-volatility-and-trend-analysis.ts: "ATR Volatility and Trend Analysis" by dchunt-stack (© dchunt-stack. Copyright © 2025 dchunt-stack. All rights reserved)
+src/community/atr20-sma-x3-5-trailing-line.ts: "ATR20 SMA x3.5 Trailing Line" by hibinomasakazu1991 (© hibinomasakazu1991)
+src/community/aura-adaptive-statistical-smoother.ts: "Aura: Adaptive Statistical Smoother [Pineify]" by Pineify (© Pineify)
+src/community/aura-sentiment-risk-flow.ts: "Aura Sentiment & Risk Flow [Pineify]" by Pineify (© Pineify)
+src/community/aura-trend-candlestick-matrix.ts: "Aura Trend & Candlestick Matrix [Pineify]" by Pineify (© Pineify)
+src/community/aura-vortex-oscillator.ts: "Aura Vortex Oscillator [Pineify]" by Pineify (© Pineify)
+src/community/auto-avwap-with-breakout-screener.ts: "Auto AVWAP (Anchored-VWAP) with Breakout Screener" by manoharvs (© Electrified (electrifiedtrading))
+src/community/auto-fib-retracement-alerts.ts: "Auto Fib Retracement Alerts" by DevLucem (© LucemAnb)
+src/community/auto-fib.ts: "Auto Fibonacci" (community)
+src/community/auto-trendlines-support-resistance-signal.ts: "Auto TrendLines [TradingFinder] Support Resistance Signal Alerts" by TradingFinder
+src/community/automated-z-scoring.ts: "Automated Z-scoring - [JTCAPITAL]" by JTCapitalNL (© JTCapitalNL)
+src/community/average-candle-bodies-range.ts: "+ Average Candle Bodies Range" by ClassicScott (Assembled by ©ClassicScott)
+src/community/average-sentiment-oscillator.ts: "Average Sentiment Oscillator" (community)
+src/community/balanced-price-range.ts: "Balanced Price Range - BPR [TFO]" by tradeforopp (© tradeforopp)
+src/community/banker-fund-flow.ts: "[blackcat] L3 Banker Fund Flow Trend Oscillator"
+src/community/bernoulli-process-entropy.ts: "Bernoulli Process - Binary Entropy Function" by kocurekc
+src/community/big-trades-bubbles.ts: "Real-Time Big Trades Bubbles & Absorbtions & Deep Pressure" by samet_lezki (© samet_lezki)
+src/community/biggest-volume.ts: "Biggest Volume" by mikhail_marka (© mikhail_marka)
+src/community/bilateral-filter-for-loop.ts: "Bilateral Filter For Loop [BackQuant]" by BackQuant (© BackQuant)
+src/community/bitcoin-2y-sma-bands-astral-vision.ts: "Bitcoin 2Y-SMA Bands| Astral Vision 🌠💠" by AstralVision (© AstralVision)
+src/community/bitcoin-pi-cycle-top-bottom-indicator-z-score.ts: "Bitcoin: Pi Cycle Top & Bottom Indicator Z Score" by Commandoum (© commandoum; original code by: © Rocheur)
+src/community/bjorgum-key-levels.ts: "Bjorgum Key Levels" by Bjorgum (© Bjorgum)
+src/community/bollinger-bands-flux-charts.ts: "Bollinger Bands (Nadaraya Smoothed) | Flux Charts" by fluxchart (© fluxchart)
+src/community/bollinger-heatmap.ts: "Bollinger Heatmap [Quantitative]" by Quantitative (© Quantitative)
+src/community/breaker-blocks-order-blocks-confirm-bbob-alert.ts: "Breaker Blocks + Order Blocks OverLap ICT [TradingFinder] BBOB" by TradingFinder (© TFlab)
+src/community/breakout-an-reversal-signal-detector-with-colored-in-bar-trends.ts: "Breakout an Reversal Signal Detector with Colored in Bar Trends" by AmGlad_Trader (© AmGlad_Trader)
+src/community/breakout-and-retest-signals.ts: "Breakout and Retest Signals [AlgoAlpha]" by AlgoAlpha
+src/community/breakout-boxes.ts: "Breakout Boxes [ChartPrime]" by ChartPrime (© ChartPrime)
+src/community/breakout-finder.ts: "Breakout Finder" by LonesomeTheBlue (© LonesomeTheBlue)
+src/community/breakout-indicator.ts: "Breakout Indicator" by ZenAndTheArtOfTrading
+src/community/breakout-targets.ts: "Breakout Targets [AlgoAlpha]" by AlgoAlpha (© AlgoAlpha)
+src/community/breakout-volume-delta-flux-charts.ts: "Breakout Volume Delta | Flux Charts" by fluxchart (©fluxchart)
+src/community/btc-logarithmic-regression-quantile-bands-astral-vision.ts: "BTC Logarithmic Regression Quantile Bands | Astral Vision 🌠💠" by AstralVision (© AstralVision)
+src/community/bull-market-support-band.ts: "Bull Market Support Band (20w SMA, 21w EMA)" by zkdev (© zkdev)
+src/community/buy-low-sell-high-composite-upgraded-v6.ts: "Buy Low Sell High Composite Upgraded V6 [kristian6ncqq]" by kristian6ncqq (© kristian6ncqq)
+src/community/buy-the-dip-sell-the-rip.ts: "Buy the Dip & Sell the Rip" by vvedding (© vvedding)
+src/community/buyers-vs-sellers.ts: "Buyers vs Sellers" by davorloncarpetrovic (© davorloncarpetrovic)
+src/community/buying-and-selling-volume-pressure-s-r.ts: "Cumulative Buying and Selling Volume Pressure with Dynamic S/R" by DinoTradez (© DinoTradez)
+src/community/buying-selling-volume.ts: "Buying Selling Volume" by ceyhun (community)
+src/community/buying-vs-selling-moving-averages.ts: "Buying vs Selling Moving Averages (Scalp Meter)" by codycolton97 (© codycolton97)
+src/community/buysell-volume-bar-chart.ts: "BuySell Volume Bar Chart" by roshbiz1408 (©roshbiz1408)
+src/community/candle-buy-sell-support-resistance.ts: "Candle BUY SELL + Support Resistance [v6]" by JohnsonForexTrader (© JohnsonForexTrader)
+src/community/candle-channel.ts: "Candle Channel" by Uncle_the_shooter (© Uncle_the_shooter)
+src/community/candle-range-theory-flux-charts.ts: "Candle Range Theory | Flux Charts" by fluxchart (© fluxchart)
+src/community/candle-spread-oscillator.ts: "Candle Spread Oscillator (CS0)" by RWCS_LTD (© RWCS_LTD)
+src/community/candlestick-reversal.ts: "Candlestick Reversal System" by LonesomeTheBlue (community)
+src/community/carrier-volatility.ts: "Pumori" by et20tradeview (© et20tradeview)
+src/community/cbc-flip-with-volume.ts: "CBC Flip with Volume [Pt]" by PtGambler (© PtGambler)
+src/community/cdc-actionzone-v3-2020.ts: "CDC ActionZone V3 2020" by piriya33 (© piriya33)
+src/community/change-in-state-of-delivery-cisd.ts: "Change in State of Delivery CISD [AlgoAlpha]" by AlgoAlpha (© AlgoAlpha)
+src/community/channels-with-patterns.ts: "Channels With Patterns [ChartPrime]" by ChartPrime (© ChartPrime)
+src/community/clean-buy-sell-pro.ts: "Clean Buy Sell Pro [v6]" by JohnsonForexTrader
+src/community/cm-ultimate-ma-mtf-v4.ts: "_CM_Ultimate_MA_MTF_V4" by ChrisMoody (© ChrisMoody)
+src/community/composite-indicator.ts: "Composite Indicator (CCI + ATR)" by CharLi0t (© Charlie_Cai)
+src/community/consecutive-higher-lower-closings.ts: "Custom Buy/Sell Signal (Alternating Signals)" by rahul_joshi_2 (© rahul_joshi_2)
+src/community/consolidation-zones.ts: "Consolidation Zones - Live" by LonesomeTheBlue (© LonesomeTheBlue)
+src/community/cov-bands-c-h-i-p-a.ts: "COV Bands ~ C H I P A" by C_H_I_P_A (© C_H_I_P_A)
+src/community/crosby-ratio-quantumresearch.ts: "Crosby Ratio | QuantumResearch " by QuantumResearch (© Rocheur)
+src/community/cumulative-delta-volume.ts: "Cumulative Delta Volume" by LonesomeTheBlue ((c) LonesomeTheBlue)
+src/community/cumulative-volume-delta-divergence-periodic.ts: "Cumulative Volume Delta Divergence [TradingFinder] Periodic EMA" by TradingFinder (© TFlab)
+src/community/cumulative-volume-delta-strategy-flux-charts.ts: "Cumulative Volume Delta Strategy | Flux Charts" by fluxchart (© fluxchart)
+src/community/cup-finder.ts: "Cup Finder" by LonesomeTheBlue (© LonesomeTheBlue)
+src/community/cycle-flow-indicator-d-quant.ts: "Cycle & Flow Indicator - D_Quant" by D_QUANT (© D_QUANT)
+src/community/cycle-synced-channel-breakout.ts: "Cycle-Synced Channel Breakout-v1" by TradeTechanalysis (© TradeTechanalysis)
+src/community/daily-weekly-monthly-yearly-opens.ts: "Daily Weekly Monthly Yearly Opens" by sbtnc (© sbtnc)
+src/community/darvas-box.ts: "DARVAS BOX" (community)
+src/community/delta-ladder.ts: "Delta Ladder [Kioseff Trading]" by KioseffTrading (© KioseffTrading)
+src/community/delta-volume-candles.ts: "Delta Volume Candles [LucF]" by LucF
+src/community/dema-flow.ts: "DEMA Flow [Alpha Extract]" by AlphaExtract
+src/community/deviation-symmetry-breaker-c-h-i-p-a.ts: "Deviation Symmetry Breaker ~ C H I P A" by C_H_I_P_A
+src/community/dip-buy-sell-signals.ts: "Dip Buy/Sell Signals (Vix Fix + MA Deviation + TRMAD)" by DotGain (© DotGain)
+src/community/directional-indicator-crossovers-v1.ts: "Directional Indicator Crossovers v1[JopAlgo]" by JopAlgo (© 2025 JopAlgo [JopAlgo]. Concept: Directional Movement Index (DMI) and Average Directional Index (ADX) by J. Welles Wilder Jr. (1978).)
+src/community/divergence-for-many-indicator-v3.ts: "Divergence for many indicator v3" by LonesomeTheBlue (© LonesomeTheBlue)
+src/community/divergence-for-many-indicators-v4.ts: "Divergence for Many Indicators v4" by LonesomeTheBlue (© LonesomeTheBlue)
+src/community/dmi-histogram-indicator.ts: "DMI Histogram Indicator" by Chart0bserver (© Chart0bserver)
+src/community/dn-macd.ts: "DN MACD" by lihulu123 (© lihulu123)
+src/community/dominance-signal-apex.ts: "Dominance Signal Apex [CHE]]" by chervolino (© chervolino)
+src/community/donchian-trend-ribbon.ts: "Donchian Trend Ribbon" by LonesomeTheBlue
+src/community/double-ema-with-pullback-buy-sell-signal.ts: "Double EMA WIth Pullback Buy Sell Signal - Smarter Algo" by hanabil (© hanabil)
+src/community/double-median-atr-bands-misinkomaster.ts: "Double Median ATR Bands | MisinkoMaster" by MisinkoMaster (© MisinkoMaster)
+src/community/double-median-sd-bands-misinkomaster.ts: "Double Median SD Bands | MisinkoMaster" by MisinkoMaster (© MisinkoMaster)
+src/community/double-rsi.ts: "Double RSI" by Clokivez (© Clokivez)
+src/community/double-top-bottom-ultimate.ts: "Double Top/Bottom - Ultimate (OS)" by Trendoscope (© HeWhoMustNotBeNamed)
+src/community/double-zig-zag-with-hhll.ts: "Double Zig Zag with HHLL" by LonesomeTheBlue (© LonesomeTheBlue)
+src/community/dr-idr-v1.ts: "DR/IDR V1.5" by TheMas7er (© TheMas7er and bmistiaen)
+src/community/dual-bayesian-for-loop.ts: "Dual Bayesian For Loop [QuantAlgo]" by QuantAlgo (© QuantAlgo)
+src/community/dual-ma-sd-oscillator.ts: "Dual MA SD Oscillator" by SchizoQuant (© SchizoQuant)
+src/community/dual-rsi-smoother.ts: "Dual RSI Smoother" by TheUltimator5 (© TheUltimator5)
+src/community/dynamic-flow-ribbons.ts: "Dynamic Flow Ribbons [BigBeluga]" by BigBeluga
+src/community/dynamic-fractal-flow.ts: "Dynamic Fractal Flow [Alpha Extract]" by AlphaExtract (© YourName - Dynamic Fractal Flow)
+src/community/dynamic-liquidity-heatmap-profile.ts: "Dynamic Liquidity HeatMap Profile [BigBeluga]" by BigBeluga (© BigBeluga)
+src/community/dynamic-structure-indicator.ts: "Dynamic Structure Indicator" (community)
+src/community/dynamic-supply-and-demand-zones.ts: "Dynamic Supply and Demand Zones [AlgoAlpha]" by AlgoAlpha (© AlgoAlpha)
+src/community/dynamic-support-resistance-zones.ts: "Dynamic Support/Resistance Zones [ChartPrime]" by ChartPrime
+src/community/dynamic-support-resistance.ts: "Dynamic Support & Resistance" by ZenAndTheArtOfTrading
+src/community/dynamic-trend-bands.ts: "Dynamic Trend Bands [ChartPrime]" by ChartPrime
+src/community/dynamic-trend-channel.ts: "Dynamic Trend Channel (DTC)" by JohnsonForexTrader (© JohnsonForexTrader)
+src/community/dynamic-vwap-fair-value-divergence-suite.ts: "Dynamic VWAP: Fair Value & Divergence Suite" by RWCS_LTD (© RWCS_LTD)
+src/community/early-macd-reversal-indicator.ts: "Early MACD Reversal Indicator" by StockSignaler (Created by Chris Guthrie © January 24, 2025)
+src/community/easy-trend-colors.ts: "Easy Entry/Exit Trend Colors (With Alerts)" (community)
+src/community/edward-smart-channel-reversal.ts: "Edward Smart Channel Reversal" by Jos-ProTrader (© Jos-ProTrader)
+src/community/effective-volume-z-score.ts: "Effective Volume Z-Score" by eugencovaci (© eugencovaci)
+src/community/ehlers-adaptive-trend-indicator.ts: "Ehlers Adaptive Trend Indicator [Alpha Extract]" by AlphaExtract (© AlphaExtract)
+src/community/ehlers-maclaurin-ultimate-smoother.ts: "Ehlers Maclaurin Ultimate Smoother [CT]" by Mupsje (© 2024 by Mupsje aka CasaTropical. Based on original work by John F. Ehlers (TASC April 2024, The Ultimate Smoother), provided by PineCoders. Enhanced with Maclaurin Series by Casa Tropical (CT), based on John F. Ehlers' SuperSmoother.)
+src/community/ehlers-regime-dynamic-candles.ts: "Ehlers Regime Dynamic Candles" by sizzlinsoft (© SizzlinSoft)
+src/community/ehlers-reverse-ema.ts: "Ehlers Reverse EMA" by AlgoCollective (© AlgoCollective)
+src/community/elliot-wave-impulse.ts: "Elliot Wave - Impulse" by Trendoscope (© HeWhoMustNotBeNamed)
+src/community/ema-9-26-cross.ts: "EMA 9 / 26 Cross" by h0s1m001 (© h0s1m001)
+src/community/ema-cross-signals.ts: "EMA Cross Signals" by Jos-ProTrader (© Jos-ProTrader)
+src/community/ema-macd-strategy-with-sl-tp.ts: "EMA & MACD Strategy with SL/TP" by mamachi- (© mamachi-)
+src/community/ema-oscillator.ts: "EMA Oscillator [Alpha Extract]" by AlphaExtract
+src/community/ema-rma-clouds-by-alpachino.ts: "EMA/RMA clouds by Alpachino" by Alpachino97 (© Alpachino97)
+src/community/ema-supertrend.ts: "EMA+Super" by All_in_Traders
+src/community/emergent-rays-novathemachine.ts: "Emergent Rays - NovaTheMachine" by NovaTheMachine (© NovaTheMachine)
+src/community/engulfing-sweeps-milana-trades.ts: "Engulfing Sweeps - Milana Trades" by MilanaArsenovna (© MilanaArsenovna)
+src/community/envelope-rsi.ts: "ENVELOPE - RSI - Buy Sell Signals" by Saleh_Toodarvari
+src/community/equalhigh-japanese-triple-rci.ts: "Equalhigh — RCI japonais triple 9/26/52" by Stevesyl (© Stevesyl)
+src/community/erema-signals.ts: "EREMA Signals" by AlgoCollective (© AlgoCollective)
+src/community/euclidean-range.ts: "Euclidean Range [InvestorUnknown]" by InvestorUnknown (© InvestorUnknown)
+src/community/exhaustion-zone.ts: "Exhaustion Zone [by rukich]" by rukich (© rukich)
+src/community/extrapolated-pivot-connector-lets-make.ts: "Extrapolated Pivot Connector - Lets Make Support And Resistances" by alexgrover (© alexgrover)
+src/community/extreme-trend-reversal-points.ts: "Extreme Trend Reversal Points [HeWhoMustNotBeNamed]" by Trendoscope (© HeWhoMustNotBeNamed)
+src/community/fair-value-gaps-flux-charts.ts: "Volumized Fair Value Gaps | Flux Charts" by fluxchart (© fluxchart)
+src/community/faith-indicator.ts: "Faith Indicator" (community)
+src/community/fast-wma.ts: "Fast WMA" by Clokivez (© Clokivez)
+src/community/fastlane.ts: "Fastlane" by HB5 (© HB5)
+src/community/fibo-levels-with-volume-profile-and-targets.ts: "Fibo Levels with Volume Profile and Targets [ChartPrime]" by ChartPrime (© ChartPrime)
+src/community/fibonacci-auto-trend-scouter.ts: "Fibonacci Auto Trend Scouter" by sirkriz ((c) sirkriz)
+src/community/fibonacci-levels-mtf.ts: "Fibonacci levels MTF" by LonesomeTheBlue
+src/community/fibonacci-moving-averages.ts: "Fibonacci Moving Averages [UkutaLabs]" by UkutaLabs (© ukutaindicators)
+src/community/fibonacci-support-resistant-trendline.ts: "Price action as in book: Fibonacci + Support/Resistant + Trendline" by TrendCrypto2022 (@TrendCrypto2022)
+src/community/fibonacci-trend.ts: "Fibonacci Trend [ChartPrime]" by ChartPrime (© ChartPrime)
+src/community/fibsync-dynamicfibsupport.ts: "FibSync - DynamicFibSupport" by mr_uponly (© der chartmeister, © bakeTheCrypto, © mr_uponly)
+src/community/fixed-range-volume-profile-zones.ts: "Fixed-Range Volume-Profile Zones" by RWCS_LTD (© RWCS_LTD)
+src/community/flow-control-oscillator.ts: "Flow Control Oscillator (FCO)" by WalrusQuant (© WalrusQuant)
+src/community/flowshift-oscillator.ts: "FlowShift Oscillator" by BOSWaves (© BOSWaves)
+src/community/fluidtrades-smc-lite.ts: "FluidTrades - SMC Lite " by Pmgjiv (© Pmgjiv)
+src/community/footprint-iq-pro.ts: "Footprint IQ Pro [TradingIQ]" by Trading-IQ (© TradingIQ)
+src/community/for-loop-vote-trailing-stop-miesoncharts.ts: "For-Loop Vote Trailing Stop | Mies" by MiesOnCharts (© MiesOnCharts)
+src/community/force-pulse.ts: "Force Pulse" by Uncle_the_shooter (© Uncle_the_shooter)
+src/community/forecast-oscillator.ts: "Forecast Oscillator" by KivancOzbilgic
+src/community/fourier-series-model-of-the-market.ts: "Fourier Series Model of the Market" by e2e4
+src/community/fractal-strength-oscillator.ts: "Fractal Strength Oscillator" by SurgeQuant (© SurgeQuant)
+src/community/fractals-v9.ts: "[RS]Fractals V9" by RicardoSantos (© RicardoSantos)
+src/community/fractional-ema-kalman-filter.ts: "Kalman D7" by et20tradeview (© et20tradeview)
+src/community/fsvzo.ts: "FSVZO [Alpha Extract]" by AlphaExtract
+src/community/function-savitzky-golay-filter-with-7-vectors-v0.ts: "Function Savitzky Golay with 7 Vectors" by RicardoSantos (© RicardoSantos.)
+src/community/future-trend-channel.ts: "Future Trend Channel [ChartPrime]" by ChartPrime (© ChartPrime)
+src/community/fvg-ifvg-ict-inversion-fair-value-gap-signal.ts: "FVG & IFVG ICT [TradingFinder] Inversion Fair Value Gap Signal" by TradingFinder (© TFlab)
+src/community/fx-market-sessions.ts: "FX Market Sessions" by boitoki (© boitoki)
+src/community/g-score-nal.ts: "G-Score | NAL" by NordicAlphaLab (© NordicAlphaLab)
+src/community/gann-level.ts: "GANN Level" by prabhat76 (© prabhat76)
+src/community/gaps-imbalances-wicks-by-leviathan.ts: "Gaps + Imbalances + Wicks (MTF) - By Leviathan" by LeviathanCapital (© LeviathanCapital)
+src/community/gaussian-channel.ts: "Gaussian Channel [DW]"
+src/community/gaussian-rsi-nal.ts: "Gaussian RSI | NAL" by NordicAlphaLab (© NordicAlphaLab)
+src/community/ghost-tangent-crossings.ts: "Ghost Tangent Crossings [ChartPrime]" by ChartPrime (© ChartPrime)
+src/community/gradient-trend-filter.ts: "Gradient Trend Filter [ChartPrime]" by ChartPrime
+src/community/gravity-well-trend-lyro-rs.ts: "Gravity Well Trend | Lyro RS" by LyroRS (© LyroRS)
+src/community/grid-bot-simulator.ts: "Grid Bot Simulator" by xxattaxx (©mvs1231 || xxattaxx || DisDev)
+src/community/guppy-wave.ts: "Guppy Wave [UkutaLabs]" by UkutaLabs (© UKUTA)
+src/community/h-infinity-volatility-filter.ts: "H-Infinity Volatility Filter [QuantAlgo]" by QuantAlgo (© QuantAlgo)
+src/community/hap-macd.ts: "HaP MACD" by agahakanaga
+src/community/harmonic-pattern-detection-prediction-and.ts: "Harmonic Pattern Detection, Prediction, and Backtesting System" by reees (© reees)
+src/community/harmonic-periodicity-matrix.ts: "Harmonic Periodicity Matrix [Pineify]" by Pineify (© Pineify)
+src/community/heiken-ashi-ribbon.ts: "Heiken Ashi Ribbon [UkutaLabs]" by UkutaLabs (© UkutaLabs)
+src/community/heikin-ashi-colored-regular-ohlc-candles.ts: "Heikin Ashi Colored Regular OHLC Candles" by LuxmiAI (© LuxmiAI)
+src/community/heikin-ashi-doji-with-high-volume.ts: "Heikin Ashi Doji with High Volume" by nwfjf6m8 (© nwfjf6m8)
+src/community/hema-trend-levels.ts: "HEMA Trend Levels [AlgoAlpha]" by AlgoAlpha
+src/community/high-for-loop-misinkomaster.ts: "High For Loop | MisinkoMaster" by MisinkoMaster (© MisinkoMaster)
+src/community/high-probability-order-blocks.ts: "High Probability Order Blocks [AlgoAlpha]" by AlgoAlpha (© AlgoAlpha)
+src/community/higher-high-lower-low-strategy.ts: "Higher High Lower Low Strategy" by LonesomeTheBlue (© LonesomeThecolor.blue)
+src/community/higher-order-orderblocks-breakerblocks-range.ts: "Order Blocks" (published as "Higher order Orderblocks + Breakerblocks + Range + Alerts") by pmk07 (© pmk07. Acknowledgements of the original: Higher Order Pivots by rumpypumpydumpy, Order Blocks by MarkMiddleton2020.)
+src/community/higher-timeframe-high-low.ts: "Higher Timeframe High & Low [ChartPrime]" by ChartPrime (© ChartPrime)
+src/community/hma-breakdown.ts: "HMA Breakdown [NLR]" by NonLinearRookie (© NonLinearRookie)
+src/community/hpdr-bands-indicator.ts: "HPDR Bands Indicator" by afonso_77 (© Trigooo)
+src/community/htf-candle-profile.ts: "HTF Candle Profile [ChartPrime]" by ChartPrime (© ChartPrime)
+src/community/htf-liquidity-levels.ts: "HTF Liquidity Levels" by sbtnc (© sbtnc)
+src/community/ichimoku-oscillator.ts: "Ichimoku Oscillator"
+src/community/ichimoku-score-indicator.ts: "Ichimoku Score [tanayroy]" by tanayroy (© tanayroy)
+src/community/ichimoku-w-heikin-ashi.ts: "Ichimoku w/Heikin-Ashi" by yasujiy (© yasujiy)
+src/community/ict-algorithmic-macro-tracker-by-toodegrees.ts: "ICT Algorithmic Macro Tracker° (Open-Source) by toodegrees" by toodegrees (© toodegrees)
+src/community/ict-auto-validated-smc.ts: "ICT Validated SMC v1.8" by GoodBadBitcoin (© Validated ICT / Smart Money Concepts Indicator v1.8)
+src/community/ict-concept-order-block-fvg-liquidity-sweeps.ts: "ICT Concept [TradingFinder] Order Block | FVG | Liquidity Sweeps" by TradingFinder (© TFlab)
+src/community/ict-everything.ts: "ICT Everything @coldbrewrosh" by coldbrewrosh (©coldbrewrosh)
+src/community/ict-fvg-buy-sell-signals.ts: "ICT FVG Buy/Sell Signals" by svmstellarvisionmedia (© svmstellarvisionmedia)
+src/community/ict-htf-candles.ts: "ICT HTF Candles (fadi)" by fadizeidan (© fadizeidan)
+src/community/ict-institutional-order-flow.ts: "ICT Institutional Order Flow (fadi)" by fadizeidan (© fadizeidan. Displacement logic credit: Visualizing Displacement [TFO])
+src/community/ict-killzones-pivots-tfo.ts: "ICT Killzones & Pivots [TFO]" by tradeforopp (© tradeforopp)
+src/community/ict-power-of-three-flux-charts.ts: "ICT Power Of Three | Flux Charts" by fluxchart (© fluxchart)
+src/community/ict-seek-destroy-profile.ts: "ICT Seek & Destroy Profile [TFO]" by tradeforopp (© tradeforopp)
+src/community/ict-setup-04-sfp-sweep-liquidity-fake-choch.ts: "ICT Setup 04 [TradingFinder] SFP Sweep Liquidity Fake CHoCH/BOS" by TradingFinder (© TFlab)
+src/community/ict-turtle-soup-flux-charts.ts: "ICT Turtle Soup | Flux Charts" by fluxchart (© fluxchart)
+src/community/ict-unicorn-flux-charts.ts: "ICT Unicorn | Flux Charts" by fluxchart (© fluxchart)
+src/community/ict-venom-trading-model-smc-ny-session.ts: "ICT Venom Trading Model [TradingFinder] SMC NY Session 2025Setup" by TradingFinder (© TFlab)
+src/community/iir-one-pole-price-filter.ts: "IIR One-Pole Price Filter [BackQuant]" by BackQuant (© BackQuant)
+src/community/inside-bar-coloring-w-alerts.ts: "Inside Bar Coloring (Real-time + Historical) w/ Alerts" by SpinTrades (Copyright (c) 2025 @SpinTrades)
+src/community/inside-bars.ts: "Inside Bars (Multiple / Consecutive)" by nilstrades_ (© nilstrades_)
+src/community/interpolated-median-volatility-lsma-otto.ts: "Interpolated Median Volatility LSMA | Oquant" by oquant (© otto0)
+src/community/intraday-buy-sell.ts: "Intraday BUY_SELL" (community) by nicks1008
+src/community/intraday-volume-swings.ts: "Intraday Volume Swings" by rumpypumpydumpy
+src/community/intraday-vs-overnight-change-tracker.ts: "Intraday vs Overnight Change Tracker" by TheUltimator5 (© TheUltimator5)
+src/community/intraday-vs-overnight-obv.ts: "Intraday vs Overnight OBV [theUltimator5]" by TheUltimator5 (© TheUltimator5)
+src/community/inverse-fvg-with-rejections.ts: "Inverse FVG with Rejections [TFO]" by tradeforopp (© tradeforopp)
+src/community/ipo-date-screener.ts: "IPO Date Screener" by starshiptrade (© starshiptrade)
+src/community/itg-scalper.ts: "ITG Scalper Buy/Sell [Complector]" by Complector (© Complector)
+src/community/iu-mean-reversion-system.ts: "IU Mean Reversion System" by Shivam_Mandrai (© Shivam_Mandrai)
+src/community/iu-smart-flow-system.ts: "IU Smart Flow System" by Shivam_Mandrai (© Shivam_Mandrai)
+src/community/iv-rank-vixfix-hv-proxy.ts: "IV Rank (tasty-style) — VIXFix / HV Proxy" by steveoptionstrade2025 (© steveoptionstrade2025)
+src/community/john-wick-doji-indicator.ts: "John Wick" by Nossgrr (© Nossgrr)
+src/community/jopa-channel-v1.ts: "JOPA Channel (Dual-Volumed) v1 [JopAlgo]" by JopAlgo (Copyright (c) 2025 JopAlgo. © 2025 JopAlgo [JopAlgo])
+src/community/kalman-ema-crosses.ts: "Kalman Ema Crosses - [JTCAPITAL]" by JTCapitalNL (© JTCapitalNL. Credits for the kalman function goes to @Backquant)
+src/community/kalman-exponentialy-weighted-moving-average-misinkomaster.ts: "Kalman Exponentialy Weighted Moving Average | MisinkoMaster" by MisinkoMaster (© MisinkoMaster)
+src/community/kalman-flow-lyro-rs.ts: "Kalman Flow | Lyro RS" by LyroRS (© LyroRS)
+src/community/kalman-hull-kijun.ts: "Kalman Hull Kijun [BackQuant]" by BackQuant (© BackQuant)
+src/community/kalman-vwap-filter.ts: "Kalman VWAP Filter [BackQuant]" by BackQuant (© BackQuant)
+src/community/keltner-aroon-efi-flow.ts: "Keltner-Aroon-EFI Flow" by D_QUANT (© D_QUANT)
+src/community/kernel-channel.ts: "Kernel Channel [BackQuant]" by BackQuant (© BackQuant)
+src/community/kijun-sen-with-buy-sell-labels-alerts-ichimoku-simplified.ts: "Kijun-Sen with Buy / Sell Labels & Alerts - Ichimoku simplified" by TaureaYinYang (Created by TaureaYinYang)
+src/community/kinetic-slippage-index.ts: "Kinetic Slippage Index (KSI)" by HPotter (© HPotter, Copyright by HPotter v1.01)
+src/community/kiss-of-death.ts: "Kiss Of Death" by thanos300693 (© thanos300693)
+src/community/l2-risk-assessment-for-trend-strength.ts: "[blackcat] L2 Risk Assessment for Trend Strength" by blackcat1402 (© blackcat1402)
+src/community/ladder-stdev.ts: "Ladder StDev" by jason5480 (© jason5480)
+src/community/laguerre-filter.ts: "Laguerre Filter [BackQuant]" by BackQuant (© BackQuant)
+src/community/level2-signalfilter-liquidity-protection.ts: "[Mad] Level2 Signalfilter Liquidity Protection" by djmad
+src/community/leveraged-liquidation-zones.ts: "Leveraged Liquidation Zones" by Fussion_Trader (© mrfussion)
+src/community/linear-predictive-filters.ts: "TASC 2025.01 Linear Predictive Filters" by PineCodersTASC (© PineCodersTASC. Article "Linear Predictive Filters And Instataneous Frequency" by John F. Ehlers.)
+src/community/linear-regression-channel.ts: "Linear Regression Channel" (LRC_SH)
+src/community/linear-regression-oscillator.ts: "Linear Regression Oscillator [ChartPrime]" by ChartPrime (© ChartPrime)
+src/community/linear-regression-volume-lyro-rs.ts: "Linear Regression Volume | Lyro RS" by LyroRS (© Lyro RS)
+src/community/linear-regression.ts: "Linear Regression ++ [Dev Lucem]" by DevLucem (© DevLucem)
+src/community/linear-volume-macd-lyro-rs.ts: "Linear Volume MACD | Lyro RS" by LyroRS (© LyroRS)
+src/community/liquidation-reversal-signals.ts: "Liquidation Reversal Signals [AlgoAlpha]" by AlgoAlpha (© AlgoAlpha)
+src/community/liquidations-zones.ts: "Liquidations Zones [ChartPrime]" by ChartPrime (© ChartPrime)
+src/community/liquidity-flow-zones.ts: "Liquidity Flow Zones (LFZ)" by ReubenMiles (© ExpertTraderASK)
+src/community/liquidity-grab-zones-flux-charts.ts: "Liquidity Grab Zones | Flux Charts" by fluxchart (© fluxchart)
+src/community/liquidity-grabs.ts: "Liquidity Grabs | Flux Charts" by fluxchart
+src/community/liquidity-heatmap.ts: "Liquidity Heatmap (Nephew_Sam_)" by Nephew_Sam_ (© Nephew_Sam_)
+src/community/liquidity-levels-mtf-sonarlab.ts: "Liquidity Levels - Sonarlab" by vuetratrading (© Sonarlab)
+src/community/liquidity-sweep-filter.ts: "Liquidity Sweep Filter [AlgoAlpha]" by AlgoAlpha (© AlgoAlpha)
+src/community/liquidity-sweep-hunter-algo.ts: "Liquidity Sweep Hunter Algo [AlgoAlpha]" by AlgoAlpha (© AlgoAlpha)
+src/community/loacally-weighted-ma-direction-histogram.ts: "Loacally Weighted MA (LWMA) Direction Histogram" by LuxmiAI (© LuxmiAI)
+src/community/lorentzian-classification.ts: "Machine Learning: Lorentzian Classification" by jdehorty (©jdehorty)
+src/community/lorentzian-length-adaptive-moving-average.ts: "Lorentzian Length Adaptive Moving Average[LLAMA]" by Starcruiser (© Starcruiser)
+src/community/lowess.ts: "LOWESS (Locally Weighted Scatterplot Smoothing) [ChartPrime]" by ChartPrime (© ChartPrime)
+src/community/lumina-trend-channels.ts: "Lumina Trend Channels [Pineify]" by Pineify (© Pineify)
+src/community/luminous-mean-reversion-channels.ts: "Luminous Mean Reversion Channels [Pineify]" by Pineify (© Pineify)
+src/community/ma-zones.ts: "MA Zones" by ZenAndTheArtOfTrading (© ZenAndTheArtOfTrading | PineScriptMastery)
+src/community/macd-dynamic-squeeze-pro.ts: "MACD Dynamic Squeeze Pro [ZynAlgo]" by ZynAlgo (© ZynAlgo)
+src/community/macd-liquidity-tracker-system.ts: "MACD Liquidity Tracker System" by PROFABIGHI_CAPITAL (© LiquidityTrckr)
+src/community/macd-overlay-v1.ts: "MACD Overlay v1 [JopAlgo]" by JopAlgo
+src/community/macd-pro.ts: "MACD Pro" by VEGAlgo (© VEGAlgo)
+src/community/macd-pseudo-super-smoother.ts: "MACD Pseudo Super Smoother [MACDPSS]" by The_Peaceful_Lizard (© The_Peaceful_Lizard)
+src/community/macd-reloaded.ts: "MACD ReLoaded" by KivancOzbilgic
+src/community/macd-support-resistance.ts: "MACD Support and Resistance [ChartPrime]" by ChartPrime
+src/community/macd-v-with-volatility-normalisation.ts: "MACD-V with Volatility Normalisation [DCD]" by DutchCryptoDad (© DutchCryptoDad)
+src/community/macd-x-bb-x-stdev-x-rvi.ts: "[Venturose] MACD x BB x STDEV x RVI" by Vaquant (© Vaquant)
+src/community/machine-learning-knn-trend-predictor.ts: "Machine Learning: kNN Trend Predictor" by tkarolak (© tkarolak)
+src/community/machine-learning-logistic-regression.ts: "Machine Learning: Logistic Regression" by capissimo (© capissimo)
+src/community/machine-learning-price-target-prediction.ts: "Machine Learning Price Target Prediction Signals [AlgoAlpha]" by AlgoAlpha (© AlgoAlpha)
+src/community/machine-learning-rsi-bullvision.ts: "Machine Learning RSI ║ BullVision" by BullVisionCapital
+src/community/mad-trend-detector-c-h-i-p-a.ts: "MAD Trend Detector ~ C H I P A" by C_H_I_P_A
+src/community/madrid-ma-ribbon.ts: "Madrid Moving Average Ribbon"
+src/community/madz-moving-average-deviation-z-score.ts: "MADZ - Moving Average Deviation Z-Score" by MiesOnCharts (© MiesOnCharts)
+src/community/market-pressure-oscillator.ts: "Market Pressure Oscillator" by Uncle_the_shooter (© Uncle_the_shooter)
+src/community/market-profile-with-tpo.ts: "Market Profile with TPO" by drother (© drother)
+src/community/market-profile.ts: "Market Profile" by LonesomeTheBlue (© LonesomeTheBlue)
+src/community/market-sessions-by-leviathan.ts: "Market Sessions - By Leviathan" by LeviathanCapital (© LeviathanCapital. Box generation code inspired by Jos(TradingCode), session box visuals inspired by @boitoki)
+src/community/market-sessions-volume-profile.ts: "Market sessions and Volume profile - By Leviathan" by LeviathanCapital (© Leviathan. Some Volume Profile elements are inspired by @LonesomeTheBlue's volume profile script)
+src/community/market-shift-levels.ts: "Market Shift Levels [ChartPrime]" (community)
+src/community/market-structure-break-order-block.ts: "Market Structure Break & Order Block" by EmreKb (© EmreKb)
+src/community/market-structure-by-leviathan.ts: "Market Structure - By Leviathan" by LeviathanCapital (© Leviathan. Swing point generation inspired by @BacktestRookies)
+src/community/market-structure-dashboard-flux-charts.ts: "Market Structure Dashboard | Flux Charts" by fluxchart (© fluxchart)
+src/community/market-structure-inducements-ict-choch-bos.ts: "Market Structure Inducements ICT [TradinFinder] CHoch BOS Sweeps" by TradingFinder (© TFlab)
+src/community/market-structure-trend-targets.ts: "Market Structure Trend Targets [ChartPrime]" by ChartPrime (© ChartPrime)
+src/community/market-structure-zigzag-break-of-structure.ts: "Market Structure- ZigZag, Break of Structure & Order Blocks" by The_Forex_Steward (© The_Forex_Steward)
+src/community/market-structures-zigzag-choch-bos-mss-msb.ts: "Market Structures + ZigZag [TradingFinder] CHoCH/BOS - MSS/MSB" by TradingFinder (© TFlab)
+src/community/mean-angles.ts: "Mean Angles" by bharatTrader (© bharatTrader)
+src/community/mean-reversion-channel.ts: "Mean Reversion Channel - (fareid's MRI Variant)" by fareidzulkifli (Author: ©fareidzulkifli. REUSING THIS CODE: You are welcome to reuse this code without permission, including in closed-source publications, as long as proper credits are given.)
+src/community/measured-pattern-move.ts: "Measured Pattern Move (Bulkowski) [SS]" by Steversteves (© Steversteves)
+src/community/median-atr-sd-oscillator.ts: "Median ATR SD Oscillator" by Unknownhodler (© Unknownhodler)
+src/community/median-gaussian-trend-nal.ts: "Median Gaussian Trend | NAL" by NordicAlphaLab (© NordicAlphaLab)
+src/community/median-macd-mattes.ts: "Median MACD - Mattes" by Mattes00 (© Mattes00)
+src/community/median-volume-weighted-deviation.ts: "Median Volume Weighted Deviation" by Burggg (© Burggg)
+src/community/mesa-phase-adaptive-band-trend.ts: "MESA Phase-Adaptive Band Trend [SchizoQuant]" by SchizoQuant (© SchizoQuant)
+src/community/mfi-rsi-ema-dynamic-signals.ts: "MFI + RSI + EMA Dynamic Signals" by Raisontgh (© Raisontgh)
+src/community/mid-term-ribbon.ts: "Mid-term Ribbon" by Gartav388637
+src/community/ml-adaptive-supertrend.ts: "Machine Learning Adaptive SuperTrend [AlgoAlpha]" by AlgoAlpha (© AlgoAlpha)
+src/community/ml-knn-strategy.ts: "Machine Learning: kNN-based Strategy" by capissimo (© capissimo)
+src/community/ml-rsi.ts: "Machine Learning RSI [BullVision]"
+src/community/momentum-ghost-machine.ts: "Momentum Ghost Machine [ChartPrime]" by ChartPrime (© ChartPrime)
+src/community/momentum-zigzag.ts: "Momentum-based ZigZag (incl. QQE) NON-REPAINTING" by Peter_O
+src/community/moving-average-crossover-with-shading-signals.ts: "Moving Average Crossover with Shading Signals" by Decam9 (© Decam9)
+src/community/moving-average-percentage-difference.ts: "Moving Average Percentage Difference" by GapLogic (© Intetics)
+src/community/moving-average-trend-meter.ts: "Moving Average Trend Meter [UkutaLabs]" by UkutaLabs (© UkutaLabs)
+src/community/moving-averages-as-support-resistance-mtf.ts: "Moving Averages as Support Resistance MTF" by LonesomeTheBlue (© LonesomeTheBlue)
+src/community/moving-volume-weighted-avg-price-channel-bbs.ts: "Moving Volume-Weighted Avg Price, % Channel, BBs" by NeanderTraderBC (Copyright © 2025 t00mietum (aka TV "NeanderTraderBC").)
+src/community/mpo4-lines-modal-engine.ts: "MPO4 Lines – Modal Engine" by Uncle_the_shooter (© Uncle_the_shooter)
+src/community/mr-crypto731.ts: "Enhanced MACD with Strong Buy/Sell Signals" by Ali_Smith (© Ali_Smith)
+src/community/mtf-break-of-structure-market-structure-shift.ts: "Multi Timeframe Break of Structure(BOS) & Market Structure Shift(MSS)" by Lenny_Kiruthu (© Lenny_Kiruthu)
+src/community/multi-band-trend-line.ts: "Multi-Band Trend Line" by Mr_Rakun (© Mr_Rakun)
+src/community/multi-time-frame-candles-with-volume-info-3d.ts: "Multi Time Frame Candles with Volume" by LonesomeTheBlue (© LonesomeTheBlue)
+src/community/multi-zigzag-harmonic-patterns.ts: "Multi ZigZag Harmonic Patterns" by Trendoscope (© HeWhoMustNotBeNamed)
+src/community/multiple-rsi.ts: "Multiple RSI" by PrasadJoshi12 (© PrasadJoshi12)
+src/community/multpile-strategies.ts: "Multpile strategies [LUPOWN]" by Lupown (© Lupown)
+src/community/my-auto-dual-avwap-with-auto-swing-low-pivot-low-finder.ts: "My dual avwap swing low/pivot low finder" by doqkhanh (© doqkhanh)
+src/community/n-order-ema.ts: "N Order EMA" by The_Peaceful_Lizard (© The_Peaceful_Lizard)
+src/community/nadaraya-watson-regression-liquidity-sweeps.ts: "Nadaraya-Watson Regression Liquidity Sweeps [AlgoAlpha]" by AlgoAlpha (© AlgoAlpha)
+src/community/next-pivot-projection.ts: "Next Pivot Projection [Trendoscope]" by Trendoscope (© HeWhoMustNotBeNamed)
+src/community/nexus-sentiment-risk-matrix.ts: "Nexus Sentiment & Risk Matrix [Pineify]" by Pineify (© Pineify)
+src/community/nlms-volatility-trail.ts: "NLMS Volatility Trail [BackQuant]" by BackQuant (© BackQuant)
+src/community/normalized-quantitative-qualitative.ts: "Normalized Quantitative Qualitative Estimation" by KivancOzbilgic (© KivancOzbilgic)
+src/community/normalized-spma-nal.ts: "Normalized SPMA | NAL" by NordicAlphaLab (© NordicAlphaLab)
+src/community/normalized-volume-true-range.ts: "Normalized Volume & True Range" by The_Peaceful_Lizard (© peacefulLizard50262)
+src/community/nova-flow-lite.ts: "Nova Flow Lite (Free)" by NovaQuantX (© NovaQuantX)
+src/community/nova-statistical-filtering-oscillator.ts: "Nova Statistical Filtering Oscillator [Pineify]" by Pineify (© Pineify)
+src/community/one-shot-one-kill-ict-liquidity-mmxm-cisd-ote.ts: "One Shot One Kill ICT [TradingFinder] Liquidity MMXM + CISD OTE" by TradingFinder (© TFlab)
+src/community/open-interest-suite-by-leviathan.ts: "Open Interest Suite [Aggregated] - By Leviathan" by LeviathanCapital (© LeviathanCapital. The profile code is from KioseffTrading's "Profile Any Indicator" script (used with their permission).)
+src/community/optimized-trend-tracker.ts: "Optimized Trend Tracker" by KivancOzbilgic
+src/community/orb-algo-flux-charts.ts: "ORB Algo | Flux Charts" by fluxchart (© fluxchart)
+src/community/order-block-finder.ts: "Order Block Finder" by wugamlo (© wugamlo)
+src/community/order-blocks-finder-major-ob-supply-and-demand.ts: "Order Blocks Finder [TradingFinder] Major OB + Supply and Demand Zones" by TradingFinder (© TFlab)
+src/community/order-blocks-flux-charts.ts: "Volumized Order Blocks | Flux Charts" by fluxchart (© fluxchart)
+src/community/order-blocks-volume-delta-3d-flux-charts.ts: "Order Blocks Volume Delta 3D | Flux Charts" by fluxchart (© fluxchart)
+src/community/order-blocks-w-realtime-fibs.ts: "Order Blocks W/ Realtime Fibs [QuantVue]" by QuantVue (© QuantVue)
+src/community/order-flow-imbalance-oscillator.ts: "Order Flow Imbalance Oscillator [StrikePriceLabs]" by StrikePriceLabs (© StrikePriceLabs)
+src/community/ott-bands.ts: "Optimized Trend Tracker Bands" by KivancOzbilgic
+src/community/otto.ts: "Optimized Trend Tracker Oscillator OTTO" by KivancOzbilgic
+src/community/parabolic-rsi.ts: "Parabolic RSI"
+src/community/pay-attention-candle.ts: "Pay Attention Candle" by asenski (inspired by the RexDog Trading System) (This Pine Script code is subject to the terms of the Mozilla Public License 2.0 at https://mozilla.org/MPL/2.0/ (c) asenski)
+src/community/peak-reversal-v2.ts: "Peak Reversal v2" by Zettt (© Zettt 2021)
+src/community/peak-reversal-v3.ts: "Peak Reversal v3" by Zettt (© Zettt 2021)
+src/community/percent-off-all-time-high.ts: "Percent Off All-time High (% Off High)" by xHmmmmm (© xHmmmmm)
+src/community/perforance-integral.ts: "Perforance integral" by Majimbi (© Majimbi)
+src/community/pivot-breakout-high-low-signals.ts: "Pivot Breakout High&Low Signals [JPT]" by Jos-ProTrader
+src/community/pivot-breakout-with-trend-zones.ts: "Pivot Breakout with Trend Zones" by dreamaker7 (©author dreamaker7)
+src/community/pivot-market-structure.ts: "Pivot Market Structure" by Daniel_Ge (© Daniel_Ge)
+src/community/pivot-oscillator.ts: "Pivot Oscillator" by Uncle_the_shooter (© Uncle_the_shooter)
+src/community/pivot-point-supertrend.ts: "Pivot Point SuperTrend" by LonesomeTheBlue
+src/community/pivot-points-high-low-multi-time-frame.ts: "Pivot Points High Low Multi Time Frame" by LonesomeTheBlue (© LonesomeTheBlue)
+src/community/pivot-trend.ts: "Pivot Trend [ChartPrime]" by ChartPrime
+src/community/pivot-trendlines-with-breaks.ts: "Pivot Trendlines with Breaks [HG]" by HoanGhetti (© HoanGhetti)
+src/community/pmax-on-rsi-with-tillson-t3.ts: "PMax on Rsi w T3" by KivancOzbilgic (© KivancOzbilgic)
+src/community/pocs-and-vahs-vals-all-and-non-broken.ts: "POCs and VAHs VALs - All and Non-Broken" by Frien_dd-DisDev
+src/community/polyfilter.ts: "PolyFilter [BackQuant]" by BackQuant (© BackQuant)
+src/community/polynomial-regression-moving-average.ts: "Polynomial Regression Moving Average (PRMA)" by ZakAlgoTrade (@ ZakAlgoTrade)
+src/community/polyphase-macd.ts: "Polyphase MACD (PMACD)" by The_Peaceful_Lizard (© The_Peaceful_Lizard)
+src/community/poor-man-s-volume-clusters.ts: "Poor man's volume clusters" by IldarAkhmetgaleev ((c) Ildar Akhmetgaleev (AkhIL), see https://github.com/akhilman/vol-poorofile)
+src/community/position-size-calculator.ts: "Position Size Calculator" by zzzcrypto123 (© zzzcrypto123)
+src/community/power-of-3-ict-01-amd-ict-smc-accumulations.ts: "Power Of 3 ICT 01 [TradingFinder] AMD ICT & SMC Accumulations" by TradingFinder (© TFlab)
+src/community/previous-day-high-and-low-separators-daily.ts: "Previous Day High and Low + Separators Daily/Weekly" by Algoryze (© Algoryze)
+src/community/previous-day-week-highs-lows.ts: "Daily Weekly Monthly Highs & Lows" by sbtnc (© sbtnc)
+src/community/price-action-bands-trend-volatility.ts: "Price Action Bands | Trend & Volatility [RadixAlgo]" by RadixAlgo (© radixalgo)
+src/community/price-action-engulfing-patterns.ts: "Price Action: Engulfing Patterns" by Jay9286 (© Jay9286)
+src/community/price-action-smart-money-concepts.ts: "Price Action Smart Money Concepts [BigBeluga]" by BigBeluga (This Pine Script code is subject to the terms of the Mozilla Public License 2.0 at https://mozilla.org/MPL/2.0/ (c) BigBeluga)
+src/community/price-advance-decline-range-analysis.ts: "[RS]Price Advance & Decline Range Analysis" by RicardoSantos (© RicardoSantos)
+src/community/price-change-sentiment-index.ts: "Price Change Sentiment Index [tradeviZion]" by TradeVizion (© TradeVizion)
+src/community/price-linear-sequence-counter.ts: "Price Linear Sequence Counter" by RicardoSantos (© RicardoSantos)
+src/community/primitive-delta-divergence.ts: "Primitive Delta Divergence" by bfoster238 (© bfoster238)
+src/community/prism-moving-average-trend.ts: "Prism Moving Average Trend" by MisinkoMaster (© MisinkoMaster)
+src/community/pro-scalper-ai.ts: "Pro Scalper AI [BullByte]" by BullByte (© BullByte)
+src/community/profit-maximizer.ts: "Profit Maximizer PMax"
+src/community/projected-crossover-trend.ts: "Projected Crossover Trend" by SchizoQuant (© SchizoQuant)
+src/community/prometheus-topological-persistent-entropy.ts: "Prometheus Topological Persistent Entropy" by ScorsoneEnterprises (© ScorsoneEnterprises)
+src/community/protected-highs-lows.ts: "Protected Highs & Lows [TFO]" by tradeforopp (© tradeforopp)
+src/community/pullback-candles-guaranteed-winners.ts: "Pullback Candles (Candlestick Analysis) Guaranteed Winners!!!!" by LuxTradeVenture (© MINTYFRESH97)
+src/community/pulse-rsi-lyro-rs.ts: "Pulse RSI | Lyro RS" by LyroRS (© LyroRS)
+src/community/pulsewave-divergence.ts: "PulseWave + Divergence" by Uncle_the_shooter (© Uncle_the_shooter)
+src/community/pure-coca.ts: "Pure Coca" by La_Von (@Adam's Cat)
+src/community/q-impulse-entry.ts: "Q Impulse Entry" by Quantora (© Quantora)
+src/community/q-kama-clarity-trend.ts: "Q KAMA Clarity Trend " by Quantora (© Quantora)
+src/community/qqe-kivanc.ts: "Quantitative Qualitative Estimation" (QQE) by KivancOzbilgic (© KivancOzbilgic)
+src/community/qqe-signals.ts: "QQE signals" by colinmck
+src/community/qqe.ts: "Quantitative Qualitative Estimation" (QQE) by KivancOzbilgic
+src/community/quantile-regression-bands.ts: "Quantile Regression Bands [BackQuant]" by BackQuant (© BackQuant)
+src/community/quantum-trend-signal.ts: "Quantum Trend Signal" by ReubenMiles (© ExpertTraderASK)
+src/community/quartile-for-loop.ts: "Quartile For Loop [SeerQuant]" by SeerQuant (© SeerQuant)
+src/community/radiant-mean-reversion-channels.ts: "Radiant Mean Reversion Channels [Pineify]" by Pineify (© Pineify)
+src/community/radius-trend.ts: "Radius Trend [ChartPrime]" by ChartPrime
+src/community/range-analysis-by-leviathan.ts: "Range Analysis - By Leviathan" by LeviathanCapital (© LeviathanCapital)
+src/community/range-channel-by-atilla-yurtseven.ts: "Range Channel by Atilla Yurtseven" by AtillaYurtseven (© AtillaYurtseven)
+src/community/range-filter-dw.ts: "Range Filter [DW]"
+src/community/ranges-with-targets.ts: "Ranges with Targets [ChartPrime]" by ChartPrime (© ChartPrime)
+src/community/redk-everex.ts: "RedK Effort Versus Results Explorer v3.0" by RedKTrader (© RedKTrader - March 2023)
+src/community/redk-magic-ribbon.ts: "RedK Magic Ribbon" by RedKTrader
+src/community/redk-momentum-bars.ts: "[dev]RedK Momentum Bars" by RedKTrader
+src/community/redk-tpx.ts: "RedK Trader Pressure Index (TPX)" by RedKTrader
+src/community/redk-vol-weighted-rsi.ts: "RedK Vol_Weighted RSI: Extending the power of the classic RSI" by RedKTrader (© RedKTrader)
+src/community/reflex-trendflex.ts: "Reflex & Trendflex" by e2e4 (@author=@e2e4)
+src/community/regression-channel-oscillator.ts: "Regression Channel Oscillator" by Uncle_the_shooter (© Uncle_the_shooter)
+src/community/relative-atr-volatility-indicator.ts: "Relative ATR Volatility" by ZenAndTheArtOfTrading (© ZenAndTheArtOfTrading)
+src/community/relative-strength-heatmap.ts: "Relative Strength Heatmap [BackQuant]" by BackQuant (© BackQuant)
+src/community/relative-strength-of-a-stock.ts: "Relative Strength of a stock" by bharatTrader (© bharatTrader)
+src/community/renko-candles-overlay.ts: "Renko Candles Overlay" by LonesomeTheBlue (© LonesomeTheBlue)
+src/community/renko-chart.ts: "Renko Chart" by LonesomeTheBlue
+src/community/renko-mod.ts: "Renko Mod" by RicardoSantos (© RicardoSantos)
+src/community/renko-sniper-pro.ts: "Renko Sniper PRO (Liquidity Sweep + EMA + ST + RSI)" by zachsprad (© zachsprad)
+src/community/retest-support-resistance-signals.ts: "Support/Resistance Re-test Finder [ChartPrime]" by ChartPrime (© ChartPrime)
+src/community/reversal-correlation-pressure.ts: "Reversal Correlation Pressure [OmegaTools]" by OmegaTools (© OmegaTools)
+src/community/reversal.ts: "Reversal" by HasanRifat (© HasanRifat)
+src/community/ripster-ema-clouds.ts: "Ripster EMA Clouds" by ripster47
+src/community/rma-atr-bands.ts: "RMA ATR Bands" by SchizoQuant
+src/community/rmi-trend-sniper.ts: "RMI Trend Sniper" by TZack88
+src/community/roc-weighted-ma-oscillator.ts: "ROC-Weighted MA Oscillator [SeerQuant]" by SeerQuant
+src/community/rolling-sharpe-ratio-oscillator-astral-vision.ts: "Rolling Sharpe Ratio Oscillator | Astral Vision 🌠💠" by AstralVision (© Astral Vision)
+src/community/rolling-vwap.ts: "Rolling VWAP"
+src/community/rs-macd.ts: "rs_MACD" by RicardoSantos (© RicardoSantos.)
+src/community/rs-rating.ts: "RS Rating (1-99)" by kulturdesken (© kulturdesken)
+src/community/rs-support-resistance.ts: "[RS]Support and Resistance V0" by RicardoSantos (community)
+src/community/rsi-50-step-line.ts: "RSI-50 Step Line" by Devjames (© Devjames)
+src/community/rsi-5up.ts: "RSI - 5UP" by Marrulk (© Marrulk)
+src/community/rsi-bb-oversold-scalper-with-macd-confirmation.ts: "RSI & BB Oversold Scalper with MACD Confirmation" by DotGain (© DotGain)
+src/community/rsi-candle-color.ts: "RSI Color" by The_Peaceful_Lizard (© peacefulLizard50262)
+src/community/rsi-confirm-trend-with-williams.ts: "RSI Confirm Trend with Williams (W%R)" by javageek (© javageek)
+src/community/rsi-ema-crossing-with-donchian-stop-loss.ts: "RSI-EMA-Crossing with Donchian-Stop-Loss" by Kahael (© Kahael)
+src/community/rsi-ema-mzones-with-divergences.ts: "RSI+EMA+MZONES with Divergences" by lordoflolz (© lordoflolz)
+src/community/rsi-games-1-2.ts: "RSI Games 1.2" by petejfjohnson (© petejfjohnson)
+src/community/rsi-macd-suite.ts: "RSI & MACD Suite" by aaboomar (© aaboomar)
+src/community/rsi-macd-v3-2.ts: "RSI + MACD (RSI Divergence) V3.2" by MKhoa (M.Khoa)
+src/community/rsi-momentum-divergence.ts: "RSI Momentum Divergence Zones [ChartPrime]" by ChartPrime
+src/community/rsi-multi-levels.ts: "RSI Multi Levels kiawosch [TradingFinder]  7-14-42 Consolidation" by TFlab (© TFlab)
+src/community/rsi-multicolor-editable.ts: "RSI Multicolor editable V2" by Guillaume46 (© Guillaume46)
+src/community/rsi-potential.ts: "RSI Potential" by nasu_is_gaji (© nasu_is_gaji)
+src/community/rsi-stoch-band-oscillator.ts: "RSI+Stoch Band Oscillator" by nasu_is_gaji (© nasu_is_gaji)
+src/community/rsi-stoch-rsi-marx-capital.ts: "RSI + STOCH RSI - Marx_Capital" by Marx_Capital (© Marx_Capital)
+src/community/rsi-swing-indicator-v2.ts: "RSI Swing Indicator" by MrDinasty (BalintDavid) (© BalintDavid)
+src/community/rsi-swing-signal.ts: "RSI Swing Signal" by ZenAndTheArtOfTrading (© ZenAndTheArtOfTrading | PineScriptMastery)
+src/community/rsi-tops-bottoms.ts: "RSI Tops and Bottoms" by LonesomeTheBlue
+src/community/rsi-trend-bias.ts: "RSI Trend Bias" by Botnet101 (© Botnet101)
+src/community/rsi-trendlines-with-breakouts.ts: "RSI Trendlines with Breakouts [HG]" by HoanGhetti (© HoanGhetti)
+src/community/rsi-with-auto-zone-colors-overbought-oversold-highlighter.ts: "RSI (14) with Auto Zone Colors — Overbought/Oversold Highlighter" by tarangbharti18 (© tarangbharti18)
+src/community/rvol-relative-volume-intraday.ts: "RVOL Relative Volume - Intraday" by LonesomeTheBlue (© LonesomeTheBlue)
+src/community/s-r-breakout-atr-confirmation.ts: "S&R Breakout ATR Confirmation" by Jos-ProTrader (© Jos-ProTrader)
+src/community/sar-ema-macd.ts: "Parabolic SAR + EMA 200 + MACD Signals" (community)
+src/community/savitzky-flow-bands.ts: "Savitzky Flow Bands [ChartPrime]" by ChartPrime
+src/community/scalping-line.ts: "Scalping Line Indicator" by KivancOzbilgic
+src/community/scalpmap-ema-pivot-targets.ts: "ScalpMap - EMA Pivot Targets" by blockybears (© godzcopilot)
+src/community/sce-gann-predictions.ts: "SCE GANN Predictions" by ScorsoneEnterprises (© ScorsoneEnterprises)
+src/community/screener-mean-reversion-channel.ts: "Screener - Mean Reversion Channel" by fareidzulkifli (Author: ©fareidzulkifli. REUSING THIS CODE: You are welcome to reuse this code without permission, including in closed-source publications, as long as proper credits are given.)
+src/community/session-tpo-market-profile.ts: "Session TPO Market Profile" by noop-noop (© noop42)
+src/community/sessions-on-chart.ts: "Sessions" by Aurocks_AIF (© Aurocks_AIF)
+src/community/sharpe-ratio-indicator.ts: "Sharpe Ratio Indicator (180)" by tim_amblard
+src/community/shock-percentile-moving-average-nal.ts: "Shock Percentile Moving Average | NAL" by NordicAlphaLab (© NordicAlphaLab)
+src/community/sigmoid-rsi-nal.ts: "Sigmoid RSI | NAL" by NordicAlphaLab (© NordicAlphaLab)
+src/community/signal-table-autofib-sma-ema-rsi-atr-vol.ts: "Multicator Table" by only_fibonacci (© only_fibonacci)
+src/community/simplified-percentile-clustering.ts: "Simplified Percentile Clustering" by InvestorUnknown (© InvestorUnknown)
+src/community/sma-adx-filter.ts: "MA+ADX+LongPeriodFilter[yusufk]" by iping99 (© iping99)
+src/community/sma-squeeze-oscillator.ts: "SMA Squeeze Oscillator" by Uncle_the_shooter (© Uncle_the_shooter)
+src/community/smart-money-breakout-channels.ts: "Smart Money Breakout Channels [AlgoAlpha]" by AlgoAlpha (© AlgoAlpha)
+src/community/smart-money-breakout-signals.ts: "Smart Money Breakout Signals [AlgoAlpha]" by AlgoAlpha (© AlgoAlpha)
+src/community/smart-money-breakouts.ts: "Smart Money Breakouts [ChartPrime]" by ChartPrime (© ChartPrime)
+src/community/smart-money-range.ts: "Smart Money Range [ChartPrime]" by ChartPrime (© ChartPrime)
+src/community/smart-money-setup-01-double-order-blocks-proof.ts: "Smart Money Setup 01 [TradingFinder]Double Order Blocks Proof" by TradingFinder (© TFlab, © chartbox90)
+src/community/smart-money-volume-index.ts: "Smart Money Volume Index [AlgoAlpha]" by AlgoAlpha (© AlgoAlpha)
+src/community/smart-trend.ts: "Smart Trend [Zofesu]" by Zofesu (© Since 2020 Zofesu)
+src/community/smarter-snr.ts: "Smarter SnR" by hanabil (© hanabil)
+src/community/smc-indicator-with-webhook.ts: "Simple SMC Indicator" by sunwoo101 (© sunwoo101)
+src/community/smc-structures-and-fvg.ts: "SMC Structures and FVG" by LudoGH68 (© LudoGH68)
+src/community/smiiol.ts: "SMIIOL" by iilter (© iilter)
+src/community/smooth-rsi.ts: "Smooth RSI [MarktQuant]" by MarktQuant (© MarktQuant)
+src/community/smoothed-source-weighted-ema.ts: "Smoothed Source Weighted EMA" by Clokivez (© Clokivez)
+src/community/smt-divergence-ict-01-smart-money-technique.ts: "SMT Divergence ICT 01 [TradingFinder] Smart Money Technique" by TradingFinder (© TFlab)
+src/community/sp-macd-with-divergence.ts: "SP - MACD with Divergence" by ca_sidnayak (© disizsid)
+src/community/st0p.ts: "ST0P" by KivancOzbilgic
+src/community/std-filtered-n-pole-gaussian-filter.ts: "STD-Filtered, N-Pole Gaussian Filter [Loxx]" by loxx (© loxx)
+src/community/sth-unrealized-profit-loss-ratio.ts: "STH Unrealized Profit/Loss Ratio (STH-NUPL) | [DeV]" by DeVrizii (©DeVrizii)
+src/community/stochastic-heat-map.ts: "Stochastic Heat Map" by Violent
+src/community/stochastic-ott.ts: "Stochastic Optimized Trend Tracker" by KivancOzbilgic
+src/community/stochastic-z-score.ts: "Stochastic Z-Score [AlgoAlpha]" by AlgoAlpha (© AlgoAlpha)
+src/community/stockbee-combobull.ts: "Stockbee ComboBull" by traderabhi81 (© traderabhi81)
+src/community/stockbee-reversal-bullish-v2.ts: "Stockbee Reversal Bullish v2" by traderabhi81 (© traderabhi81)
+src/community/strength-of-divergence-across-multiple.ts: "Strength of Divergence Across Multiple Indicators" by reees (© reees)
+src/community/strong-engulfing-candlestick.ts: "Strong Engulfing Candlestick (With Alerts)" by kyjefive
+src/community/super-orderblock-fvg-bos.ts: "Super OrderBlock / FVG / BoS Tools by makuchaku & eFe" by makuchaku
+src/community/superbands.ts: "SuperBands" by The_Peaceful_Lizard (© The_Peaceful_Lizard)
+src/community/supersmoother-ma-oscillator.ts: "SuperSmoother MA Oscillator" by BOSWaves
+src/community/supertrend-mtf-heikin-ashi.ts: "Supertrend MTF Heikin Ashi" by LonesomeTheBlue (© LonesomeTheBlue)
+src/community/supertrend-relative-volume-kernel.ts: "SuperTrend + Relative Volume (Kernel Optimized) | Flux Charts" by fluxchart (© fluxchart)
+src/community/supply-demand-flux-charts.ts: "Supply & Demand (MTF) | Flux Charts" by fluxchart (© fluxchart)
+src/community/support-and-resistance-flux-charts.ts: "Support & Resistance (MTF) | Flux Charts" by fluxchart (© fluxchart)
+src/community/support-and-resistance-logistic-regression.ts: "Support and Resistance Logistic Regression | Flux Charts" by fluxchart (© fluxchart)
+src/community/support-resistance-ai.ts: "Support & Resistance AI (K means/median) [ThinkLogicAI]" by ThinkLogicAI (© ThinkLogicAI)
+src/community/support-resistance-channel-breakout.ts: "Support/Resistance Channel Breakout [SuprAlgo]" by SuprAlgo (© SuprAlgo)
+src/community/support-resistance-channels-mtf.ts: "Support Resistance Channels/Zones Multi Time Frame" by LonesomeTheBlue (© LonesomeTheBlue)
+src/community/support-resistance-channels.ts: "Support Resistance Channels" by LonesomeTheBlue
+src/community/support-resistance-dynamic-v2.ts: "Support Resistance - Dynamic v2" by LonesomeTheBlue ((c) LonesomeTheBlue)
+src/community/support-resistance-dynamic.ts: "Support Resistance - Dynamic" by LonesomeTheBlue ((c) LonesomeTheBlue)
+src/community/support-resistance-high-volume-boxes.ts: "Support and Resistance (High Volume Boxes) [ChartPrime]" by ChartPrime (© ChartPrime)
+src/community/support-resistance-interactive.ts: "Support Resistance Interactive" by LonesomeTheBlue (© LonesomeTheBlue)
+src/community/support-resistance-mtf.ts: "Support Resistance MTF" by LonesomeTheBlue (© LonesomeTheBlue)
+src/community/support-resistance-power-channel.ts: "Support and Resistance Power Channel [ChartPrime]" by ChartPrime ((c) ChartPrime)
+src/community/support-resistance-v2-indicator.ts: "Support/Resistance" by BarsStallone (© BarsStallone. Code update provided by @christofferka)
+src/community/support-resistance-with-breaks-and-retests.ts: "Breaks and Retests [HG]" by HoanGhetti (© HoanGhetti)
+src/community/suppot-and-resistance-buy-sell-signals.ts: "Suppot and resistance & BUY SELL SIGNALS" by doganayy2 (© doganayy2)
+src/community/sweep-candle.ts: "Sweep Candle [odnac]" by odnac (© odnac)
+src/community/sweep-institutional.ts: "Sweep institutional" by Algoryze (© algoryze)
+src/community/sweep2trade-pro.ts: "Sweep2Trade Pro [CHE]" by chervolino (© chervolino)
+src/community/swing-failure-signals.ts: "Swing Failure Signals [AlgoAlpha]" by AlgoAlpha (© AlgoAlpha)
+src/community/swing-high-low.ts: "Swing High/Low (ZigZag) [ChartPrime]" by ChartPrime
+src/community/swing-levels-and-liquidity-by-leviathan.ts: "Swing Points and Liquidity - By Leviathan" by LeviathanCapital (© LeviathanCapital)
+src/community/swing-trade-signals.ts: "SWING CALLS" by nicks1008
+src/community/swingarm-atr-trend-indicator.ts: "SwingArm ATR Trend Indicator" by vsnfnd (script title "Blackflag FTS") (© Duyck)
+src/community/t1-wyckoff-aggressive-a-d-setup.ts: "[Teyo69] T1 Wyckoff Aggressive A/D Setup" by Teyo69 (© Teyo69)
+src/community/ta-adaptive-trend.ts: "TA (Miles) Adaptive Trend" by TradingApologist
+src/community/technical-ratings.ts: "Technical Ratings"
+src/community/tenkan-cloud-signals.ts: "[codapro] Tenkan Cloud Signals" by CodaPro (© ArisCodes)
+src/community/terminal-velocity-stop-lyro-rs.ts: "Terminal Velocity Stop | Lyro RS" by LyroRS (© LyroRS)
+src/community/tfo-adx-with-histogram-signal.ts: "TFO + ADX with Histogram & Signal" by WalrusQuant (© VP_Futures)
+src/community/the-jewel.ts: "The Jewel" by afonso_77 (© Trigooo)
+src/community/the-next-pivot.ts: "The Next Pivot [Kioseff Trading]" by KioseffTrading (© Kioseff Trading)
+src/community/theil-sen-line-filter.ts: "Theil-Sen Line Filter [BackQuant]" by BackQuant (© BackQuant)
+src/community/trade-price-spread-compensator-overlay.ts: "Trade Price – Spread Compensator" by The_Forex_Steward
+src/community/trade-prime-fluid-trend-indicator.ts: "Trade Prime - Fluid Trend Indicator" by tradeprime01
+src/community/trader-xo.ts: "[@btc_charlie] Trader XO Macro Trend Scanner"
+src/community/traders-reality-main.ts: "Traders Reality Main" by TradersReality (Original pattern formation by plasmapug, rise retrace continuation to the upside by infernix, peshocore and xtech5192; dst auto f-n and psy refactor for dst by xtech5192; Range daily/weekly Hi/Lo added with research contributions from xtech5192.)
+src/community/trading-abc.ts: "Trading ABC" by LonesomeTheBlue (© LonesomeTheBlue)
+src/community/tremor-tracker.ts: "Tremor Tracker [theUltimator5]" by TheUltimator5 (© TheUltimator5)
+src/community/trend-direction-zone.ts: "Trend Direction Zone" by MarketStructureLab (© MarketStructureLab)
+src/community/trend-duration-forecast.ts: "Trend Duration Forecast [ChartPrime]" by ChartPrime (© ChartPrime)
+src/community/trend-flow-oscillator-adx.ts: "Trend Flow Oscillator (CMF + MFI) + ADX" by WalrusQuant (© VP_Futures)
+src/community/trend-following-ma.ts: "Trend Following Moving Averages" by LonesomeTheBlue
+src/community/trend-heatmap.ts: "Trend Heatmap" by autocrp
+src/community/trend-levels.ts: "Trend Levels [ChartPrime]" by ChartPrime (© ChartPrime)
+src/community/trend-line-auto.ts: "Trend Line - HarryBot" by HarryBot
+src/community/trend-lines-for-rsi-cci-momentum-obv.ts: "Trend Lines for RSI, CCI, Momentum, OBV" by LonesomeTheBlue (© LonesomeTheBlue)
+src/community/trend-lines-v2.ts: "Trend Lines v2" by LonesomeTheBlue (Pine v4)
+src/community/trend-lines.ts: "Trend Lines" by LonesomeTheBlue (© LonesomeTheBlue)
+src/community/trend-pro.ts: "Trend-Pro + Z" by andrwxwy (© andrwxwy)
+src/community/trend-state-signals.ts: "Trend State Signals [Market Structure Lab]" by MarketStructureLab (© Market Structure Lab)
+src/community/trend-targets.ts: "Trend Targets [AlgoAlpha]" by AlgoAlpha (© AlgoAlpha)
+src/community/trend-type-indicator-by-bobrivera990.ts: "Trend Type Indicator by BobRivera990" by BobRivera990 ((c) BobRivera990)
+src/community/trend-volatility-index.ts: "Trend Volatility Index (TVI)" by chikaharu
+src/community/trendline-breakouts-with-targets.ts: "Trendline Breakouts With Targets [ Chartprime ]" by ChartPrime (© ChartPrime)
+src/community/trendshift.ts: "Trendshift [CHE]" by chervolino (© chervolino)
+src/community/trimmed-mean-atr-bands.ts: "Trimmed Mean ATR Bands [NJ]" by CryptoNejc (© CryptoNejc)
+src/community/triple-gaussian-smoothed-ribbon.ts: "Triple Gaussian Smoothed Ribbon [BOSWaves]" by BOSWaves (© BOSWaves)
+src/community/triple-ma-for-loop.ts: "Triple MA For Loop [SeerQuant]" by SeerQuant (© SeerQuant)
+src/community/triple-rsi-misinkomaster.ts: "Triple RSI | MisinkoMaster" by MisinkoMaster (© MisinkoMaster)
+src/community/true-breakout-pattern-breakout-signal.ts: "True Breakout Pattern [TradingFinder] Breakout Signal Indicator" by TradingFinder (© TFlab)
+src/community/ttm-squeeze-pro.ts: "TTM Squeeze Pro" by John Carter
+src/community/ttrades-daily-bias.ts: "TTrades Daily Bias [TFO]" by tradeforopp (© tradeforopp)
+src/community/turtle-soup-ict-strategy-fvg-choch-csd.ts: "Turtle Soup ICT Strategy [TradingFinder] FVG + CHoCH/CSD" by TradingFinder (© TFlab)
+src/community/tweezers-kangaroo-tail.ts: "Tweezer and Kangaroo Tail" by LonesomeTheBlue
+src/community/twin-range-filter-visualized.ts: "Twin Range Filter" by KivancOzbilgic
+src/community/twin-range-filter.ts: "Twin Range Filter" by colinmck
+src/community/ultra-clean-support-resistance-levels.ts: "Ultra Clean Support / Resistance Levels" by Stocktitian (© Stocktitian)
+src/community/ultra-smart-trail.ts: "Ultra Smart Trail" by Rathack (© Rathack)
+src/community/um-ema-sma-wma-hma-with-directional-color-change.ts: "UM EMA SMA WMA HMA with Directional Color Change" by UnderwearMillionaire (© UnderwearMillionaire)
+src/community/user-defined-range-selector-and-color-changing-ema-line.ts: "User Defined Range Selector and Color Changing EMA Line" by Crypto_Moses (© Crypto_Moses)
+src/community/vco-fusion.ts: "VCO Fusion" by Uncle_the_shooter (© Uncle_the_shooter)
+src/community/vdubus-divergence-wave-pattern-generator-v1.ts: "Vdubus Divergence Wave Pattern Generator V1" by vdubus (© Bespoke_Analysis_Engine)
+src/community/vega.ts: "VEGA (Velocity of Efficient Gain Adaptation)" by B3AR_Trades
+src/community/visualisation-tendances.ts: "Visualisation tendances" by Benjamin69 (© Benjamin69)
+src/community/volatility-adaptive-filtered-trend.ts: "Volatility Adaptive Filtered Trend [SchizoQuant]" by SchizoQuant (© SchizoQuant)
+src/community/volatility-bands.ts: "Volatility Bands" by pmk07
+src/community/volatility-big-market-moves.ts: "Volatility & Big Market Moves" by nilstrades_ (© nilstrades_)
+src/community/volatility-breakout-pulse.ts: "Volatility Breakout Pulse (VBP FIX)" by JohnsonForexTrader (© JohnsonForexTrader)
+src/community/volatility-channel-oscillator.ts: "Volatility Channel Oscillator" by Uncle_the_shooter (© Uncle_the_shooter)
+src/community/volatility-halo-nal.ts: "Volatility Halo | NAL" by NordicAlphaLab (© NordicAlphaLab)
+src/community/volume-analysis-heatmap-and-volume-profile.ts: "Volume Analysis - Heatmap and Volume Profile" by LonesomeTheBlue (© LonesomeTheBlue)
+src/community/volume-bands.ts: "Volume Bands" by MisinkoMaster (© MisinkoMaster)
+src/community/volume-bar-range.ts: "Volume bar range" by pandorid (© tradeswithashish)
+src/community/volume-based-moving-average.ts: "Volume-Based Moving Average" by The_Forex_Steward (© The_Forex_Steward)
+src/community/volume-based-rsi-color-indicator-with-mas.ts: "Volume-Based RSI Color Indicator with MAs" by Riccardo02 (© Riccardo02)
+src/community/volume-candles.ts: "Volume Candles" by alexrainman (© alexrainman)
+src/community/volume-divergence.ts: "Volume Divergence by MM" by baymucuk
+src/community/volume-footprint-measuring-by-math-geometry.ts: "Volume Footprint: Measuring Classical Indicators by Math & Geometry, Introduction" by ata_sabanci (© ata_sabanci)
+src/community/volume-linreg-trend.ts: "Volume-Supported Linear Regression Trend" by LonesomeTheBlue
+src/community/volume-open-interest-footprint-by-leviathan.ts: "Volume / Open Interest Footprint - By Leviathan" by LeviathanCapital (© LeviathanCapital)
+src/community/volume-positive-negative.ts: "Volume Positive Negative (VPN) [LevelUp]" by LevelUpTools
+src/community/volume-profile-auto.ts: "Volume Profile Auto [line]" by fikira (© fikira)
+src/community/volume-profile-fixed-range.ts: "Volume Profile / Fixed Range" by LonesomeTheBlue (© LonesomeTheBlue)
+src/community/volume-profile-kv4coins.ts: "Volume Profile" by kv4coins (© kv4coins)
+src/community/volume-profile-pivot-levels.ts: "Volume Profile + Pivot Levels [ChartPrime]" by ChartPrime (© ChartPrime)
+src/community/volume-profile-plus.ts: "Volume Profile Plus" by AlphaViz (© algotraderdev)
+src/community/volume-sentiment-breakout-channels.ts: "Volume Sentiment Breakout Channels [AlgoAlpha]" by AlgoAlpha (© AlgoAlpha)
+src/community/volume-spike-and-contraction-indicator.ts: "Volume Spike and Contraction Indicator" by epicurusMcPot (© epicurusMcPot)
+src/community/volume-suite-by-leviathan.ts: "Volume Suite - By Leviathan" by LeviathanCapital (© LeviathanCapital)
+src/community/volume-surge-detector.ts: "Volume Surge Detector[SpeculationLab]" by SpeculationLab (© SpeculationLab)
+src/community/volume-weighted-median-price.ts: "Volume Weighted Median Price (VWMP)" by vsov (© vsov)
+src/community/volume-weighted-money-flow.ts: "Volume-Weighted Money Flow [sgbpulse]" by sgbpulse (© sgbpulse)
+src/community/volvol.ts: "VolVol" by kunalgolani (© kunalgolani)
+src/community/vortex-pro-with-moving-average.ts: "Vortex Pro with Moving average [point algo]" by pointalgo
+src/community/voss-predictive-filter.ts: "Voss Predictive Filter" by e2e4
+src/community/vpsa-vtd.ts: "VPSA-VTD" by CatTheTrader (© CatTheTrader)
+src/community/vulkan-profit.ts: "Vulkan Profit" by AlgoCollective (© AlgoCollective)
+src/community/vwap-deviation-oscillator.ts: "VWAP Deviation Oscillator [BackQuant]" by BackQuant (© BackQuant)
+src/community/vwap-predictive-breakout-rsi-ob-trend-chop.ts: "VWAP Predictive Breakout + RSI + OB + Trend/Chop" by Viggy02 (© vignesh_coumarane1994)
+src/community/vwma-sma-delta-volatility.ts: "VWMA/SMA Delta Volatility (Statistical Anomaly Detector)" by tkarolak (© tkarolak)
+src/community/vwmacd-mfi-obv-composite.ts: "VWMACD-MFI-OBV Composite" by munair (© munair; @author Striketarget Development Squad, @copyright Virtuous Finance LLC)
+src/community/waindrops.ts: "Waindrops_v0.67beta" by makit0 (© makit0)
+src/community/wave-n-kdj-volumi-smc-ichimoku.ts: "Wave N + KDJ + Volumi + SMC + Ichimoku" by Nikus63 (© Nikus63)
+src/community/wavelet-filter-with-adaptive-upsampling.ts: "Wavelet Filter with Adaptive Upsampling [BackQuant]" by BackQuant (© BackQuant :))
+src/community/wavetrend-oscillator.ts: "WaveTrend Oscillator" by LazyBear
+src/community/weis-wave-candle.ts: "Weis Wave Candle" by Uncle_the_shooter (© Uncle_the_shooter)
+src/community/whale-liquidity-and-absorption-profile.ts: "Whale Liquidity and Absorption Profile [AlgoAlpha]" by AlgoAlpha (© AlgoAlpha)
+src/community/wick-volume-alert.ts: "Wick Volume Alert" by Shazam77 (© Shazam77)
+src/community/wicked-fractals.ts: "WICK.ED Fractals" by Mit Nayi (community)
+src/community/wyckoff-effort-vs-result.ts: "Wyckoff Effort vs. Result" by TradeTechanalysis (© TradeTechanalysis)
+src/community/x5-smooth-ema.ts: "x5-smooth-ema[t90]" by traderninezero (© traderninezero)
+src/community/z-score-oscillator.ts: "Z-Score Oscillator" by B3AR_Trades
+src/community/z-score-trend-monitor.ts: "Z-Score Trend Monitor [EdgeTerminal]" by EdgeTerminal (© EdgeTerminal)
+src/community/zero-lag-garch-bands-nal.ts: "Zero-Lag GARCH Bands | NAL" by NordicAlphaLab (© NordicAlphaLab)
+src/community/zero-lag-trend-signals.ts: "Zero Lag Trend Signals (MTF) [AlgoAlpha]" by AlgoAlpha (© AlgoAlpha)
+src/community/zigzag-fibonacci.ts: "ZigZag with Fibonacci Levels" by LonesomeTheBlue (© LonesomeTheBlue)
+src/community/zigzag-multi-time-frame-with-fibonacci.ts: "ZigZag Multi Time Frame with Fibonacci Retracement" by LonesomeTheBlue (© LonesomeTheBlue)
+src/community/zigzag-trend-divergence-detector.ts: "Zigzag Trend/Divergence Detector" by Trendoscope (© HeWhoMustNotBeNamed)
+src/community/zlma-trend-levels.ts: "Zero-Lag MA Trend Levels [ChartPrime]"
+src/community/zlsma.ts: "ZLSMA - Zero Lag LSMA" by veryfid
+src/community/zone-shift.ts: "Zone Shift [ChartPrime]" by ChartPrime (© ChartPrime)
+
+====================================================================================================
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (273 files)
+====================================================================================================
+Not covered by the MIT licence of the package.
+src/community/1-2-3-pattern.ts: "1-2-3 Pattern (Expo)" by Zeiierman (© Zeiierman)
+src/community/2b-reversal-pattern.ts: "2B Reversal Pattern (Expo)" by Zeiierman (© Zeiierman)
+src/community/abc-on-recursive-zigzag.ts: "ABC on Recursive Zigzag [Trendoscope]" by Trendoscope (© Trendoscope Pty Ltd)
+src/community/absolute-strength-index.ts: "Absolute Strength Index [ASI] (Zeiierman)" by Zeiierman
+src/community/adaptive-entropy-trend.ts: "Adaptive Entropy Trend [QuantAlgo]" by QuantAlgo
+src/community/adaptive-friction-filter.ts: "Adaptive Friction Filter (AFF) [QuantAlgo]" by QuantAlgo (© QuantAlgo)
+src/community/adaptive-kinetic-ribbon.ts: "Adaptive Kinetic Ribbon [QuantAlgo]" by QuantAlgo
+src/community/adaptive-macd.ts: "Adaptive MACD [LuxAlgo]"
+src/community/adaptive-support-and-resistance-zones.ts: "Adaptive S/R Zones [BigBeluga]" by BigBeluga (© BigBeluga)
+src/community/adaptive-trend-channel.ts: "Adaptive Trend Channel" by MarketStructureLab (Adaptive Trend Channel, developed by MarketStructureLab.)
+src/community/adaptive-volatility-scaled-oscillator.ts: "Adaptive Volatility-Scaled Oscillator [AVSO] (Zeiierman)" by Zeiierman (© Zeiierman)
+src/community/ai-adaptive-oscillator.ts: "AI Adaptive Oscillator [PhenLabs]" by PhenLabs (© PhenLabs)
+src/community/ai-breakout-bands.ts: "AI Breakout Bands (Zeiierman)" by Zeiierman
+src/community/ai-moving-average.ts: "AI Moving Average (Expo)" by Zeiierman
+src/community/ai-source-switching-moving-average.ts: "AI Source Switching Moving Average (Zeiierman)" by Zeiierman
+src/community/ai-trend-navigator.ts: "AI Trend Navigator" by Zeiierman (© Zeiierman)
+src/community/ai-weighted-rsi.ts: "AI-Weighted RSI (Zeiierman)" by Zeiierman
+src/community/asymmetric-volatility-trend-line.ts: "Asymmetric Volatility Trend Line [QuantAlgo]" by QuantAlgo (© QuantAlgo)
+src/community/atr-fibonacci-trend-envelopes.ts: "ATR Fibonacci Trend Envelopes [BigBeluga]" by BigBeluga (This work is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (https://creativecommons.org/licenses/by-nc-sa/4.0/) © BigBeluga)
+src/community/atr-zlema.ts: "ATR ZLEMA [QuantAlgo]" by QuantAlgo
+src/community/auto-pattern-detector-targets.ts: "Auto Pattern Detector Targets [MarkitTick]" by MarkitTick (© MarkitTick)
+src/community/balanced-price-range-flux-charts.ts: "Balanced Price Range | Flux Charts" by fluxchart (This Pine Script® code is subject to the terms of the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (https://creativecommons.org/licenses/by-nc-sa/4.0/). © Flux Charts)
+src/community/bb-breakout-oscillator.ts: "Bollinger Bands Breakout Oscillator" by LuxAlgo
+src/community/bollinger-adaptive-trend-navigator.ts: "Bollinger Adaptive Trend Navigator [QuantAlgo]" by QuantAlgo (© QuantAlgo)
+src/community/boom-hunter-pro.ts: "Boom Hunter Pro" by veryfid
+src/community/breakaway-fair-value-gaps.ts: "Breakaway Fair Value Gaps [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/breaker-blocks-with-signals.ts: "Breaker Blocks with Signals [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/breakout-probability.ts: "Breakout Probability (Expo)" by Zeiierman (© Zeiierman)
+src/community/breakouts-with-tests-retests.ts: "Swing Breakouts Tests & Retests [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/buyside-sellside-liquidity.ts: "Buyside & Sellside Liquidity [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/candle-breakout-oscillator.ts: "Candle Breakout Oscillator [LuxAlgo]" by LuxAlgo
+src/community/candlestick-structure.ts: "Candlestick Structure [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/change-in-state-of-delivery.ts: "Change in State of Delivery (CISD) [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/change-point-detection.ts: "Change-Point Detection (CUSUM) [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/clusters-volume-profile.ts: "Clusters Volume Profile [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/comprehensive-trading-toolkit.ts: "Trading Toolkit (Michaël van de Poppe) [BigBeluga]" by BigBeluga (© BigBeluga)
+src/community/consolidation-range-with-signals.ts: "Consolidation Range with Signals (Zeiierman)" by Zeiierman (© Zeiierman)
+src/community/curved-trend-channels.ts: "Curved Trend Channels (Zeiierman)" by Zeiierman (© Zeiierman)
+src/community/delta-flow-profile.ts: "Delta Flow Profile [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/deltaflow-volume-profile.ts: "DeltaFlow Volume Profile [BigBeluga]" by BigBeluga (© BigBeluga)
+src/community/deviation-trend-profile.ts: "Deviation Trend Profile [BigBeluga]" by BigBeluga (© BigBeluga)
+src/community/divergence-screener.ts: "Divergence Screener [Trendoscope®]" by Trendoscope (© Trendoscope)
+src/community/donalt-smart-money-toolkit.ts: "DonAlt - Smart Money Toolkit [BigBeluga]" by BigBeluga (This work is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0)
+src/community/dtfx-algo-zones.ts: "DTFX Algo Zones [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/dynamic-score-psar.ts: "Dynamic Score PSAR [QuantAlgo]" by QuantAlgo (© QuantAlgo)
+src/community/dynamic-swing-anchored-vwap.ts: "Dynamic Swing Anchored VWAP (Zeiierman)" by Zeiierman (© Zeiierman)
+src/community/dynamic-trailing.ts: "Dynamic Trailing (Zeiierman)" by Zeiierman (© Zeiierman)
+src/community/dynamic-volatility-filter.ts: "Dynamic Volatility Filter [QuantAlgo]" by QuantAlgo (© QuantAlgo)
+src/community/dynamic-volume-clusters.ts: "Dynamic Volume Clusters with Retest Signals (Zeiierman)" by Zeiierman
+src/community/elliott-wave.ts: "Elliott Wave [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/eqh-eql-liquidity-zones.ts: "EQH/EQL Liquidity Zones [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/evasive-supertrend.ts: "Evasive SuperTrend [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/fair-value-bands-flowly-indicators.ts: "Fair value bands / Flowly Indicators" by FlowlyIndicators (© quantifytools)
+src/community/fair-value-gap-absorption-indicator.ts: "Fair Value Gap Absorption Indicator [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/fair-value-gap-luxalgo.ts: "Fair Value Gap [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/false-breakout.ts: "False Breakout (Expo)" by Zeiierman
+src/community/fibonacci-confluence-toolkit.ts: "Fibonacci Confluence Toolkit [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/fibonacci-hh-ll-trama-band.ts: "Fibonacci HH LL TRAMA Band" by FibonacciFlux
+src/community/fibonacci-optimal-entry-zone.ts: "Fibonacci Optimal Entry Zone [OTE] (Zeiierman)" by Zeiierman (© Zeiierman)
+src/community/fibonacci-projection-with-volume-delta-profile.ts: "Fibonacci Projection with Volume & Delta Profile (Zeiierman)" by Zeiierman (© Zeiierman)
+src/community/fibonacci-ranges.ts: "Fibonacci Ranges (Real-Time) [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/fractal-exhaustion-band.ts: "Fractal Exhaustion Band [QuantAlgo]" by QuantAlgo
+src/community/fractals-trend.ts: "Fractals Trend [BigBeluga]" by BigBeluga
+src/community/fvg-instantaneous-mitigation-signals.ts: "FVG Instantaneous Mitigation Signals [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/fvg-order-blocks.ts: "FVG Order Blocks [BigBeluga]" by BigBeluga (© BigBeluga)
+src/community/fvg-positioning-average.ts: "FVG Positioning Average [LuxAlgo]" by LuxAlgo
+src/community/fvg-sessions.ts: "FVG Sessions [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/gabriel-s-andean-oscillator.ts: "Gabriel's Andean Oscillator" by GabrielAmadeusLau (This work is licensed under a Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) https://creativecommons.org/licenses/by-nc-sa/4.0/ © alexgrover)
+src/community/gann-box.ts: "Gann Box (Zeiierman)" by Zeiierman (© Zeiierman)
+src/community/gaussian-filter-trend.ts: "Gaussian Filter Trend [QuantAlgo]" by QuantAlgo
+src/community/halftrend-long-short-signal-engine.ts: "HalfTrend Long/Short Signal Engine [BigBeluga]" by BigBeluga (© BigBeluga. Credit to everget for the original HalfTrend logic.)
+src/community/harmonic-pattern-detection.ts: "Harmonic Pattern Detection [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/high-volume-points.ts: "High Volume Points [BigBeluga]" by BigBeluga (© BigBeluga)
+src/community/higher-time-frame-support-resistance.ts: "Higher Time Frame Support/Resistance [BigBeluga]" by BigBeluga (© BigBeluga)
+src/community/horns-pattern-identifier.ts: "Horns Pattern Identifier [LuxAlgo]" by LuxAlgo (This work is licensed under a Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) https://creativecommons.org/licenses/by-nc-sa/4.0/ © LuxAlgo)
+src/community/hourly-trading-system.ts: "Hourly Trading System (Zeiierman)" by Zeiierman (© Zeiierman)
+src/community/htf-reversal-divergences.ts: "HTF Reversal Divergences [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/hull-butterfly-oscillator.ts: "Hull Butterfly Oscillator [LuxAlgo]"
+src/community/hyper-trend.ts: "HyperTrend [LuxAlgo]" by LuxAlgo
+src/community/ichimoku-kink-hy.ts: "Ichimoku Kinko Hyo (一目均衡表)" by RickSimpson (© RickSimpson — Ichimoku Kinko Hyo (一目均衡表). Based on the work of Goichi Hosoda (細田悟一), 1935)
+src/community/ichimoku-theories.ts: "Ichimoku Theories [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/ict-anchored-market-structures-with-validation.ts: "ICT Anchored Market Structures with Validation [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/ict-concepts.ts: "ICT Concepts [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/ict-immediate-rebalance-toolkit.ts: "ICT Immediate Rebalance Toolkit [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/ict-implied-fair-value-gap.ts: "ICT Implied Fair Value Gap (IFVG) [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/ict-killzones-toolkit.ts: "ICT Killzones Toolkit [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/ict-killzones.ts: "ICT Killzones [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/ict-macros.ts: "ICT Macros [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/ict-silver-bullet.ts: "ICT Silver Bullet [LuxAlgo]" by LuxAlgo (©LuxAlgo)
+src/community/ict-unicorn-model.ts: "ICT Unicorn Model [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/imbalance-detector.ts: "Imbalance Detector [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/initial-balance-breakout-signals.ts: "Initial Balance Breakout Signals [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/institutional-order-flow-strength-classifier.ts: "Institutional Order Flow Strength Classifier [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/institutional-orderblock-pressure.ts: "Institutional OrderBlock Pressure" by RickSimpson (@ RickSimpson)
+src/community/internal-candle-strength.ts: "Internal Candle Strength [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/inversion-fair-value-gaps.ts: "Inversion Fair Value Gaps (IFVG) [LuxAlgo]" by LuxAlgo (©LuxAlgo)
+src/community/kalman-trend-levels.ts: "Kalman Trend Levels [BigBeluga]" by BigBeluga (© BigBeluga)
+src/community/knn-market-architecture.ts: "kNN Market Architecture [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/laguerre-ultimate-explorations-multicator.ts: "[Pandora] Laguerre Ultimate Explorations Multicator" by ImmortalFreedom (Use and reuse of this code is governed by the terms of the Attribution-NonCommercial-ShareAlike 4.0 International License. https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt)
+src/community/liqudation-heatmap.ts: "Liquidation HeatMap [BigBeluga]" by BigBeluga (© BigBeluga)
+src/community/liquidation-levels.ts: "Liquidation Levels [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/liquidity-delta-profiler.ts: "Liquidity Delta Profiler [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/liquidity-heatmap-ltf.ts: "Liquidity Heatmap LTF [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/liquidity-levels.ts: "Liquidity Levels [LuxAlgo]" by LuxAlgo
+src/community/liquidity-location-detector.ts: "Liquidity Location Detector [BigBeluga]" by BigBeluga (© BigBeluga)
+src/community/liquidity-pools.ts: "Liquidity Pools [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/liquidity-price-depth-chart.ts: "Liquidity Price Depth Chart [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/liquidity-proximity-heatmap.ts: "Historical Liquidity Proximity Heatmap [LuxAlgo]" by LuxAlgo
+src/community/liquidity-spectrum-visualizer.ts: "Liquidity Spectrum Visualizer [BigBeluga]" by BigBeluga (© BigBeluga)
+src/community/liquidity-structure-order-flow.ts: "Liquidity Structure & Order Flow [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/liquidity-sweeps.ts: "Pure Price Action Liquidity Sweeps [LuxAlgo]" (community)
+src/community/liquidity-swings.ts: "Liquidity Swings [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/liquidity-thermal-map.ts: "Liquidity Thermal Map [BigBeluga]" by BigBeluga (© BigBeluga)
+src/community/liquidity-trendline-with-signals.ts: "Liquidity Trendline With Signals [StratifyTrade]" by BigBeluga (© StratifyTrade)
+src/community/liquidity-voids.ts: "Liquidity Voids (FVG) [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/liquidity-zones.ts: "Liquidity Zones [BigBeluga]" by BigBeluga (© BigBeluga)
+src/community/logarithmic-regression-channel-trend.ts: "Logarithmic Regression Channel-Trend [BigBeluga]" by BigBeluga (© BigBeluga)
+src/community/logit-rsi.ts: "Logit RSI [AdaptiveRSI]" by AdaptiveRSI (© AdaptiveRSI)
+src/community/ma-converging.ts: "Moving Average Converging [LuxAlgo]" by LuxAlgo
+src/community/ma-sabres.ts: "MA Sabres [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/macd-based-price-forecasting.ts: "MACD Based Price Forecasting [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/macd-rsi-overlay.ts: "MACD & RSI Overlay (Expo)" by Zeiierman (© Zeiierman)
+src/community/machine-learning-gaussian-process-regression.ts: "Machine Learning: Gaussian Process Regression [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/machine-learning-rsi-ai-classification-ranking.ts: "Machine Learning RSI | AI Classification & Ranking (Zeiierman)" by Zeiierman (© Zeiierman)
+src/community/market-sentiment-technicals.ts: "Market Sentiment Technicals [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/market-structure-break-ob-probability-toolkit.ts: "Market Structure Break & OB Probability Toolkit [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/market-structure-choch-bos.ts: "Market Structure CHoCH/BOS (Fractal) [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/market-structure-oscillator.ts: "Market Structure Oscillator [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/market-structure-trailing-stop.ts: "Market Structure Trailing Stop [LuxAlgo]" by LuxAlgo
+src/community/market-structure-trend.ts: "Market Structure Trend [QuantAlgo]" by QuantAlgo (© QuantAlgo)
+src/community/market-structure-with-inducements-sweeps.ts: "Market Structure with Inducements & Sweeps [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/market-trend-levels-detector.ts: "Market Trend Levels Detector [BigBeluga]" by BigBeluga (© BigBeluga)
+src/community/master-pattern.ts: "Master Pattern [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/ml-momentum-index.ts: "Machine Learning Momentum Index (MLMI) [Zeiierman]" by Zeiierman (© Zeiierman)
+src/community/ml-moving-average.ts: "Machine Learning Moving Average [LuxAlgo]"
+src/community/momentum-shift.ts: "Momentum Shift [Bigbeluga]" by BigBeluga (© BigBeluga)
+src/community/money-flow-profile.ts: "Money Flow Profile [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/monotonic-trend-consensus.ts: "Monotonic Trend Consensus [QuantAlgo]" by QuantAlgo (© QuantAlgo)
+src/community/msl-squeeze-pulse.ts: "MSL Squeeze Pulse" by MarketStructureLab (MSL Squeeze Pulse — developed by MarketStructureLab.)
+src/community/multi-layer-volume-profile.ts: "Multi-Layer Volume Profile [BigBeluga]" by BigBeluga (© BigBeluga)
+src/community/multi-timeframe-support-and-resistance.ts: "Multi Timeframe Support and Resistance [ABA Invest]" by abainvest (© ABA Invest)
+src/community/multitimeframe-fair-value-gap-fvg.ts: "Multitimeframe Fair Value Gap – FVG (Zeiierman)" by Zeiierman (© Zeiierman)
+src/community/n-bar-reversal-detector.ts: "N Bar Reversal Detector [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/nadaraya-watson-envelope.ts: "Nadaraya-Watson Envelope [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/nadaraya-watson-smoothers.ts: "Nadaraya-Watson Smoothers [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/nadaraya-watson-trend.ts: "Nadaraya-Watson Trend [QuantAlgo]" by QuantAlgo
+src/community/navier-cauchy-market-elasticity.ts: "Navier-Cauchy Market Elasticity [PhenLabs]" by PhenLabs (© PhenLabs)
+src/community/neighboring-price-bands.ts: "Neighboring Price Bands [LuxAlgo]" by LuxAlgo (This work is licensed under a Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) https://creativecommons.org/licenses/by-nc-sa/4.0/ © LuxAlgo)
+src/community/nr4-nr7-with-breakouts.ts: "NR4 & NR7 with Breakouts [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/open-liquidity-heatmap.ts: "Open Liquidity Heatmap [Bigbeluga]" by BigBeluga (© Bigbeluga)
+src/community/opening-range-breakouts-targets.ts: "Opening Range with Breakouts & Targets [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/order-block-detector.ts: "Order Block Detector [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/order-blocks-breaker-blocks.ts: "Order Blocks & Breaker Blocks [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/order-flow-vwap-deviation.ts: "Order Flow VWAP Deviation [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/parallel-pivot-lines.ts: "Parallel Pivot Lines [LuxAlgo]" by LuxAlgo
+src/community/periodic-linear-regressions.ts: "Periodic Linear Regressions [LuxAlgo]" by LuxAlgo
+src/community/pivot-hh-hl-lh-ll.ts: "Pivot Points High Low (HH/HL/LH/LL) [Anan]" (Pine v6)
+src/community/pivot-high-low-analysis-forecast.ts: "Pivots High/Low Analysis & Forecast [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/pivot-levels.ts: "Pivot Levels [BigBeluga]" by BigBeluga (© BigBeluga)
+src/community/pivot-points-high-low-missed-reversal.ts: "Pivot Points High Low & Missed Reversal Levels [LuxAlgo]" by LuxAlgo ((c) LuxAlgo)
+src/community/pivot-trailing-maxmin.ts: "Pivot Based Trailing Maxima & Minima [LuxAlgo]" by LuxAlgo
+src/community/predictive-channels.ts: "Predictive Channels [LuxAlgo]" by LuxAlgo
+src/community/predictive-ranges.ts: "Predictive Ranges [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/premium-discount-delta-volume.ts: "Premium & Discount Delta Volume [BigBeluga]" by BigBeluga (© BigBeluga)
+src/community/previous-highs-lows.ts: "Previous Highs & Lows [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/price-action-breakout-trend.ts: "Price Action Breakout Trend [QuantAlgo]" by QuantAlgo (© QuantAlgo)
+src/community/price-volume-profile.ts: "Price & Volume Profile (Expo)" by Zeiierman (community)
+src/community/pure-price-action-ict-tools.ts: "Pure Price Action ICT Tools [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/pure-price-action-order-breaker-blocks.ts: "Pure Price Action Order & Breaker Blocks [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/pure-price-action-structures.ts: "Pure Price Action Structures [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/rally-base-drop-signals.ts: "Rally Base Drop Signals [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/range-average-retest-model.ts: "Range Average Retest Model [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/range-breakout.ts: "Range Breakout [BigBeluga]" by BigBeluga (© BigBeluga)
+src/community/range-detector.ts: "Range Detector [LuxAlgo]" by LuxAlgo
+src/community/range-oscillator.ts: "Range Oscillator (Zeiierman)" by Zeiierman
+src/community/range-sentiment-profile.ts: "Range Sentiment Profile [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/rapid-exponential-moving-average.ts: "[Pandora][Swarm] Rapid Exponential Moving Average" by ImmortalFreedom (© ImmortalFreedom)
+src/community/relative-valuation-oscillator.ts: "Relative Valuation Oscillator [QuantAlgo]" by QuantAlgo
+src/community/renko-boxes.ts: "Renko Boxes [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/reversal-candlestick-structure.ts: "Reversal Candlestick Structure [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/reversal-probability-zone-levels.ts: "Reversal Probability Zone & Levels [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/reversal-signals.ts: "Reversal Signals [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/reversal-trap-probability-bands.ts: "Reversal Trap Probability Bands [BigBeluga]" by BigBeluga (© BigBeluga)
+src/community/risk-management-tool.ts: "Risk Management Tool [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/rolling-liquidity-clusters-channel.ts: "Rolling Liquidity Clusters Channel [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/rolling-trendline.ts: "Rolling Trendline [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/rsi-alternative-derivation.ts: "RSI: alternative derivation" by AdaptiveRSI (This Pine Script code is subject to the terms of the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (https://creativecommons.org/licenses/by-nc-sa/4.0/). © AdaptiveRSI)
+src/community/rsi-core-levels-heatmap.ts: "RSI Core Levels Heatmap [BigBeluga]" by BigBeluga (© BigBeluga)
+src/community/rsi-fibonacci-hh-ll-support-resistance.ts: "Fibonacci HH LL Trend Regularity Adaptive Moving Average Band Ribbon" by FibonacciFlux
+src/community/rsi-flux-charts.ts: "RSI (Kernel Optimized) | Flux Charts" by fluxchart (© Flux Charts®)
+src/community/rsi-multi-length.ts: "RSI Multi Length [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/rsi-trend-navigator.ts: "RSI Trend Navigator [QuantAlgo]" by QuantAlgo (© QuantAlgo)
+src/community/sequential-pattern-strength.ts: "Sequential Pattern Strength [QuantAlgo]" by QuantAlgo (© QuantAlgo)
+src/community/session-streaks.ts: "Session Streaks [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/session-sweeps.ts: "Session Sweeps [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/sessions-luxalgo.ts: "Sessions [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/signal-forge.ts: "Signal Forge [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/signal-ma.ts: "Signal Moving Average" by LuxAlgo
+src/community/smart-money-concepts-luxalgo.ts: "Smart Money Concepts (SMC) [LuxAlgo]" by LuxAlgo (This work is licensed under a Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) https://creativecommons.org/licenses/by-nc-sa/4.0/ (c) LuxAlgo)
+src/community/smart-money-concepts-probability.ts: "Smart Money Concepts Probability (Expo)" by Zeiierman (© Zeiierman)
+src/community/smart-money-flow-signals.ts: "Smart Money Flow Signals [QuantAlgo]" by QuantAlgo
+src/community/smc-statistical-liquidity-walls.ts: "SMC Statistical Liquidity Walls [PhenLabs]" by PhenLabs (This work is licensed under a Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) https://creativecommons.org/licenses/by-nc-sa/4.0/ © PhenLabs)
+src/community/smt-divergences.ts: "SMT Divergences [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/sr-levels-breaks.ts: "Support and Resistance Levels with Breaks" [LuxAlgo] (community)
+src/community/standardized-macd-ha.ts: "Standardized MACD Heikin-Ashi Transformed" by EliCobra
+src/community/superbollingertrend.ts: "SuperBollingerTrend (Expo)" by Zeiierman (© Zeiierman)
+src/community/supertrend-ai-clustering.ts: "SuperTrend AI (Clustering) [LuxAlgo]"
+src/community/supertrend-ladder.ts: "Supertrend - Ladder ATR - 1909Capital [Trendoscope®]" by Trendoscope
+src/community/supertrend-oscillator.ts: "[LUX] SuperTrend Oscillator" by LuxAlgo (© LuxAlgo)
+src/community/supply-and-demand-anchored.ts: "Supply and Demand Anchored [LuxAlgo]" by LuxAlgo
+src/community/supply-and-demand-daily.ts: "Supply and Demand Daily [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/supply-and-demand-visible-range.ts: "Supply and Demand Visible Range [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/supply-and-demand-zones.ts: "Supply and Demand Zones [BigBeluga]" by BigBeluga (© BigBeluga)
+src/community/supply-demand-profiles.ts: "Supply Demand Profiles [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/support-resistance-classification.ts: "Support Resistance Classification (VR) [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/support-resistance-pro-toolkit.ts: "Support & Resistance Pro Toolkit [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/support-resistance-signals-mtf.ts: "Support and Resistance Signals MTF [LuxAlgo]" by LuxAlgo ((c) LuxAlgo)
+src/community/swing-anchored-vwap.ts: "Swing Anchored Vwap [BigBeluga]" by BigBeluga (© BigBeluga)
+src/community/swing-breakout-sequence.ts: "Swing Breakout Sequence [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/swing-failure-pattern.ts: "Swing Failure Pattern [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/swing-highs-lows-patterns.ts: "Swing Highs/Lows & Candle Patterns [LuxAlgo]" by LuxAlgo (Pine v5)
+src/community/swing-profile.ts: "Swing Profile [BigBeluga]" by BigBeluga (© BigBeluga)
+src/community/swing-volume-profiles.ts: "Swing Volume Profiles [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/target-trend.ts: "Target Trend [BigBeluga]" by BigBeluga (© BigBeluga)
+src/community/targets-for-many-indicators.ts: "Targets For Many Indicators [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/targets-for-overlay-indicators.ts: "Targets For Overlay Indicators [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/the-echo-forecast.ts: "Echo Forecast [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/three-bar-reversal-pattern.ts: "Three Bar Reversal Pattern [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/three-drive-pattern-detector.ts: "Three Drive Pattern Detector [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/trading-activity-index.ts: "Trading Activity Index (Zeiierman)" by Zeiierman
+src/community/trama.ts: "Trend Regularity Adaptive Moving Average" by LuxAlgo
+src/community/trend-filter.ts: "Trend Filter (2-pole) [BigBeluga]" by BigBeluga
+src/community/trend-impulse-channels.ts: "Trend Impulse Channels (Zeiierman)" by Zeiierman
+src/community/trend-indicator-a-v2.ts: "Trend Indicator A (v2.3)" by DZIV (Author DZIV (dzi_v_))
+src/community/trend-range-detector.ts: "Trend Range Detector (Zeiierman)" by Zeiierman (© Zeiierman)
+src/community/trendcylinder.ts: "Trend Cylinder (Zeiierman)" by Zeiierman (© Zeiierman)
+src/community/trending-market-toolkit.ts: "Trending Market Toolkit [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/trendline-breakout-navigator.ts: "Trendline Breakout Navigator [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/trendlines-with-breaks.ts: "Trendlines with Breaks [LuxAlgo]" by LuxAlgo
+src/community/trendwave-bands.ts: "TrendWave Bands [BigBeluga]" by BigBeluga
+src/community/triangular-hull-moving-average-volatility.ts: "Triangular Hull Moving Average + Volatility [BigBeluga]" by BigBeluga (© BigBeluga)
+src/community/triangular-momentum-osc.ts: "Triangular Momentum Oscillator & Real Time Divergences [LuxAlgo]"
+src/community/two-pole-oscillator.ts: "Two-Pole Oscillator [BigBeluga]" by BigBeluga (© BigBeluga)
+src/community/ultimate-opening-range-breakout.ts: "Ultimate Opening Range Breakout [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/ultimate-rsi.ts: "Ultimate RSI [LuxAlgo]" by LuxAlgo
+src/community/universal-signal-backtester.ts: "Universal Signal Backtester [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/volatility-driven-vwap-structure.ts: "Volatility-Driven VWAP Structure (Zeiierman)" by Zeiierman
+src/community/volatility-gated-trend-oscillator.ts: "Volatility-Gated Trend Oscillator [QuantAlgo]" by QuantAlgo (© QuantAlgo)
+src/community/volumatic-fair-value-gaps.ts: "Volumatic Fair Value Gaps [BigBeluga]" by BigBeluga (© BigBeluga)
+src/community/volumatic-sr-levels.ts: "Volumatic Support/Resistance Levels [BigBeluga]" by BigBeluga
+src/community/volumatic-variable-index-dynamic-average.ts: "Volumatic Variable Index Dynamic Average [BigBeluga]" by BigBeluga (© BigBeluga)
+src/community/volume-bubbles-liquidity-heatmap.ts: "Volume Bubbles & Liquidity Heatmap [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/volume-footprint.ts: "Volume Footprint [LuxAlgo]" by LuxAlgo
+src/community/volume-gaps-imbalances.ts: "Volume Gaps & Imbalances (Zeiierman)" by Zeiierman (© Zeiierman)
+src/community/volume-gated-trend-ribbon.ts: "Volume-Gated Trend Ribbon [QuantAlgo]" by QuantAlgo
+src/community/volume-heatmap-divergence.ts: "Volume HeatMap Divergence [BigBeluga]" by BigBeluga (© BigBeluga)
+src/community/volume-order-blocks.ts: "Volume Order Blocks [BigBeluga]" by BigBeluga (© BigBeluga)
+src/community/volume-orderbook.ts: "Volume Orderbook (Zeiierman)" by Zeiierman (© Zeiierman)
+src/community/volume-profile.ts: "Volume Profile [LUX]" by LuxAlgo (Copyright LuxAlgo)
+src/community/volume-supertrend-ai.ts: "Volume SuperTrend AI (Expo)" by Zeiierman (© Zeiierman)
+src/community/volume-trend-order-block-engine.ts: "Volume-Trend Order Block Engine [BigBeluga]" by BigBeluga (© BigBeluga)
+src/community/volume-weighted-order-block-zones.ts: "Volume-Weighted Order Block Zones [BigBeluga]" by BigBeluga (© BigBeluga)
+src/community/volume-weighted-price-z-score.ts: "Volume-Weighted Price Z-Score [QuantAlgo]" by QuantAlgo (© QuantAlgo)
+src/community/volume-weighted-trend.ts: "Volume Weighted Trend [QuantAlgo]" by QuantAlgo
+src/community/volumetric-order-flow-structure.ts: "Volumetric Order Flow Structure [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/vwap-periodic-close.ts: "VWAP Periodic Close [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+src/community/vwap-volume-profile.ts: "VWAP Volume Profile [BigBeluga]" by BigBeluga (© BigBeluga)
+src/community/wavelet-transform-trend.ts: "Wavelet Transform Trend [QuantAlgo]" by QuantAlgo (© QuantAlgo)
+src/community/wedge-and-flag-finder.ts: "Wedge and Flag Finder (Multi - zigzag)" by Trendoscope (© Trendoscope Pty Ltd)
+src/community/weighted-regression-bands.ts: "Weighted Regression Bands (Zeiierman)" by Zeiierman (© Zeiierman)
+src/community/wolfe-scanner.ts: "Wolfe Scanner [Trendoscope®]" by Trendoscope (© Trendoscope Pty Ltd, Trendoscope®)
+src/community/zero-lag-signals-for-loop.ts: "Zero Lag Signals For Loop [QuantAlgo]" by QuantAlgo
+src/community/zig-zag-channels.ts: "Zig Zag Channels [LuxAlgo]" by LuxAlgo (© LuxAlgo)
+
+====================================================================================================
+Unknown, the original Pine script could not be located (35 files)
+====================================================================================================
+Not covered by the MIT licence of the package.
+src/community/adx-cobra.ts: "ADX" by cobra (community)
+src/community/auto-support-resistance.ts: "Automatic Support & Resistance by getmohsin.py" (community)
+src/community/auto-trendline.ts: "Auto Trendline [DojiEmoji]" (community, Pine v5)
+src/community/cm-vix-fix-v3.ts: "CM_Williams_Vix_Fix_V3_Ultimate" by ChrisMoody
+src/community/cog-channel.ts: "COG Double Channel [LazyBear]" community indicator
+src/community/cvd-reversal-divergence.ts: "CVD Reversal Divergence (Clean & Optimized)" by somnacin
+src/community/double-macd.ts: "DOBLE MACD X" community indicator
+src/community/gmma-oscillator.ts: "GMMA Oscillator" community indicator
+src/community/hawkeye-volume.ts: "HawkEye Volume Indicator" (community)
+src/community/hott-lott.ts: "HOTT-LOTT" by KivancOzbilgic
+src/community/hull-suite.ts: "Hull Suite by InSilico"
+src/community/ideal-bb-ma.ts: "IDEAL BB with MA (With Alerts) by Adarsh" (community)
+src/community/impulse-macd.ts: "Impulse MACD" by LazyBear
+src/community/linereg-candles-with-hma-filter.ts: "Advanced LinReg Candles with AI Optimization" by MaximusGains (© MaximusGains)
+src/community/ma-shift.ts: "Moving Average Shift" (community)
+src/community/ma-strategy-emperor.ts: "MA Strategy Emperor" by insiliconot
+src/community/macd-leader.ts: "MACD Leader" by LazyBear
+src/community/moving-averages-with-continuous-periods.ts: "Float MA's [fpma]" by The_Peaceful_Lizard (© The_Peaceful_Lizard)
+src/community/multiple-divergences.ts: "Multiple Divergences NON-REPAINT" by PeterO
+src/community/nrtr.ts: "Nick Rypock Trailing Reverse"
+src/community/open-close-cross.ts: "Open Close Cross Strategy R5.1" by JustUncleL
+src/community/order-blocks-signals.ts: "Sonarlab - Order Blocks" by ClayeWeight
+src/community/philakone-ema-swing.ts: "Philakone 55 EMA Swing Trading" (community)
+src/community/pmax-rsi-t3.ts: "PMax on RSI with T3"
+src/community/price-action-system.ts: "Price Action Trading System v0.3" (community)
+src/community/redk-rss-wma.ts: "RedK RSS_WMA" by RedKTrader
+src/community/redk-vader.ts: "RedK VADER v4.0" by RedKTrader
+src/community/rsi-colored-price-candles-with-background.ts: "Stryder's DikFat RSI Candle Bull/Bear Detector" by Midgar-
+src/community/super-guppy.ts: "Super Guppy R1.0" by JustUncleL
+src/community/super-smoothed-macd.ts: "Super Smoothed MACD for Crypto" community indicator
+src/community/super-supertrend.ts: "Super SuperTrend" (community)
+src/community/t3-psar.ts: "TKP T3 Trend with PSAR"
+src/community/turtle-trade-channels.ts: "Turtle Trade Channels" by Richard Dennis / William Eckhardt
+src/community/vpci.ts: "Volume Price Confirmation Indicator [LazyBear]"
+src/community/vumanchu-swing.ts: "Range Filter - B&S Signals" (VuManChu Swing Free)
+
+====================================================================================================
+GNU General Public License v3.0 (16 files)
+====================================================================================================
+Not covered by the MIT licence of the package.
+src/community/adaptive-trend-finder.ts: "Adaptive Trend Finder (log)" by Julien_Eche (Copyright (c) 2023-present, Julien Eche)
+src/community/big-snapper-alerts.ts: "Big Snapper Alerts R3.0 by JustUncleL"
+src/community/buy-sell-accurate-signals.ts: "Chandelier Exit" by Cryptokingworld91 (published as "Buy & Sell - Accurate Signals") (Copyright (c) 2019-present, Alex Orekhov (everget). Chandelier Exit script may be freely distributed under the terms of the GPL-3.0 license.)
+src/community/corrected-moving-average.ts: "Corrected Moving Average" by everget (Copyright (c) 2020-present, Alex Orekhov (everget). Corrected Moving Average script may be freely distributed under the terms of the GPL-3.0 license.)
+src/community/dead-simple-reversal.ts: "Dead Simple Reversal" by B3AR_Trades (converted from "p2f - Dead Simple Reversal" by paidtofade; original concept "Dead Simple Reversal Points" by BenTen)
+src/community/gmma.ts: "Guppy Multiple Moving Average" by Daryl Guppy
+src/community/half-trend.ts: "HalfTrend" by everget
+src/community/henderson-weighted-moving-average.ts: "Henderson Weighted Moving Average" by everget (Copyright (c) 2018-present, Alex Orekhov (everget). Henderson Weighted Moving Average script may be freely distributed under the terms of the GPL-3.0 license.)
+src/community/inverse-distance-weighted-moving-average.ts: "Inverse Distance Weighted Moving Average" by everget (Copyright (c) 2019-present, Alex Orekhov (everget). Inverse Distance Weighted Moving Average script may be freely distributed under the GPL-3.0 license.)
+src/community/kaufman-adaptive-ma.ts: "Kaufman Adaptive Moving Average" by everget
+src/community/open-close-cross-alerts-norepaint-version-by.ts: "Open Close Cross Alerts NoRepaint Version by JustUncleL" by JustUncleL (Copyright 2017, 2019 JustUncleL)
+src/community/pivot-hilo-support-n-resistance-levels-r3-3.ts: "Pivot Hilo Support n Resistance Levels R5.4" by JustUncleL (Copyright 2017,2018 JustUncleL. SuperSmoother filter © 2013 John F. Ehlers)
+src/community/pullback-trading-tool-alt-r1-0-by-justunclel.ts: "Pullback Trading Tool ALT R2.0 by JustUncleL" by JustUncleL (Copyright 2017,2018 JustUncleL)
+src/community/sharp-modified-moving-average.ts: "Sharp Modified Moving Average" by everget (Copyright (c) 2018-present, Alex Orekhov (everget). Sharp Modified Moving Average script may be freely distributed under the terms of the GPL-3.0 license.)
+src/community/sine-weighted-moving-average.ts: "Sine Weighted Moving Average" by everget (Copyright (c) 2018-present, Alex Orekhov (everget). Sine Weighted Moving Average script may be freely distributed under the terms of the GPL-3.0 license.)
+src/community/trading-gaul.ts: "Chandelier Exit" by investment20223 (Copyright (c) 2019-present, Alex Orekhov (everget). Chandelier Exit script may be freely distributed under the terms of the GPL-3.0 license.)
+
+====================================================================================================
+Creative Commons Attribution-ShareAlike 4.0 International (9 files)
+====================================================================================================
+Not covered by the MIT licence of the package.
+src/community/adaptive-convergence-divergence.ts: "Adaptive Convergence Divergence" by singhxgurjit (Copyright (c) 2025 Gurjit Singh. This source code is licensed under the Creative Commons Attribution-ShareAlike: https://creativecommons.org/licenses/by-sa/4.0/.)
+src/community/liquid-reversal-bands.ts: "Uptrick: Liquid Reversal Bands" by Uptrick
+src/community/price-volume-value-histogram.ts: "Price/Volume Value Histogram" by dman103
+src/community/tr-high-low-meter.ts: "TR High/Low meter" by dman103 (© dman103)
+src/community/uptrick-dynamic-z-score-deviation.ts: "Uptrick: Dynamic Z-Score Deviation" by Uptrick (© Uptrick)
+src/community/uptrick-multima-volume.ts: "Uptrick: Multi Moving Averages" by Uptrick (© Uptrick)
+src/community/uptrick-rsi-ma-buying-selling-signals.ts: "Uptrick: RSI MA Buying/Selling signals" by Uptrick (© Uptrick)
+src/community/uptrick-trend-analysis.ts: "Uptrick: Trend Analysis" by Uptrick (© Uptrick)
+src/community/weighted-ma-function.ts: "A Useful MA Weighting Function For Controlling Lag & Smoothness"
+
+====================================================================================================
+MIT (9 files)
+====================================================================================================
+src/community/awesome-oscillator-v2.ts: "Awesome Oscillator V2" (community)
+src/community/cmo-for-loop-quantlapse.ts: "CMO For Loop | QuantLapse" by QuantLapse (Chande Momentum Oscillator script may be freely distributed under the MIT license. Creds to Alex Orekhov (everget))
+src/community/fibonacci-weighted-moving-average.ts: "Fibonacci Weighted Moving Average" by everget (Copyright (c) 2018-present, Alex Orekhov (everget). Fibonacci Weighted Moving Average script may be freely distributed under the MIT license.)
+src/community/jurik-moving-average.ts: "Jurik Moving Average" by everget (Copyright (c) 2018-present, Alex Orekhov (everget). Jurik Moving Average Surrogate script may be freely distributed under the MIT license.)
+src/community/lucid-sar.ts: "Lucid SAR"
+src/community/lunar-phase.ts: "Lunar Phase (LUNAR)" by mihakralj (The MIT License (MIT) © mihakralj)
+src/community/schaff-trend-cycle.ts: "Schaff Trend Cycle" by LazyBear
+src/community/smi-ucs.ts: "UCS_Stochastic Momentum Index" by UCSgears
+src/community/trend-trigger-factor.ts: "Trend Trigger Factor [LazyBear]"
+
+====================================================================================================
+None granted, the original Pine script is marked "All rights reserved" by its author (6 files)
+====================================================================================================
+Not covered by the MIT licence of the package.
+src/community/entropy-bands.ts: "Entropy Bands (TechnoBlooms)" by TechnoBlooms (© TechnoBlooms)
+src/community/liquidity-sniper-pro.ts: "Liquidity Sniper Pro" by VenusJ (This pine script code is subject to the terms of the Venusj. All rights reserved.)
+src/community/market-participation-ratio-mpr.ts: "Market Participation Ratio-MPR(TechnoBlooms)" by TechnoBlooms (This indicator is created under TechnoBlooms - Innovating Trading Indicators and Strategies. All rights reserved. Unauthorized copying or distribution is prohibited. © TechnoBlooms)
+src/community/ml-deep-regression-pro.ts: "ML Deep Regression Pro (TechnoBlooms)" by TechnoBlooms (This indicator is created under TechnoBlooms - Innovating Trading Indicators and Strategies. All rights reserved. Unauthorized copying or distribution is prohibited. © TechnoBlooms)
+src/community/volume-rsi-ma-differential.ts: "Volume + RSI & MA Differential" by ozzy_livin (Copyright All rights reserved @ozzy_livin)
+src/community/wavefunction-macd.ts: "WaveFunction MACD (TechnoBlooms)" by TechnoBlooms (This indicator is created under TechnoBlooms - Innovating Trading Indicators and Strategies. All rights reserved. Unauthorized copying or distribution is prohibited. © TechnoBlooms)
+
+====================================================================================================
+Creative Commons Attribution-NonCommercial 4.0 International (3 files)
+====================================================================================================
+Not covered by the MIT licence of the package.
+src/community/adx-di-gu5.ts: "ADX Di+ Di- [Gu5]" by Gu5tavo71
+src/community/mix1-ema-cross-trend-channel.ts: "Mix1 : Ema Cross + Trend Channel [Gu5]" by gu5tavo71 (© gu5tavo71 (Gustavo Cardelle))
+src/community/vacuum-candles.ts: "Vacuum Candles [XrayAlgo]" by XrayAlgo (© XrayAlgo)
+
+====================================================================================================
+Creative Commons Attribution 4.0 International (2 files)
+====================================================================================================
+src/community/rsi-cyclic-smoothed-v2.ts: "RSI cyclic smoothed" by StockMarketCycles (Copyright (C) 2017 CC BY, whentotrade / Lars von Thienen. Source: Book: Decoding The Hidden Market Rhythm - Part 1: Dynamic Cycles (2017), Chapter 4: "Fine-tuning technical indicators".)
+src/community/rsi-cyclic-smoothed.ts: "RSI Cyclic Smoothed"
+
+====================================================================================================
+The original Pine script asks that changes remain public under Creative Commons, without naming a licence (1 file)
+====================================================================================================
+Not covered by the MIT licence of the package.
+src/community/buy-sell-pressure.ts: "BUY & SELL VOLUME TO PRICE PRESSURE by @XeL_Arjona" (community)
+
+====================================================================================================
+The author's own terms, as stated in the original Pine script (1 file)
+====================================================================================================
+Not covered by the MIT licence of the package.
+src/community/res-sup-with-concavity-increasing-decreasing-trend-analysis.ts: "Res/Sup" by Celar (published as "Res/Sup With Concavity & Increasing / Decreasing Trend Analysis") (© Celar)

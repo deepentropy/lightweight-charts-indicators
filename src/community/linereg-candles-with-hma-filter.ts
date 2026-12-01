@@ -11,7 +11,8 @@
  * previous alert of the same kind, bullish / bearish divergences; all off when 'Enable Alerts' is off.
  *
  * Reference: "Advanced LinReg Candles with AI Optimization" by MaximusGains
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: unknown, the original Pine script could not be located. This file is not covered by the MIT licence of the
+ * package.
  * Original notice: © MaximusGains
  */
 

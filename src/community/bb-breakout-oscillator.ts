@@ -6,6 +6,8 @@
  * Bear = cumulative bars below lower BB / length * 100
  *
  * Reference: "Bollinger Bands Breakout Oscillator" by LuxAlgo
+ * Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International, as the original Pine script
+ * (https://creativecommons.org/licenses/by-nc-sa/4.0/). This file is not covered by the MIT licence of the package.
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

@@ -38,7 +38,8 @@
     "skills",
     "AGENTS.md",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "THIRD_PARTY_LICENSES.txt"
   ],
   "scripts": {
     "prepublishOnly": "npm run build",

@@ -14,6 +14,7 @@
  * No entry markers: the original shows the entry as the yellow candle only.
  *
  * Reference: "[blackcat] L3 Banker Fund Flow Trend Oscillator"
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

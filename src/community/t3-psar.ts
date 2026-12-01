@@ -10,6 +10,8 @@
  * (T3 Slow crosses T3 Fast).
  *
  * Reference: "TKP T3 Trend with PSAR"
+ * Licence: unknown, the original Pine script could not be located. This file is not covered by the MIT licence of the
+ * package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

@@ -9,7 +9,7 @@
  * Alerts (alertcondition, `alerts` of the result): '9.1 Buy Alert' / '9.1 Sell Alert', true on the signal bars.
  *
  * Reference: "Setup 9.1 (Larry Williams) + EMA 50" by oDouglasAlex
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

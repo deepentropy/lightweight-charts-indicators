@@ -21,7 +21,7 @@
  * gaps). The benchmark is compared with the ticker id of the chart (`chart.tickerid`).
  *
  * Reference: "Godmode 4.0.2" by chrysopoetics
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: Massive thank you to LEGION, LazyBear, xSilas, Ni6HTH4wK, sco77m4r7and, SNOW_CITY, oh92,
  * alexgrover, cI8DH, DonovanWall and shtcoinr for doing the initial builds, building indicators that I incorporated
  * into this script or just generally giving me a hand when needed.

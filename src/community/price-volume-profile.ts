@@ -6,6 +6,8 @@
  * draws proportionally-sized boxes. Includes optional Point of Control (POC).
  *
  * Reference: "Price & Volume Profile (Expo)" by Zeiierman (community)
+ * Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International, as the original Pine script
+ * (https://creativecommons.org/licenses/by-nc-sa/4.0/). This file is not covered by the MIT licence of the package.
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

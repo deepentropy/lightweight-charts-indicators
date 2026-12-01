@@ -7,6 +7,7 @@
  * On CCI zero-cross, the opposite buffer seeds from the previous value.
  *
  * Reference: "Trend Magic"
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, taCore, compare, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

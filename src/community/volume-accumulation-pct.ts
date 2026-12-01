@@ -7,6 +7,7 @@
  * VA% = SMA(VA, length) / SMA(volume, length) * 100
  *
  * Reference: "Volume Accumulation Percentage Indicator [LazyBear]"
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import type { IndicatorResult, InputConfig, PlotConfig, Bar } from 'oakscriptjs';

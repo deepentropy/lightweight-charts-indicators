@@ -13,6 +13,7 @@
  *   crosses over / under the slow EMA, 'Stoch RSI Crossover' on the mid-level Stoch RSI crossover alerts (up or down)
  *
  * Reference: "[@btc_charlie] Trader XO Macro Trend Scanner"
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

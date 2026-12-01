@@ -8,6 +8,7 @@
  * blue).
  *
  * Reference: "RSI HistoAlert Strategy" by HPotter
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: Copyright by HPotter v1.0 07/08/2014
  */
 

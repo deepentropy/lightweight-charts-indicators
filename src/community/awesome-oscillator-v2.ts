@@ -6,6 +6,7 @@
  * Signal = SMA(AO, signal)
  *
  * Reference: "Awesome Oscillator V2" (community)
+ * Licence: MIT, as the original Pine script.
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

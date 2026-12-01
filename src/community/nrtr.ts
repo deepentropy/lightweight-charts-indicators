@@ -10,6 +10,8 @@
  * changes, from the first drawn bar).
  *
  * Reference: "Nick Rypock Trailing Reverse"
+ * Licence: unknown, the original Pine script could not be located. This file is not covered by the MIT licence of the
+ * package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

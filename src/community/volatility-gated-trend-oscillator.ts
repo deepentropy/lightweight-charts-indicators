@@ -11,7 +11,8 @@
  * state turns to 1 / -1, 'Trend Direction Changed' on either.
  *
  * Reference: "Volatility-Gated Trend Oscillator [QuantAlgo]" by QuantAlgo
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International, as the original Pine script
+ * (https://creativecommons.org/licenses/by-nc-sa/4.0/). This file is not covered by the MIT licence of the package.
  * Original notice: © QuantAlgo
  */
 

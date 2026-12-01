@@ -30,7 +30,7 @@
  * the bar times after the last bar), whether the last bar is closed (bar in progress of the other timeframes).
  *
  * Reference: "Strat Assistant" by rickyzcarroll
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: © rickyzcarroll
  */
 

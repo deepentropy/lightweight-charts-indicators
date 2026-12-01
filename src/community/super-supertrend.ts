@@ -6,6 +6,8 @@
  * shapes at the bottom of the pane where the close crosses each line.
  *
  * Reference: "Super SuperTrend" (community)
+ * Licence: unknown, the original Pine script could not be located. This file is not covered by the MIT licence of the
+ * package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type ArrowData } from 'oakscriptjs';

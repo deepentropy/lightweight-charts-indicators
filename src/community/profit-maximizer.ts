@@ -14,6 +14,7 @@
  * with PMax (any cross, crossover, crossunder).
  *
  * Reference: "Profit Maximizer PMax"
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

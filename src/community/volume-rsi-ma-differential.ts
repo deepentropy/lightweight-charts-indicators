@@ -8,7 +8,8 @@
  * diffMA rises, pink when it is above volume SMA / 2, light orange otherwise.
  *
  * Reference: "Volume + RSI & MA Differential" by ozzy_livin
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none granted, the original Pine script is marked "All rights reserved" by its author. This file is not
+ * covered by the MIT licence of the package.
  * Original notice: Copyright All rights reserved @ozzy_livin
  */
 

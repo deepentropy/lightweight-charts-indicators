@@ -9,6 +9,8 @@
  * over the open MA) and "OCC ShortCond" (crossing under it), on the bars of the Long / Short circles.
  *
  * Reference: "Open Close Cross Strategy R5.1" by JustUncleL
+ * Licence: unknown, the original Pine script could not be located. This file is not covered by the MIT licence of the
+ * package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

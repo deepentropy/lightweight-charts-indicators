@@ -13,7 +13,8 @@
  * argument (see src/chart-context.ts); without it every bar is taken as closed.
  *
  * Reference: "Trend Filter (2-pole) [BigBeluga]" by BigBeluga
- * Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International, as the original Pine script (https://creativecommons.org/licenses/by-nc-sa/4.0/).
+ * Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International, as the original Pine script
+ * (https://creativecommons.org/licenses/by-nc-sa/4.0/). This file is not covered by the MIT licence of the package.
  */
 
 import { ta, color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

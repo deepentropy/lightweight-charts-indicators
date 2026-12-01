@@ -7,6 +7,7 @@
  * Yellow (bullish + AP < Fast), Blue (bearish + AP > Fast).
  *
  * Reference: "CDC Action Zone V.2"
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

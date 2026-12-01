@@ -5,6 +5,7 @@
  * zlsma = lsma + (lsma - linreg(lsma))
  *
  * Reference: "ZLSMA - Zero Lag LSMA" by veryfid
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { taCore, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

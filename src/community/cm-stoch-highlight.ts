@@ -12,6 +12,7 @@
  * - plotchar 'B'/'S' on any crosses (sacl mode)
  *
  * Reference: "CM_Stochastic Highlight Bars" by ChrisMoody
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

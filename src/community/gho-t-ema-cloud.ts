@@ -5,7 +5,7 @@
  * 9 EMA and the 14 EMA is green when the 9 EMA is above the 14 EMA, red otherwise.
  *
  * Reference: "Gho$t EMA Cloud" by Ghostmlt
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

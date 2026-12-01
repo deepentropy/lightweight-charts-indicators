@@ -24,7 +24,7 @@
  * length, and the original stops with an error when it is above 5000: the port throws the same error.
  *
  * Reference: "Trendlines - JD" by Duyck
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: © Copyright 2019 to present, Joris Duyck (JD)
  */
 

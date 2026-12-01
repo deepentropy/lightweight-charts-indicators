@@ -524,4 +524,5 @@ npm test
 
 ## License
 
-MIT
+MIT for the code of the package. The ports of community scripts (`src/community/`) keep the licence of
+their original script, given in the header of each file and listed in [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt).

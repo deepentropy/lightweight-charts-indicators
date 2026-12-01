@@ -8,6 +8,7 @@
  * Coloring logic uses buy/sell volume regression slopes to determine color intensity.
  *
  * Reference: "Volume-Supported Linear Regression Trend" by LonesomeTheBlue
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

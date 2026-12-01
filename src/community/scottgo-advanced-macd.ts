@@ -10,7 +10,7 @@
  * rising' (histogram from <= 0 to > 0).
  *
  * Reference: "SCOTTGO Advanced MACD" by SCOTTGO (indicator title "MACD: Clean Visuals (Fixed Arrows)")
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import {

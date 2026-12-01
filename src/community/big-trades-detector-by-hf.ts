@@ -8,7 +8,7 @@
  * large circles at the middle of close and low (buys) or of close and high (sells).
  *
  * Reference: "Big Trades Detector [Volume Anomalies] By HF" by Nicolas_Favilla
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

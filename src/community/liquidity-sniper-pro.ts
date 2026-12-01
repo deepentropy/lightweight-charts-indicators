@@ -21,7 +21,8 @@
  * timeframe, calendar and last bar state (other timeframe), the lower-timeframe bars.
  *
  * Reference: "Liquidity Sniper Pro" by VenusJ
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none granted, the original Pine script is marked "All rights reserved" by its author. This file is not
+ * covered by the MIT licence of the package.
  * Original notice: This pine script code is subject to the terms of the Venusj. All rights reserved.
  */
 

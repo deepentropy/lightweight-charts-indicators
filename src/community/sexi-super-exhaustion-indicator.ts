@@ -10,7 +10,7 @@
  * bottom and extreme exhaustion top / bottom, true on the bars of each trigger.
  *
  * Reference: "SExI - Super Exhaustion Indicator [Da_Prof]" by Da_Prof
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

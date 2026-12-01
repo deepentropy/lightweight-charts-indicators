@@ -13,7 +13,7 @@
  * #0F0F0F, see chart-context.ts).
  *
  * Reference: "Fibonacci Entry Bands [AlgoAlpha]" by AlgoAlpha
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: © AlgoAlpha
  */
 

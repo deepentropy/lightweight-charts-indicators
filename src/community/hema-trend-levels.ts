@@ -9,6 +9,7 @@
  * beyond its top; the top of a bearish box is high - ATR / 2, as the original creates it).
  *
  * Reference: "HEMA Trend Levels [AlgoAlpha]" by AlgoAlpha
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { ta, Series, color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

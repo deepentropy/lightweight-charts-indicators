@@ -6,6 +6,7 @@
  * Lime=uptrend, Green=reentry, Red=downtrend, Maroon=reversal warning.
  *
  * Reference: "Madrid Moving Average Ribbon"
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

@@ -23,7 +23,7 @@
  * - The original also requests 97 bars of 15-minute highs / lows and never uses them: not ported.
  *
  * Reference: "All-In-One Sessions, Weekly, Monday, Previous Highs/Lows" by Texmoonbeam
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: © Texmoonbeam
  */
 

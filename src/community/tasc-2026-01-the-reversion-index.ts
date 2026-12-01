@@ -6,7 +6,7 @@
  * smooths the 2-bar average of its input: f = c0 * avg(x, x[1]) + c1 * f[1] + c2 * f[2].
  *
  * Reference: "TASC 2026.01 The Reversion Index" by PineCodersTASC
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { math, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

@@ -25,7 +25,7 @@
  * context), the chart timeframe and calendar for the higher timeframes.
  *
  * Reference: "SSL HYBRID Advanced" by traderharikrishna (after "SSL Hybrid" by Mihkel00)
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: Advanced By Trader Hari Krishna; SSL HYBRID By Mihkel00; VAMA: Copyright © 2019 to present,
  * Joris Duyck (JD); JMA: Copyright © 2018 Alex Orekhov (everget), Copyright © 2017 Jurik Research and Consulting.
  */

@@ -5,6 +5,7 @@
  * Uses log/pow calculations based on days since Bitcoin genesis (~2010-07-21).
  *
  * Reference: "Bitcoin Logarithmic Growth Curves" by Quantadelic
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

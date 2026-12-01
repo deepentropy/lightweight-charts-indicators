@@ -9,6 +9,8 @@
  * the bars it turns down (from the first bar with an ATR).
  *
  * Reference: "HalfTrend" by everget
+ * Licence: GNU General Public License v3.0, as the original Pine script (https://www.gnu.org/licenses/gpl-3.0.html).
+ * This file is not covered by the MIT licence of the package.
  */
 
 import { taCore, taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

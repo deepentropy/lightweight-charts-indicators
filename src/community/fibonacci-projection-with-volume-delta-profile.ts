@@ -24,7 +24,8 @@
  * boxes are deleted until 50 remain), so with many rows part of the boxes is missing, as in the original.
  *
  * Reference: "Fibonacci Projection with Volume & Delta Profile (Zeiierman)" by Zeiierman
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International, as the original Pine script
+ * (https://creativecommons.org/licenses/by-nc-sa/4.0/). This file is not covered by the MIT licence of the package.
  * Original notice: © Zeiierman
  */
 

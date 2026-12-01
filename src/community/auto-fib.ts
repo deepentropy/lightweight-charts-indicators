@@ -13,6 +13,7 @@
  * original, in an upward (highest high more recent than the lowest low) or a downward retracement.
  *
  * Reference: "Auto Fibonacci" (community)
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

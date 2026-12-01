@@ -9,7 +9,7 @@
  * quarter (falling cross of 0.5), drawn one bar back at the previous phase value.
  *
  * Reference: "Lunar Phase (LUNAR)" by mihakralj
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: MIT, as the original Pine script.
  * Original notice: The MIT License (MIT) © mihakralj
  */
 

@@ -9,7 +9,7 @@
  * filters are drawn on the price pane; the oscillator is the adaptive filter minus the base filter, with a zero line.
  *
  * Reference: "TASC 2026.09 Adaptive SuperSmoother" by PineCodersTASC
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

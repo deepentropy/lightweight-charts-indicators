@@ -12,7 +12,7 @@
  * HA candles in a row with HA close at or above HA open.
  *
  * Reference: "Heikin-Ashi Reversals with Region & Dots" by theRhinoSlayer
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

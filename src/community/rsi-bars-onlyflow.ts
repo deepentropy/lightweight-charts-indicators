@@ -8,7 +8,7 @@
  * colours are drawn as candles (body, wicks and borders) or as bar colours. An optional RSI line with its levels.
  *
  * Reference: "RSI Bars - OnlyFlow" by ofderk
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

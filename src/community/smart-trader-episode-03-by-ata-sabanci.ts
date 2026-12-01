@@ -28,7 +28,7 @@
  * Chart context: `syminfo.mintick` (price texts, consumed-level tolerance, POC bins).
  *
  * Reference: "Smart Trader, Episode 03, by Ata Sabancı | Candles and Tradelines" by ata_sabanci
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import {

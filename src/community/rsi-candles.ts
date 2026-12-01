@@ -5,6 +5,7 @@
  * These can be rendered as candles in an oscillator pane (0-100 scale).
  *
  * Reference: "RSI Chart Bars" by Glaz
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  *
  * PineScript display:
  *   plotcandle(rsiOpen, rsiHigh, rsiLow, rsiClose, "RSI", color=col, bordercolor=col, wickcolor=col)

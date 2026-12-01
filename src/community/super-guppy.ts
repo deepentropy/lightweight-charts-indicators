@@ -9,6 +9,8 @@
  * only when the previous one of that kind is more than `lookback` bars back.
  *
  * Reference: "Super Guppy R1.0" by JustUncleL
+ * Licence: unknown, the original Pine script could not be located. This file is not covered by the MIT licence of the
+ * package.
  */
 
 import { taStep, color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type ArrowData } from 'oakscriptjs';

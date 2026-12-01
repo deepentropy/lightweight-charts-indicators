@@ -8,6 +8,7 @@
  * red (negative falling), maroon (negative rising).
  *
  * Reference: "Sell / Buy Rates" by LonesomeTheBlue
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taCore, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

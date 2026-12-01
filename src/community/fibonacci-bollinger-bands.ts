@@ -5,6 +5,7 @@
  * Bands at 0.236, 0.382, 0.5, 0.618, 0.764, 1.0 * mult * stdev.
  *
  * Reference: "Fibonacci Bollinger Bands" by Rashad
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

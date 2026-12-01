@@ -9,6 +9,7 @@
  * Separate barcolor input: both spikes -> #81F7F3, either spike -> fuchsia.
  *
  * Reference: "EMA Wave Indicator [LazyBear]" community indicator
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

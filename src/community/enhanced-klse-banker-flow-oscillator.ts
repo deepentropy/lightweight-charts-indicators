@@ -14,7 +14,7 @@
  * (fund trend above 80 and crossing under 80 on the same bar, below 20 and crossing over 20) are never true.
  *
  * Reference: "Advanced Banker Chip Detector Pro" by Dr_Leong_Yee_Rock
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import {

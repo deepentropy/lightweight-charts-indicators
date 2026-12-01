@@ -21,6 +21,8 @@
  * once per bar close): on each bar where one of them is true, the message of the first true one in that order.
  *
  * Reference: "Standardized MACD Heikin-Ashi Transformed" by EliCobra
+ * Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International, as the original Pine script
+ * (https://creativecommons.org/licenses/by-nc-sa/4.0/). This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

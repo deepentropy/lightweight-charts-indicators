@@ -10,6 +10,8 @@
  * circles, width 3) marks the bars where os changes.
  *
  * Reference: "Machine Learning Moving Average [LuxAlgo]"
+ * Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International, as the original Pine script
+ * (https://creativecommons.org/licenses/by-nc-sa/4.0/). This file is not covered by the MIT licence of the package.
  */
 
 import type { ChartContext } from '../chart-context';

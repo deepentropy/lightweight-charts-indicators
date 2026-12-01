@@ -10,7 +10,7 @@
  * An alert condition fires on any of the four signals.
  *
  * Reference: "RSI Swing Signal" by ZenAndTheArtOfTrading
- * Licence: Mozilla Public License 2.0, as the original (https://mozilla.org/MPL/2.0/).
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  * Original notice: © ZenAndTheArtOfTrading | PineScriptMastery
  */
 

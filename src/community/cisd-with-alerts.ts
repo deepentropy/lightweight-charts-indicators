@@ -19,7 +19,7 @@
  * Its colours are the chart background / foreground colours of the chart context.
  *
  * Reference: "CISD with Alerts [neo|]" by neommxm
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import {

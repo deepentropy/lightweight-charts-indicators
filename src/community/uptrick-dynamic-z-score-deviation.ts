@@ -11,7 +11,8 @@
  * Alerts (alertcondition, `alerts` of the result): 'Buy Alert' / 'Sell Alert' on the bars of the buy / sell labels.
  *
  * Reference: "Uptrick: Dynamic Z-Score Deviation" by Uptrick
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: Creative Commons Attribution-ShareAlike 4.0 International, as the original Pine script
+ * (https://creativecommons.org/licenses/by-sa/4.0/). This file is not covered by the MIT licence of the package.
  * Original notice: © Uptrick
  */
 

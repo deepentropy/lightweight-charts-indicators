@@ -4,6 +4,8 @@
  * MACD with extra smoothing via additional EMA pass.
  *
  * Reference: "Super Smoothed MACD for Crypto" community indicator
+ * Licence: unknown, the original Pine script could not be located. This file is not covered by the MIT licence of the
+ * package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

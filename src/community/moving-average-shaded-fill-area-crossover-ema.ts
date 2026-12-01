@@ -7,7 +7,7 @@
  * Pine version 2: plots have the default transparency of that version (35), and its green / red colours.
  *
  * Reference: "Moving Average Shaded Fill Area Crossover EMA Color - Editable" by aballard11
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import {

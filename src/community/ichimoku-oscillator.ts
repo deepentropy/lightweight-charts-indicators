@@ -20,6 +20,7 @@
  * take-profit signal; the first "close" of the message is replaced by the close price.
  *
  * Reference: "Ichimoku Oscillator"
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { taStep, str, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

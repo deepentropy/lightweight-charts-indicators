@@ -19,7 +19,8 @@
  * The cell border colour of the tables is the chart background colour of the context (fallback: dark theme).
  *
  * Reference: "HalfTrend Long/Short Signal Engine [BigBeluga]" by BigBeluga
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International, as the original Pine script
+ * (https://creativecommons.org/licenses/by-nc-sa/4.0/). This file is not covered by the MIT licence of the package.
  * Original notice: © BigBeluga. Credit to everget for the original HalfTrend logic.
  */
 

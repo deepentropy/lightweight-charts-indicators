@@ -11,6 +11,7 @@
  * Alerts (alertcondition, `alerts` of the result): 'Long' and 'Short', true on the bars of each label.
  *
  * Reference: "QQE signals" by colinmck
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

@@ -10,6 +10,8 @@
  * before), 'RSS_WMA Swing Down' (the line does not rise, rose on the bar before) and 'RSS_WMA Swing' (either).
  *
  * Reference: "RedK RSS_WMA" by RedKTrader
+ * Licence: unknown, the original Pine script could not be located. This file is not covered by the MIT licence of the
+ * package.
  */
 
 import { taCore, taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

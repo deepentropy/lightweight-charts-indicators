@@ -15,6 +15,7 @@
  * Pine v1/v2 source: plots without transp use transparency 35.
  *
  * Reference: "Vdub FX SniperVX2 Color v2" by Vdubus
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

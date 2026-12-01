@@ -11,7 +11,8 @@
  * its value 10 bars before on the last six bars (a range), else black (both at 90 % transparency).
  *
  * Reference: "Res/Sup" by Celar (published as "Res/Sup With Concavity & Increasing / Decreasing Trend Analysis")
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: the author's own terms, as stated in the original Pine script. This file is not covered by the MIT licence
+ * of the package.
  * Original notice: © Celar
  */
 

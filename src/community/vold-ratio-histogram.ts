@@ -6,7 +6,7 @@
  * log((sumUp + epsilon) / (sumDown + epsilon)), green at or above 0, red below.
  *
  * Reference: "VOLD Ratio Histogram V2 - [Th16rry] " by Th16rry
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: © Th16rry
  */
 

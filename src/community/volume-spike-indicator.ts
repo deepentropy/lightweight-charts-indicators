@@ -5,7 +5,7 @@
  * cross and a red x-cross above the bar. The length (20) and the multiplier (4) are constants of the script.
  *
  * Reference: "Volume Spike Indicator" by rikyu04
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

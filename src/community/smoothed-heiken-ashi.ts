@@ -5,6 +5,7 @@
  * on smoothed data, then EMA-smooth the HA candles again.
  *
  * Reference: "Smoothed Heiken Ashi Candles v1" by jackvmk
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

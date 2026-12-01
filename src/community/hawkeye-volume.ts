@@ -5,6 +5,8 @@
  * to midPrice and current range vs previous range.
  *
  * Reference: "HawkEye Volume Indicator" (community)
+ * Licence: unknown, the original Pine script could not be located. This file is not covered by the MIT licence of the
+ * package.
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

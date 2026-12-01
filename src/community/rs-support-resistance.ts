@@ -11,6 +11,7 @@
  *   trade limits: kept from the previous bar while the short-term level lasts.
  *
  * Reference: "[RS]Support and Resistance V0" by RicardoSantos (community)
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import type { ChartContext } from '../chart-context';

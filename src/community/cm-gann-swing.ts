@@ -12,6 +12,7 @@
  * default) and yellow bars on these crosses (off by default).
  *
  * Reference: "CM_Gann Swing HighLow V2" by ChrisMoody (created with Glaz)
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { color, compare, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

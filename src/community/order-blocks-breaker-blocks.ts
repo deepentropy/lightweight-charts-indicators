@@ -17,7 +17,8 @@
  * `time + 1` (1 ms after the last bar): the port gives it the time of the last bar, where it is drawn.
  *
  * Reference: "Order Blocks & Breaker Blocks [LuxAlgo]" by LuxAlgo
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International, as the original Pine script
+ * (https://creativecommons.org/licenses/by-nc-sa/4.0/). This file is not covered by the MIT licence of the package.
  * Original notice: © LuxAlgo
  */
 

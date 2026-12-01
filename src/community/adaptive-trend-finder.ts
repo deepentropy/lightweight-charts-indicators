@@ -15,7 +15,8 @@
  * the chart timeframe is read from the bar spacing (the most frequent gap between two bars).
  *
  * Reference: "Adaptive Trend Finder (log)" by Julien_Eche
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: GNU General Public License v3.0, as the original Pine script (https://www.gnu.org/licenses/gpl-3.0.html).
+ * This file is not covered by the MIT licence of the package.
  * Original notice: Copyright (c) 2023-present, Julien Eche
  */
 

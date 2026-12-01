@@ -26,7 +26,8 @@
  * The two moving average plots are circles joined by a line in the original; the port gives circles.
  *
  * Reference: "Pivot Hilo Support n Resistance Levels R5.4" by JustUncleL
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: GNU General Public License v3.0, as the original Pine script (https://www.gnu.org/licenses/gpl-3.0.html).
+ * This file is not covered by the MIT licence of the package.
  * Original notice: Copyright 2017,2018 JustUncleL. SuperSmoother filter © 2013 John F. Ehlers
  */
 

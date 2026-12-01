@@ -8,6 +8,8 @@
  * The MA is colored by an RSI-based gradient from red (oversold) to green (overbought).
  *
  * Reference: "A Useful MA Weighting Function For Controlling Lag & Smoothness"
+ * Licence: Creative Commons Attribution-ShareAlike 4.0 International, as the original Pine script
+ * (https://creativecommons.org/licenses/by-sa/4.0/). This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

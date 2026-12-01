@@ -29,7 +29,7 @@
  * sell-side liquidity zone is drawn, 'Price crossed sellside liquidity level' when the low takes a sell-side level.
  *
  * Reference: "Strong Demands & Supplies + Liquidity | Zonas de Compra e Venda" by Luis_TudoSobreTrading
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import {

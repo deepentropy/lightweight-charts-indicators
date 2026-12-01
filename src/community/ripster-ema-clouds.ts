@@ -6,6 +6,7 @@
  * Bullish = short >= long (green cloud), Bearish = short < long (red cloud).
  *
  * Reference: "Ripster EMA Clouds" by ripster47
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { taStep, getSourceSeries, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

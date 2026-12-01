@@ -14,6 +14,7 @@
  * Alert (alertcondition, `alerts` of the result): 'Alert Signal', the close crossing EMA-5 and EMA-9 on the same bar.
  *
  * Reference: "Bjorgum Triple EMA Strategy"
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

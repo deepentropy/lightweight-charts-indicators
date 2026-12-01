@@ -26,7 +26,7 @@
  * Chart values read: the symbol tick (prices rounded to the tick) and the exchange time zone (date range filter).
  *
  * Reference: "Backtesting & Trading Engine [PineCoders]" by PineCoders
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: @author=LucF, for PineCoders
  */
 

@@ -5,6 +5,8 @@
  * Leader = (EMA(fast) + EMA(src - EMA(fast), fast)) - (EMA(slow) + EMA(src - EMA(slow), slow))
  *
  * Reference: "MACD Leader" by LazyBear
+ * Licence: unknown, the original Pine script could not be located. This file is not covered by the MIT licence of the
+ * package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

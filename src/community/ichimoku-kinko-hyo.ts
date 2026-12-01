@@ -17,7 +17,7 @@
  * of the display inputs.
  *
  * Reference: "Moving Averages and Ichimoku Kinko Hyo" by insideandup
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: © Nathan J. Hart (insideandup). "One Half" color scheme by Son A. Pham.
  */
 

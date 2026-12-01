@@ -28,7 +28,7 @@
  * bars, see src/anchor-period.ts) and the chart timeframe (without it: taken from the bar spacing).
  *
  * Reference: "Opening Range Breakout with 2 Profit Targets." (_CM_Opening-Range-Final) by ChrisMoody
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import {

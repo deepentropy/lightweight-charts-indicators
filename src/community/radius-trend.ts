@@ -7,6 +7,7 @@
  * Trend flips when price crosses the band.
  *
  * Reference: "Radius Trend [ChartPrime]" by ChartPrime
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

@@ -12,7 +12,7 @@
  * - else blue.
  *
  * Reference: "HawkEye Volume Indicator [LazyBear]" by LazyBear
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: @author LazyBear. If you use this code, in its original or modified form, do drop me a note. Thx.
  */
 

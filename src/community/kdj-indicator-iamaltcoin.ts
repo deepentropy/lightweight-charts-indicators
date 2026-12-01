@@ -7,7 +7,7 @@
  * study: the plot colours carry the default plot transparency 35 of that version.
  *
  * Reference: "KDJ Indicator - @iamaltcoin" by iamaltcoin
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: This script is released free of charge with no warranty. Please leave a not to the author of this
  * script if it is used whole or in part.
  */

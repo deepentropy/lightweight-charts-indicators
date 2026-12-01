@@ -19,6 +19,7 @@
  * Chart context: `chart.fg_color` (zero line, signal, shape texts), `chart.bg_color` (the transparent end of the fill).
  *
  * Reference: "Squeeze Momentum V2 with Divergence" by JOEXYZzz (based on "Squeeze Momentum Indicator" by LazyBear)
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taCore, taStep, color, type IndicatorResult, type InputConfig, type PlotConfig, type FillConfig, type Bar } from 'oakscriptjs';

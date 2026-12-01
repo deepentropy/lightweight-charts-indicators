@@ -13,6 +13,7 @@
  * "Doji Bearish Engulfing" shape plots the condition of the Bearish Engulfing.
  *
  * Reference: "All Candlestick Patterns Identifier" (Pine title "Mamona Candles") by Robert N.
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

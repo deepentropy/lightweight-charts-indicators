@@ -8,6 +8,7 @@
  * "Show Letters" adds the original's 'B' / 'S' characters at low - true range / high + true range on the entry bars.
  *
  * Reference: "CM Sling Shot System" by ChrisMoody
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type ArrowData } from 'oakscriptjs';

@@ -21,7 +21,7 @@
  * - The day names are markers with a transparent circle and the name as text.
  *
  * Reference: "FXN - Week and Day Separator" by RobMinty
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { color, timeframe, time as pineTime, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

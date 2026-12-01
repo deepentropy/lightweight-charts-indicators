@@ -31,7 +31,7 @@
  * - `chart.tickerid`: the ticker id in the messages of the alert() calls. Without it an empty string.
  *
  * Reference: "Elliott Wave Oscillator Signals by DGT" by dgtrd
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: © dgtrd
  */
 

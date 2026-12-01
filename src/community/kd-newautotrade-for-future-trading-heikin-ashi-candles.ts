@@ -8,7 +8,7 @@
  * Alerts (alertcondition, `alerts` of the result): 'BUY ALERT' and 'SELL ALERT' on the bars of the BUY / SELL signals.
  *
  * Reference: "KD-NewAutoTrade for Future Trading - Heikin Ashi candles" by krish16887
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

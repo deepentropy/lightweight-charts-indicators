@@ -10,7 +10,7 @@
  * new low below zero, and one per bar colour condition (orange, green, white, red, fuchsia), as the original.
  *
  * Reference: "Moneyball EMA-MACD indicator [VinnieTheFish]" by VinnieTheFish
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

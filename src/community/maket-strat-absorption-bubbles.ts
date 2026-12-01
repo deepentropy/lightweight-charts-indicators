@@ -12,7 +12,7 @@
  * the band of the bubble: any band, with the middle in the lower / upper wick.
  *
  * Reference: "Maket Strat Absorption Bubbles" by samb817
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { ta, Series, color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

@@ -6,7 +6,7 @@
  * percent, the 30-bar SMA of the volume and a breakout level = SMA * (1 + threshold / 100).
  *
  * Reference: "BuySell%_ImtiazH_v2" by a272a59956
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

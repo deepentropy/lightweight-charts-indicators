@@ -18,7 +18,7 @@
  * square distance between the source and the mean, and "Up" / "Down" labels where the direction turns.
  *
  * Reference: "Multi Kernel Regression [ChartPrime]" by ChartPrime
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { ta, math, Series, getSourceSeries, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

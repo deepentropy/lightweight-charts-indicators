@@ -28,7 +28,7 @@
  * text). Without it the port uses the computer clock, a tick of 0.01 and the timeframe of the bar spacing.
  *
  * Reference: "Logistic RSI, STOCH, ROC, AO, ... by DGT" by dgtrd
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: © dgtrd
  */
 

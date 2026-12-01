@@ -21,6 +21,7 @@
  * from the bars.
  *
  * Reference: "Bitcoin Kill Zones v2 [oscarvs]"
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { timeframe, time as pineTime, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

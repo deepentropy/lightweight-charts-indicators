@@ -8,7 +8,8 @@
  * from light blue (Z <= -3) to dark blue (Z >= 3); the background is tinted when Z is above 2 or below -2.
  *
  * Reference: "Adaptive Volatility-Scaled Oscillator [AVSO] (Zeiierman)" by Zeiierman
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International, as the original Pine script
+ * (https://creativecommons.org/licenses/by-nc-sa/4.0/). This file is not covered by the MIT licence of the package.
  * Original notice: © Zeiierman
  */
 

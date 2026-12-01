@@ -11,7 +11,7 @@
  * the UTC calendar and the bars (see src/anchor-period.ts).
  *
  * Reference: "Trailing Stop Loss Indicator by KıvanÇ fr3762" by KivancOzbilgic
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { timeframe, mapToChart, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

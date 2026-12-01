@@ -11,7 +11,7 @@
  * Alerts (alertcondition, `alerts` of the result): 'Bears' on a bearish flip, 'Bulls' on a bullish flip.
  *
  * Reference: "HARSI+CBC" by mehmetbezgincan
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: This source code is free to use, copy, and alter in any way you choose. ...but credit is always
  * nice :) HARSI Originally by @JayRogers. CBC Flip Originally by @friksa & @AsiaRoo
  */

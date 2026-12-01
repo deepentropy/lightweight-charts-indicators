@@ -25,7 +25,7 @@
  * plots is not drawn.
  *
  * Reference: "vdub_Trend_Master_v  /  v1 / v2 / v3" by vdubus
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import {

@@ -5,6 +5,7 @@
  * VFI = SUM(signed_volume, length) / SMA(volume, length)
  *
  * Reference: "Volume Flow Indicator [LazyBear]"
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

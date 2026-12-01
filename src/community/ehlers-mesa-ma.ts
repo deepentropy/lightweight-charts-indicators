@@ -15,6 +15,7 @@
  * are off by default.
  *
  * Reference: "Ehlers MESA Adaptive Moving Average" by LazyBear
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType, type ArrowData } from 'oakscriptjs';

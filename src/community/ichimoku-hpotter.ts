@@ -7,7 +7,7 @@
  * between Senkou A and Senkou B is filled.
  *
  * Reference: "Ichimoku2c" (Ichimoku) by HPotter
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: Copyright by HPotter v1.0 23/05/2014
  */
 

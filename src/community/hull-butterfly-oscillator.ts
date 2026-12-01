@@ -11,6 +11,8 @@
  * circle-style plots at hso on the bar where os turns to 1 / -1.
  *
  * Reference: "Hull Butterfly Oscillator [LuxAlgo]"
+ * Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International, as the original Pine script
+ * (https://creativecommons.org/licenses/by-nc-sa/4.0/). This file is not covered by the MIT licence of the package.
  */
 
 import { getSourceSeries, taStep, color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

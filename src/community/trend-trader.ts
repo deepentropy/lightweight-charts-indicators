@@ -10,6 +10,7 @@
  * "Color changed - Sell" when it turns -1.
  *
  * Reference: "Trend Trader Strategy" by HPotter
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

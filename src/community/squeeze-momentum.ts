@@ -5,6 +5,7 @@
  * Momentum = linreg of (close - avg(Donchian midline, SMA)).
  *
  * Reference: "Squeeze Momentum Indicator" by LazyBear
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

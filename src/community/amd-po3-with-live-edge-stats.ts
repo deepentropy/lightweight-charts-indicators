@@ -31,7 +31,7 @@
  * At most 500 boxes, lines and labels are kept in the original; the trimming of old cycles keeps the counts far below.
  *
  * Reference: "AMD Po3 with Live Edge Stats [WillyAlgoTrader]" by WillyAlgoTrader
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import {

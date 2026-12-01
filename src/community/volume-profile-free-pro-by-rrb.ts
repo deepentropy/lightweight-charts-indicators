@@ -35,7 +35,7 @@
  *   levels) and of the zero line (0: min level).
  *
  * Reference: "Volume Profile Free Pro by RRB" by RagingRocketBull
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import {

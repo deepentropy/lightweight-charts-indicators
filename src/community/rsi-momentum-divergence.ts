@@ -6,6 +6,7 @@
  * higher low. Bearish: price higher high + RSI lower high.
  *
  * Reference: "RSI Momentum Divergence Zones [ChartPrime]" by ChartPrime
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { ta, Series, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

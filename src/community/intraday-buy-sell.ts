@@ -12,6 +12,7 @@
  * lime when the low is above the SMA, red when the high is below it, yellow otherwise.
  *
  * Reference: "Intraday BUY_SELL" (community) by nicks1008
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

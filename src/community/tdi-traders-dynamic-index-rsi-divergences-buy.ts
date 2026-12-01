@@ -11,7 +11,7 @@
  * Alerts (alertcondition, `alerts` of the result): Long, Short, RSI Crosses Yellow (price line over the MBL).
  *
  * Reference: "TDI - Traders Dynamic Index + RSI Divergences + Buy/Sell Signals" by ZyadaCharts
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: Credits to LazyBear and JustUncleL.. more features added by ZyadaCharts
  */
 

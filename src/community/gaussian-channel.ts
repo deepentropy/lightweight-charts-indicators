@@ -5,6 +5,7 @@
  * with upper and lower bands at configurable standard deviation multiples.
  *
  * Reference: "Gaussian Channel [DW]"
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { taCore, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

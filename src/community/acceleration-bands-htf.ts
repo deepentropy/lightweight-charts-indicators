@@ -7,7 +7,7 @@
  * setting of the original is not ported.
  *
  * Reference: "Acceleration Bands HTF" by ZoharCho
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: © zoharcho. Thanks to © capissimo who provided the base code
  */
 

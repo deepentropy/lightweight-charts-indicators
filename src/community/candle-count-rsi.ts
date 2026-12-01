@@ -10,7 +10,7 @@
  * above the bearish threshold. Glow lines (wide plots and wide 70 / 30 levels) surround the lines and levels.
  *
  * Reference: "Candle Count RSI" by Sherlock_MacGyver
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, color, type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type Bar } from 'oakscriptjs';

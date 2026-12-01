@@ -7,7 +7,7 @@
  * Dashed lines at both thresholds; the two SMAs and the tight / super-tight flags (1 / 0) are data-window values.
  *
  * Reference: "ADR Contraction Tightness" by etfbreakouts
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: © etfbreakouts
  */
 

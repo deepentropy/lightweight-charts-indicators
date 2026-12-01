@@ -15,7 +15,7 @@
  * - Session strings without days are Monday to Friday in this version of the language: no window on weekends.
  *
  * Reference: "Code for All 4 Forex Sessions W/ Background Highlight!!!" by ChrisMoody
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: Created by user ChrisMoody 2-17-2014
  */
 

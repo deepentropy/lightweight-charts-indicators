@@ -29,7 +29,7 @@
  * (`barstate.isconfirmed`), and shows the open bar of a higher timeframe.
  *
  * Reference: "Luxy Super-Duper SuperTrend Predictor Engine" by orenluxy
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import {

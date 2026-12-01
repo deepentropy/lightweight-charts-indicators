@@ -30,7 +30,7 @@
  * and 'New Bearish Order Block', true on the bar where the pattern is found.
  *
  * Reference: "MTF Order Block Finder" by DasanC
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import {

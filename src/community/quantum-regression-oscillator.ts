@@ -12,7 +12,7 @@
  * confirms the pivot, not shifted back as the circles).
  *
  * Reference: "Quantum Regression Oscillator [ICN]" by abgthecoder
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import type { ChartContext } from '../chart-context';

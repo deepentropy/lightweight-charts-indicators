@@ -11,6 +11,7 @@
  * 'Crossunder Alarm' when HOTT[2] crosses over LOTT (sell).
  *
  * Reference: "Optimized Trend Tracker Oscillator OTTO" by KivancOzbilgic
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

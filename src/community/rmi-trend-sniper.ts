@@ -8,6 +8,7 @@
  * Alerts (alertcondition, `alerts` of the result): 'BUY' (the trend turns positive) and 'SELL' (it turns negative).
  *
  * Reference: "RMI Trend Sniper" by TZack88
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { taStep, color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

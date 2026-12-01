@@ -8,6 +8,7 @@
  * No markers, bar colours, horizontal lines or fills: the original draws plots only.
  *
  * Reference: "WaveTrend Oscillator" by LazyBear
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { taStep, color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

@@ -9,7 +9,7 @@
  * on the bars of the green / red triangles, and 'Alert 1' to 'Alert 12' on the bars at the time of each enabled alert.
  *
  * Reference: "Time-based Alerts for Trading Windows" by xhmxdir
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { time, color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

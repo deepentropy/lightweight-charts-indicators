@@ -19,7 +19,7 @@
  * need bars that the chart does not carry: the port throws an Error.
  *
  * Reference: "ICT Sessions [Killzones]" by leonsholo
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: Created By BryceWH, modified by @leonsholo, adapted from Chris Moody's original indicator HLOC
  */
 

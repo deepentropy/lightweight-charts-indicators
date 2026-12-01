@@ -7,6 +7,7 @@
  * Alerts (alertcondition, `alerts` of the result): 'Adaptive Trend Flow Long' / 'Short' on the trend changes.
  *
  * Reference: "Adaptive Trend Flow [QuantAlgo]" by QuantAlgo
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { ta, Series, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

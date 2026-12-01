@@ -5,6 +5,8 @@
  * Reduces noise and highlights dominant cycle trends in RSI.
  *
  * Reference: "RSI Cyclic Smoothed"
+ * Licence: Creative Commons Attribution 4.0 International, as the original Pine script
+ * (https://creativecommons.org/licenses/by/4.0/).
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

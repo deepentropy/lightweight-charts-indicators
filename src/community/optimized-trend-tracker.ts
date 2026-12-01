@@ -17,6 +17,7 @@
  * line / OTT crosses, price / OTT crosses) on the same crosses as the labels (OTT[2] = OTT two bars back).
  *
  * Reference: "Optimized Trend Tracker" by KivancOzbilgic
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

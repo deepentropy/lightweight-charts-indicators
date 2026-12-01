@@ -8,7 +8,7 @@
  * After a signal, the next one needs more than 10 bars.
  *
  * Reference: "LTF MA Stack Breakout (Ultra Filtered, ADX tuple fix)" by jonesdaniel2112
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

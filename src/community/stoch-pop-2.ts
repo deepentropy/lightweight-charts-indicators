@@ -5,6 +5,7 @@
  * K crosses below D while both above 80 = sell.
  *
  * Reference: "CM_Stochastic POP Method 2" by ChrisMoody
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

@@ -9,6 +9,7 @@
  * price / OTT[2] crosses), on the series of the port.
  *
  * Reference: "Optimized Trend Tracker Bands" by KivancOzbilgic
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

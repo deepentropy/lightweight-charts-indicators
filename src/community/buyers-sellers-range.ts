@@ -7,7 +7,7 @@
  * direction; four fills between them show which side leads and whether it grows or falls. A dashed line at 50 %.
  *
  * Reference: "Buyers & Sellers / Range" by fract
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: © fract
  */
 

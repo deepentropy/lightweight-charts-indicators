@@ -8,7 +8,7 @@
  * The parts of the line above the overbought level and below the oversold level are filled.
  *
  * Reference: "Cabal Dev Indicator" by SolanaMemeCoins
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: Cabal_Dev_Indicator, Author: Senyor, Release: v2.1
  */
 

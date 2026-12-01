@@ -12,6 +12,7 @@
  * S/R lines are output as overlay drawing primitives.
  *
  * Reference: "MACD Support and Resistance [ChartPrime]" by ChartPrime
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { taStep, color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

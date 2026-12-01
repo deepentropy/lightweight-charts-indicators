@@ -22,7 +22,7 @@
  * chart context (trading days only on a stock), else the UTC rule of the bars.
  *
  * Reference: "[RS]ZigZag Multiple Methods - Forecast - patterns - labels" by RicardoSantos
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import {

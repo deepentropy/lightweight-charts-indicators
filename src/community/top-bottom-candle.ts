@@ -11,6 +11,7 @@
  *   (no markers: the original only colours the bars)
  *
  * Reference: "UCS_Top & Bottom Candle" (community)
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

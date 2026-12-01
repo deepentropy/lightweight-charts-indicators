@@ -8,7 +8,7 @@
  * are green (bullish), red (bearish) or orange (neutral). TRAMA and the SMA are drawn with a fill between them.
  *
  * Reference: "ADX Trend Strength Filter + TRAMA [DotGain]" by DotGain
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: @ DotGain
  */
 

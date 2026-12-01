@@ -13,7 +13,7 @@
  * direction, institutional extreme high / low, symmetry break.
  *
  * Reference: "Retail vs Banker Net Positions – Symmetry Break" by JasonHyde
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import {

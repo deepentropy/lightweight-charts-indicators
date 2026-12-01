@@ -10,6 +10,8 @@
  * (up / down), above 60, below 40, and back inside 40..60 (SIDEWAYS).
  *
  * Pine source: "Normalized Quantitative Qualitative Estimation" by KivancOzbilgic
+ *
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

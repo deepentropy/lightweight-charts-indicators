@@ -13,7 +13,7 @@
  * A small table at the bottom left shows the author name.
  *
  * Reference: "Orderblocks (Nephew_Sam_) - Open source" by nephew_sam_
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import {

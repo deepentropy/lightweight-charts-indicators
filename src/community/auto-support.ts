@@ -11,6 +11,7 @@
  * Multipliers: 1,2,3,4,5,6,7,8,9,10,15,20,25,30,35,40,45,50,75,100,150,200,250,300,350,400,450,500
  *
  * Reference: "Auto-Support v 0.3" (community)
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import type { IndicatorResult, InputConfig, PlotConfig, Bar } from 'oakscriptjs';

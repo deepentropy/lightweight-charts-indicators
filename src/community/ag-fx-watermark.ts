@@ -10,7 +10,7 @@
  * from the bar spacing, and the close time is the bar time plus the bar interval in UTC.
  *
  * Reference: "AG FX - Watermark" by AGFXTRADING
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import {

@@ -10,6 +10,7 @@
  * the time zone from the optional third argument (see src/chart-context.ts); without it the date is a UTC date.
  *
  * Reference: "Trend Lines v2" by LonesomeTheBlue (Pine v4)
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { time as pineTime, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

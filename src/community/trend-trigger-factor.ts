@@ -7,6 +7,7 @@
  * SP = highest(high, len)[len] - lowest(low, len)
  *
  * Reference: "Trend Trigger Factor [LazyBear]"
+ * Licence: MIT, as the original Pine script.
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

@@ -14,6 +14,7 @@
  * background (the original's "Advance alerts one candle", on by default).
  *
  * Reference: "Ultimate Buy and Sell Indicator"
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { ta, taCore, Series, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

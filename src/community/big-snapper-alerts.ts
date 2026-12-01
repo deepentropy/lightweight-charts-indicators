@@ -8,6 +8,8 @@
  * Bollinger Bands (hidden by default, as in the original) carry the "BB fill".
  *
  * Reference: "Big Snapper Alerts R3.0 by JustUncleL"
+ * Licence: GNU General Public License v3.0, as the original Pine script (https://www.gnu.org/licenses/gpl-3.0.html).
+ * This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

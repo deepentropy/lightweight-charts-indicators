@@ -7,6 +7,7 @@
  * where Span A <= Span B. The Tenkan/Kijun crosses are the original's two plotarrow outputs (`arrows` of the result).
  *
  * Reference: "CM_Enhanced Ichimoku Cloud V5" by ChrisMoody (community)
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

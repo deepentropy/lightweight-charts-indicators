@@ -8,7 +8,7 @@
  * values * (1 - alpha) / (Length - 1)). The candle is green when the MA close >= the MA open, else red.
  *
  * Reference: "Moving Average Candles" by aleskxyz
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, math, color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

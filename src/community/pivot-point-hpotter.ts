@@ -18,7 +18,7 @@
  *
  * Reference: "Pivot Point" by HPotter
  * Original notice: Copyright by HPotter v1.0 10/07/2014
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { color, timeframe, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

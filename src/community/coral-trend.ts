@@ -5,6 +5,7 @@
  * bfr = -cd^3*i6 + c3*i5 + c4*i4 + c5*i3
  *
  * Reference: "Coral Trend Indicator" by LazyBear
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

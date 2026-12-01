@@ -10,6 +10,7 @@
  * Alerts (alertcondition, `alerts` of the result): 'BUY ALARM!' / 'SELL ALARM!', ScalpLine crossing above / below 0.
  *
  * Reference: "Scalping Line Indicator" by KivancOzbilgic
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

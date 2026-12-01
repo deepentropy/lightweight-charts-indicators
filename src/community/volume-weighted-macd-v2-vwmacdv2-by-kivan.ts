@@ -6,7 +6,7 @@
  * 0. Plot colours are those of a Pine version 3 script (transparency 35).
  *
  * Reference: "VOLUME WEIGHTED MACD V2" by KivancOzbilgic
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: created by Buff DORMEIER; author: KIVANC @fr3762 on twitter
  */
 

@@ -10,6 +10,7 @@
  * zone unchanged since the bar before, and not inside on the bar before) and 'Price Enters Any S/D Zone'.
  *
  * Reference: "RSI Supply/Demand" by shtcoinr / Lij_MC
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

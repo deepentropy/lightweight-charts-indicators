@@ -16,7 +16,7 @@
  * (`barstate.isconfirmed`: new blocks and removals only on closed bars).
  *
  * Reference: "ProjectSyndicate Gold Order Block Finder" by ProjectSyndicate
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import {

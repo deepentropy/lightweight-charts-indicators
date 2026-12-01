@@ -8,7 +8,7 @@
  * non-trending below it. Dashed threshold lines at the limits, a dotted zero line and fills between them.
  *
  * Reference: "DMI Delta by 0xjcf" by J_O_S_E_
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, color, type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type FillConfig, type Bar } from 'oakscriptjs';

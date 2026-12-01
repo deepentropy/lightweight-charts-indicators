@@ -7,7 +7,7 @@
  * vwap +- multiplier * stdDev. Before the anchor all values are na.
  *
  * Reference: "Anchored VWAP Pro (Final Visibility Enhanced)" by ImmortalEmerson
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import {

@@ -8,6 +8,7 @@
  * mid = average(ub, lb) (RSI Midline)
  *
  * Reference: "RSI Bands [LazyBear]"
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import type { IndicatorResult, InputConfig, PlotConfig, Bar, SourceType } from 'oakscriptjs';

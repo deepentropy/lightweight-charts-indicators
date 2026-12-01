@@ -14,7 +14,8 @@
  * times; zones that leave the list keep their box, line and label (only the newest 500 of each kind stay).
  *
  * Reference: "Liquidity Pools [LuxAlgo]" by LuxAlgo
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International, as the original Pine script
+ * (https://creativecommons.org/licenses/by-nc-sa/4.0/). This file is not covered by the MIT licence of the package.
  * Original notice: © LuxAlgo
  */
 

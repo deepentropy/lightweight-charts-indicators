@@ -9,6 +9,8 @@
  * and 'Resistance Broken' (crossover(close, resistance) and osc > volumeThresh), not gated by Show Breaks.
  *
  * Reference: "Support and Resistance Levels with Breaks" [LuxAlgo] (community)
+ * Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International, as the original Pine script
+ * (https://creativecommons.org/licenses/by-nc-sa/4.0/). This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

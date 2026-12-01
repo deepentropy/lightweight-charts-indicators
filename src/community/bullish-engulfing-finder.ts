@@ -8,6 +8,7 @@
  * Alerts (alert() calls, `alertCalls` of the result, once per bar close): "Bullish Engulfing Formed" on each such bar.
  *
  * Reference: "Bullish Engulfing" by HPotter
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: Copyright by HPotter v1.0 01/04/2014
  */
 

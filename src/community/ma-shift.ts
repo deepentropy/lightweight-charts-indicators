@@ -4,6 +4,8 @@
  * MA with configurable offset (shifted forward or backward in time).
  *
  * Reference: "Moving Average Shift" (community)
+ * Licence: unknown, the original Pine script could not be located. This file is not covered by the MIT licence of the
+ * package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

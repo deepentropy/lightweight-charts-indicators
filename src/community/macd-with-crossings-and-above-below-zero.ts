@@ -8,7 +8,7 @@
  * coloured by ADX levels (12.5 / 25 / 50 / 75). An RSI scaled to 0..1 is drawn with bands at 0.3 and 0.7.
  *
  * Reference: "MACD With Crossings and Above Below Zero" by Kgroomes
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, color, type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type FillConfig, type Bar, type SourceType } from 'oakscriptjs';

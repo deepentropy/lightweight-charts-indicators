@@ -4,6 +4,7 @@
  * Two EMAs with fill between them. Fast line colored green when above slow, red when below.
  *
  * Reference: "Moving Average Shaded Fill Area Crossover" (community)
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

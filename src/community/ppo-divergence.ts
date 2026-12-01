@@ -15,6 +15,7 @@
  *  - No markers and no level line: the original draws its signals as circle plots only
  *
  * Reference: "Pekipek's PPO Divergence BETA" by Pekipek
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

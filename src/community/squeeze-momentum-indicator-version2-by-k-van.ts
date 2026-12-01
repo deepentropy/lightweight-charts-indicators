@@ -9,7 +9,7 @@
  * gray when they are outside.
  *
  * Reference: "Squeeze Momentum Indicator [LazyBear] Version2 by KıvanÇ fr3762" by KivancOzbilgic
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: @author LazyBear, modified by KıvanÇ @fr3762 on twitter
  */
 

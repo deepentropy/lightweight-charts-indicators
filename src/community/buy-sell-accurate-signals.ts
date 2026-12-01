@@ -13,7 +13,8 @@
  * is still open (`barstate.isconfirmed`, from the chart context, third argument of calculate).
  *
  * Reference: "Chandelier Exit" by Cryptokingworld91 (published as "Buy & Sell - Accurate Signals")
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: GNU General Public License v3.0, as the original Pine script (https://www.gnu.org/licenses/gpl-3.0.html).
+ * This file is not covered by the MIT licence of the package.
  * Original notice: Copyright (c) 2019-present, Alex Orekhov (everget). Chandelier Exit script may be freely
  * distributed under the terms of the GPL-3.0 license.
  */

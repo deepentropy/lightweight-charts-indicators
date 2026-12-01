@@ -7,6 +7,7 @@
  * Stochastic of the RSI line (Show Stoch RSI): K / D lines (transparent with Ribbon) and the ribbon fill between them.
  *
  * Reference: "Heikin Ashi RSI Oscillator" by JayRogers
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

@@ -8,6 +8,7 @@
  * on the bars of the Buy / Sell labels.
  *
  * Reference: "ENVELOPE - RSI - Buy Sell Signals" by Saleh_Toodarvari
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

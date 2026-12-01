@@ -16,6 +16,7 @@
  *   - plot (percent_ptz_resolved): hidden (transp=100) -- plot4
  *
  * Reference: "Transient Zones v1.1" by Jurij (community)
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type ArrowData } from 'oakscriptjs';

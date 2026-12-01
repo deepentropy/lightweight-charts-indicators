@@ -19,6 +19,7 @@
  *        label.new when price crosses box boundaries
  *
  * Reference: "Zero-Lag MA Trend Levels [ChartPrime]"
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { ta, color, getSourceSeries, Series, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

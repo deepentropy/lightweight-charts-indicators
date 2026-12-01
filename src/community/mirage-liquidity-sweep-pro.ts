@@ -35,7 +35,7 @@
  *   chart bars do not have: the port throws an Error when "Use HTF Bias (score)" is on.
  *
  * Reference: "Mirage Liquidity Sweep Pro [WillyAlgoTrader]" by WillyAlgoTrader
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import {

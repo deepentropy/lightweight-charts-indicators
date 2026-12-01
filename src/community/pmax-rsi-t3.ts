@@ -8,6 +8,8 @@
  * the lines are drawn (after the warm-up).
  *
  * Reference: "PMax on RSI with T3"
+ * Licence: unknown, the original Pine script could not be located. This file is not covered by the MIT licence of the
+ * package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

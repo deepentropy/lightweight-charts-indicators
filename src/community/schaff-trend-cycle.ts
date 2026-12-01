@@ -12,6 +12,7 @@
  * first), so the STC is 0 until the MACD has its first values.
  *
  * Reference: "Schaff Trend Cycle" by LazyBear
+ * Licence: MIT, as the original Pine script.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

@@ -9,6 +9,7 @@
  * of the original's Pine version: green #008000 (up > down candles, resistance line) and red #FF0000.
  *
  * Reference: "Matrix Series" (community)
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

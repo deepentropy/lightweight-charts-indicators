@@ -11,7 +11,8 @@
  * Alerts (alertcondition, `alerts` of the result): ACD crosses over the signal, under it, and either cross.
  *
  * Reference: "Adaptive Convergence Divergence" by singhxgurjit
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: Creative Commons Attribution-ShareAlike 4.0 International, as the original Pine script
+ * (https://creativecommons.org/licenses/by-sa/4.0/). This file is not covered by the MIT licence of the package.
  * Original notice: Copyright (c) 2025 Gurjit Singh. This source code is licensed under the Creative Commons
  * Attribution-ShareAlike: https://creativecommons.org/licenses/by-sa/4.0/.
  */

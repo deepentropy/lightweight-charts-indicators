@@ -7,7 +7,7 @@
  * pane mark a change of trend; the two thresholds are drawn as lines with a fill between them.
  *
  * Reference: "CMO For Loop | QuantLapse" by QuantLapse
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: MIT, as the original Pine script.
  * Original notice: Chande Momentum Oscillator script may be freely distributed under the MIT license.
  * Creds to Alex Orekhov (everget)
  */

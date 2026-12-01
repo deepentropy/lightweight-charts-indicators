@@ -17,7 +17,7 @@
  * it the chart timeframe is read from the bar spacing.
  *
  * Reference: "Money Flow Index + Alerts" by DreamsDefined
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import {

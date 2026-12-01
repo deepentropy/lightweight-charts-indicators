@@ -6,6 +6,7 @@
  * Then stochastic of CG, with a 1-bar lagged trigger.
  *
  * Reference: "Ehlers Stochastic CG Oscillator [LazyBear]"
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

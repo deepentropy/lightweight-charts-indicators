@@ -7,7 +7,7 @@
  * by the trend, and the bars are coloured the same way.
  *
  * Reference: "ATR Based Zigzag w EMA" by HabibiBudo
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

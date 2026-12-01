@@ -12,7 +12,8 @@
  * Neutral' (the trend direction turns 1 / -1 / 0) and 'Any Trend Change' (turns bullish or bearish).
  *
  * Reference: "Monotonic Trend Consensus [QuantAlgo]" by QuantAlgo
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International, as the original Pine script
+ * (https://creativecommons.org/licenses/by-nc-sa/4.0/). This file is not covered by the MIT licence of the package.
  * Original notice: © QuantAlgo
  */
 

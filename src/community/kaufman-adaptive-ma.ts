@@ -11,6 +11,8 @@
  * argument) says otherwise. These two inputs only act on the alert: the port's line keeps its own colours.
  *
  * Reference: "Kaufman Adaptive Moving Average" by everget
+ * Licence: GNU General Public License v3.0, as the original Pine script (https://www.gnu.org/licenses/gpl-3.0.html).
+ * This file is not covered by the MIT licence of the package.
  */
 
 import { getSourceSeries, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

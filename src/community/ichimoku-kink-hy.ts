@@ -31,7 +31,8 @@
  * width of the fixed Chikou plot is the default 1.
  *
  * Reference: "Ichimoku Kinko Hyo (一目均衡表)" by RickSimpson
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International, as the original Pine script
+ * (https://creativecommons.org/licenses/by-nc-sa/4.0/). This file is not covered by the MIT licence of the package.
  * Original notice: © RickSimpson — Ichimoku Kinko Hyo (一目均衡表). Based on the work of Goichi Hosoda (細田悟一), 1935
  */
 

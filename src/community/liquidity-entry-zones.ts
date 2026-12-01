@@ -30,7 +30,7 @@
  * Chart context: the symbol tick (`syminfo.mintick`: minimum sizes of the brackets, entry zone and entry line offset).
  *
  * Reference: "Liquidity Entry Zones [trade_w_samet]" by tradewsamet
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import {

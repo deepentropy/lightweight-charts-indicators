@@ -8,7 +8,7 @@
  * Alerts (alertcondition, `alerts` of the result): each pressure above the extreme level, and crossing over it.
  *
  * Reference: "Gamma Hedging Pressure PRO (0–100 / 0–100)" by uzair2join
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import type { ChartContext } from '../chart-context';

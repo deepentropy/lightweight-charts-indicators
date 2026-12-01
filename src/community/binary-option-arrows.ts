@@ -7,6 +7,7 @@
  * result: lime when the close moved the signal's way (WIN), red otherwise (LOSE).
  *
  * Reference: "Binary Options Arrows (example) [TheMightyChicken]" by TheMightyChicken
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type ArrowConfig, type ArrowData } from 'oakscriptjs';

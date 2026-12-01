@@ -21,7 +21,8 @@
  * alert() calls (`alertCalls`), each switched by its input of the "Alerts" group.
  *
  * Reference: "Balanced Price Range | Flux Charts" by fluxchart
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International, as the original Pine script
+ * (https://creativecommons.org/licenses/by-nc-sa/4.0/). This file is not covered by the MIT licence of the package.
  * Original notice: This Pine Script® code is subject to the terms of the Creative Commons
  * Attribution-NonCommercial-ShareAlike 4.0 International License
  * (https://creativecommons.org/licenses/by-nc-sa/4.0/). © Flux Charts

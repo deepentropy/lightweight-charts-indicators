@@ -5,6 +5,7 @@
  * and the 50% midline based on highest high and lowest low.
  *
  * Reference: "Fibonacci Zone" (community)
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

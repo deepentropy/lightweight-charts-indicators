@@ -9,6 +9,7 @@
  * while the direction is up, red otherwise (transparency 75); negative in a down wave with "Oscillating".
  *
  * Reference: "Weis Wave Volume" (community)
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { color, taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

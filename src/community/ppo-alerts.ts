@@ -6,6 +6,7 @@
  * Source defaults to open. Uses SMA smoother (default 2) on PPO.
  *
  * Reference: "PPO Divergence Alerts" community indicator
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

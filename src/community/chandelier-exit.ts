@@ -13,6 +13,8 @@
  * Alerts (alertcondition, `alerts` of the result): 'CE Direction Change', 'CE Buy' and 'CE Sell', on the same
  * direction. With "Await Bar Confirmation" (default) an open last bar gives no alert: the state of the last bar is read
  * from the optional third argument (see src/chart-context.ts); without it every bar is taken as closed.
+ *
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { ta, Series, color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

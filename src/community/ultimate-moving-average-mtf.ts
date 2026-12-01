@@ -23,7 +23,7 @@
  * is the chart timeframe; without it the chart timeframe is read from the bar spacing.
  *
  * Reference: "Ultimate Moving Average-Multi-TimeFrame-7 MA Types" by ChrisMoody
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { ta, taStep, Series, color, timeframe, resample, mapToChart, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

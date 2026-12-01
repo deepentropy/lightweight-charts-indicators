@@ -4,6 +4,8 @@
  * SMA with signal line (EMA of SMA). SMA colored green when above signal, red when below.
  *
  * Reference: "Signal Moving Average" by LuxAlgo
+ * Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International, as the original Pine script
+ * (https://creativecommons.org/licenses/by-nc-sa/4.0/). This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

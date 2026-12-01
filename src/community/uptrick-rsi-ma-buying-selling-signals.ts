@@ -8,7 +8,8 @@
  * above / below 50. A horizontal line at 50.
  *
  * Reference: "Uptrick: RSI MA Buying/Selling signals" by Uptrick
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: Creative Commons Attribution-ShareAlike 4.0 International, as the original Pine script
+ * (https://creativecommons.org/licenses/by-sa/4.0/). This file is not covered by the MIT licence of the package.
  * Original notice: © Uptrick
  */
 

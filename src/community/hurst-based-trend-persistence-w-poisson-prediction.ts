@@ -9,7 +9,7 @@
  * the probability 1 - exp(-lambda * t) of a change after t bars, more opaque when it is high.
  *
  * Reference: "Hurst-Based Trend Persistence w/Poisson Prediction" by garysebastianbrowniii
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

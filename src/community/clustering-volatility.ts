@@ -11,7 +11,7 @@
  * (390 minutes per day, from the time between the last two bars; at least 20 bars).
  *
  * Reference: "Clustering Volatility (ATR-ADR-ChaikinVol) [Sam SDF-Solutions]" by SDF-Solutions
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { ta, Series, color, callsite, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

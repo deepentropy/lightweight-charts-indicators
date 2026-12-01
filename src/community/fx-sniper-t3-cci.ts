@@ -6,6 +6,7 @@
  * Pine plots both a line (blue) and a histogram (green >= 0, red < 0) of the same T3-CCI value.
  *
  * Reference: "FX Sniper T3-CCI" community indicator
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

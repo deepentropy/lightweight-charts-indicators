@@ -12,6 +12,7 @@
  * No swing markers: the original draws the swing only as the colour change of the Net Pressure line.
  *
  * Reference: "RedK Trader Pressure Index (TPX)" by RedKTrader
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

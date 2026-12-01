@@ -6,6 +6,8 @@
  * then alpha = ratio * (2/(length+1)). trama = alpha * src + (1-alpha) * prev.
  *
  * Reference: "Trend Regularity Adaptive Moving Average" by LuxAlgo
+ * Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International, as the original Pine script
+ * (https://creativecommons.org/licenses/by-nc-sa/4.0/). This file is not covered by the MIT licence of the package.
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

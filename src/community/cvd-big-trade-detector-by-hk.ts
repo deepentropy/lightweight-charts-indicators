@@ -8,7 +8,7 @@
  * previous `lookback` bars of that volume: a circle at the candle close.
  *
  * Reference: "Big Trade CVD (Floating Bars)" by colacorn
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: © HK
  */
 

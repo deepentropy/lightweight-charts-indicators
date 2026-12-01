@@ -8,6 +8,7 @@
  * - Red: negative and rising
  *
  * Reference: "MACD 4C" by vkno422
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

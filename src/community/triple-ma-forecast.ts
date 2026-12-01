@@ -5,6 +5,7 @@
  * Forecast can use flat (current price) or linear regression projection.
  *
  * Reference: "Triple MA Forecast" by yatrader2 (community)
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

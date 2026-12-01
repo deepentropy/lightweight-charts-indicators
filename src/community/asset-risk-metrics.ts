@@ -15,7 +15,7 @@
  * Without them calculate() throws an Error on intraday bars.
  *
  * Reference: "Asset risk metrics" by Sweettz
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, timeframe, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

@@ -7,6 +7,7 @@
  * counterforce as negative.
  *
  * Reference: "Buying Selling Volume" by ceyhun (community)
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

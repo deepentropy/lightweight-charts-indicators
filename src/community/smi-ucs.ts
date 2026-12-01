@@ -7,6 +7,7 @@
  * -40 (Over Sold) and 0 (Zero Line) are plots.
  *
  * Reference: "UCS_Stochastic Momentum Index" by UCSgears
+ * Licence: MIT, as the original Pine script.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

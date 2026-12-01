@@ -21,7 +21,7 @@
  * it the last bar is taken as closed).
  *
  * Reference: "Trend Channels With Liquidity Breaks [ChartPrime]" by ChartPrime
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { ta, math, color, Series, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

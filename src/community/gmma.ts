@@ -14,6 +14,8 @@
  * The chart timeframe is `chart.timeframe` of the optional third argument, else the bar spacing.
  *
  * Reference: "Guppy Multiple Moving Average" by Daryl Guppy
+ * Licence: GNU General Public License v3.0, as the original Pine script (https://www.gnu.org/licenses/gpl-3.0.html).
+ * This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, color, timeframe, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

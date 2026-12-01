@@ -5,6 +5,8 @@
  * Squeeze markers plotted when ATR channel is inside BB channel.
  *
  * Reference: "COG Double Channel [LazyBear]" community indicator
+ * Licence: unknown, the original Pine script could not be located. This file is not covered by the MIT licence of the
+ * package.
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

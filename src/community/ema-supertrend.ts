@@ -32,6 +32,7 @@
  * fast EMA crosses above / below the slow EMA.
  *
  * Reference: "EMA+Super" by All_in_Traders
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { ta, color, getSourceSeries, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

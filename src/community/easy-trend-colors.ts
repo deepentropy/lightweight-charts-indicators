@@ -8,6 +8,7 @@
  * Death/golden cross from 50/200 SMA crossover.
  *
  * Reference: "Easy Entry/Exit Trend Colors (With Alerts)" (community)
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

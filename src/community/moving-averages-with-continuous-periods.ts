@@ -9,7 +9,8 @@
  * angle with atan and scaled to 0..1, then coloured as solid, two-tone or three-tone gradients, or polar.
  *
  * Reference: "Float MA's [fpma]" by The_Peaceful_Lizard
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: unknown, the original Pine script could not be located. This file is not covered by the MIT licence of the
+ * package.
  * Original notice: © The_Peaceful_Lizard
  */
 

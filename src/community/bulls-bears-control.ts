@@ -10,6 +10,7 @@
  * Version 1 plots have a default transparency of 35: the plot colours have an alpha of 0.65.
  *
  * Reference: "CM_TotalConsecutive_Up_Down_V2" by ChrisMoody
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

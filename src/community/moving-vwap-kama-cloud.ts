@@ -21,7 +21,7 @@
  * crossing above / below the KAMA, and the close crossing above / below the KAMA.
  *
  * Reference: "Moving VWAP-KAMA Cloud" by SovereignCharts
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, color, timeframe, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

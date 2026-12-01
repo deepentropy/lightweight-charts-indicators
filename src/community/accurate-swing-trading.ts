@@ -10,6 +10,7 @@
  * Alerts (alertcondition, `alerts` of the result): 'Buy Signal' / 'Sell Signal', on the bars of these labels.
  *
  * Reference: "Accurate Swing Trading System" (community)
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

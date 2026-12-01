@@ -5,6 +5,7 @@
  * cctbbo = 100 * (src + 2*stdev - sma) / (4 * stdev)
  *
  * Reference: "CCT Bollinger Band Oscillator" by LazyBear
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type Bar, type SourceType } from 'oakscriptjs';

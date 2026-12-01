@@ -42,7 +42,7 @@
  *
  * Reference: "Volume-based Support & Resistance Zones V2" by tommyf1001
  * Original notice: Original script is thanks to synapticex and additional modifications is thanks to Lij_MC.
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import {

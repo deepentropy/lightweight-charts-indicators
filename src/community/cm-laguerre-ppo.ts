@@ -6,6 +6,7 @@
  * Percentile rank measures where current PPO sits relative to history.
  *
  * Reference: "CM_Laguerre PPO PercentileRank" by ChrisMoody
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

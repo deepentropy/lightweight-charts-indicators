@@ -7,7 +7,7 @@
  * double sell). Horizontal lines at 80 and 20 on the price pane.
  *
  * Reference: "Customizable RSI/StochRSI Double Confirmation" by smile_bad_day
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import {

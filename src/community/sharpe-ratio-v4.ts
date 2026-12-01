@@ -7,7 +7,7 @@
  * The "Standard Deviation Multipliert" input is not used by the computation (as in the original script).
  *
  * Reference: "Sharpe Ratio v4 INDI" by Zettt
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, color, type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type Bar } from 'oakscriptjs';

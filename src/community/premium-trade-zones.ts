@@ -7,7 +7,7 @@
  * and from the no-trade bottom to the 30 level. Guide lines at 80, 70, 30 and 20.
  *
  * Reference: "RSI Neon Pipe (14/21/50) — Trade Zones (Customizable)" by ENTRYLAB
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import {

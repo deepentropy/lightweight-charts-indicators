@@ -24,7 +24,7 @@
  * it: 0.01).
  *
  * Reference: "SMC Target Liquidity V.35 (Manual Distance Control)" by wut_trader
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import {

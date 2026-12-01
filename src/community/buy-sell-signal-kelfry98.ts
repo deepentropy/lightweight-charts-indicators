@@ -12,7 +12,7 @@
  * invalidated, true on the bars of the matching shapes.
  *
  * Reference: "Buy Sell Signal" by kelfry98
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import {

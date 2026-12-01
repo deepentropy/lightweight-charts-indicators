@@ -25,7 +25,7 @@
  * the chart timeframe turns the structure off, as in the original.
  *
  * Reference: "Algo Market Structure (Nephew_Sam_)" by nephew_sam_
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import {

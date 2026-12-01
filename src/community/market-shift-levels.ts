@@ -9,6 +9,7 @@
  * it the line keeps one fixed grey (#787B86) on every bar.
  *
  * Reference: "Market Shift Levels [ChartPrime]" (community)
+ * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

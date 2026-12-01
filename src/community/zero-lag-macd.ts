@@ -6,6 +6,7 @@
  * Signal line also zero-lag smoothed. Histogram = MACD - signal.
  *
  * Reference: "Zero Lag MACD Enhanced - Version 1.2" by AC (based on Glaz)
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

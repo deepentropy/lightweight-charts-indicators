@@ -20,7 +20,7 @@
  * zone management skips an open last bar). Without it the last bar counts as closed.
  *
  * Reference: "BOS/CHOCH Demand & Supply" by s3u1l
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import {

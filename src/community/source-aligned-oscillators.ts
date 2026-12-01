@@ -7,7 +7,7 @@
  * Reference lines: the midline (0 or 50), 70 / 30 for the RSI family, +50 / -50 for CMO.
  *
  * Reference: "Oscillators for Divergences" by QuantNomad
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, taCore, color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

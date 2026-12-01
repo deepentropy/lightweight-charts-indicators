@@ -6,6 +6,7 @@
  * MA type selectable: Simple, Exponential, Double Exponential.
  *
  * Reference: "Volume Flow v3" by DepthHouse / oh92 (community)
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

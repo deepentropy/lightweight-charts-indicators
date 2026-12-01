@@ -12,6 +12,8 @@
  * above the last pivot high with the open at or below it) and 'Fractal Break Short' (the mirror at the pivot low).
  *
  * Reference: "Pivot Points High Low (HH/HL/LH/LL) [Anan]" (Pine v6)
+ * Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International, as the original Pine script
+ * (https://creativecommons.org/licenses/by-nc-sa/4.0/). This file is not covered by the MIT licence of the package.
  */
 
 import { ta, str, math, getSourceSeries, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

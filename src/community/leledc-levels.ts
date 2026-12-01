@@ -7,6 +7,7 @@
  * Alerts (alertcondition, `alerts` of the result): 'Up' and 'Down', true on the bars of a bullish / bearish exhaustion.
  *
  * Reference: "Leledc Levels" (community)
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import type { IndicatorResult, InputConfig, PlotConfig, Bar } from 'oakscriptjs';

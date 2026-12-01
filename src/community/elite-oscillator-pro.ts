@@ -14,7 +14,7 @@
  * (a cross below the signal line below the midline).
  *
  * Reference: "Elite Oscillator Pro" by Alpha_Wizard
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: © 2026 Not Alpha
  */
 

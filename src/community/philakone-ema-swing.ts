@@ -9,6 +9,8 @@
  * crosses EMA 55 with EMA 8 > EMA 13 and EMA 21 > EMA 55 (buy) or the mirror (sell).
  *
  * Reference: "Philakone 55 EMA Swing Trading" (community)
+ * Licence: unknown, the original Pine script could not be located. This file is not covered by the MIT licence of the
+ * package.
  */
 
 import { taStep, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';

@@ -6,6 +6,7 @@
  * When close < SMA(low): downtrend → sslUp = SMA(low), sslDown = SMA(high).
  *
  * Reference: "SSL channel"
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import type { IndicatorResult, InputConfig, PlotConfig, Bar } from 'oakscriptjs';

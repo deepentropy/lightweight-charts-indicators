@@ -6,7 +6,7 @@
  * is above it, blue when it is below.
  *
  * Reference: "Hilega-Milega-RSI-EMA-WMA indicator designed by NK" by kshirsagar_n
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  * Original notice: © NK1356
  */
 

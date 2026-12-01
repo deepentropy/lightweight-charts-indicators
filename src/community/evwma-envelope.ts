@@ -7,6 +7,7 @@
  * around it.
  *
  * Reference: "Elastic Volume Weighted Moving Average [LazyBear]" by LazyBear
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, math, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';

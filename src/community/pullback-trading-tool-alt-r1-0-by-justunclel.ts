@@ -17,7 +17,8 @@
  * bars.
  *
  * Reference: "Pullback Trading Tool ALT R2.0 by JustUncleL" by JustUncleL
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: GNU General Public License v3.0, as the original Pine script (https://www.gnu.org/licenses/gpl-3.0.html).
+ * This file is not covered by the MIT licence of the package.
  * Original notice: Copyright 2017,2018 JustUncleL
  */
 

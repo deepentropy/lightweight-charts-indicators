@@ -7,7 +7,8 @@
  * the close. The "Polynomial Degree" input is not used by the computation.
  *
  * Reference: "ML Deep Regression Pro (TechnoBlooms)" by TechnoBlooms
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none granted, the original Pine script is marked "All rights reserved" by its author. This file is not
+ * covered by the MIT licence of the package.
  * Original notice: This indicator is created under TechnoBlooms - Innovating Trading Indicators and Strategies.
  * All rights reserved. Unauthorized copying or distribution is prohibited. © TechnoBlooms
  */

@@ -26,7 +26,8 @@
  * - the chart timeframe. Without it the timeframe is read from the bars (the most frequent gap between two bars).
  *
  * Reference: "ICT Silver Bullet [LuxAlgo]" by LuxAlgo
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International, as the original Pine script
+ * (https://creativecommons.org/licenses/by-nc-sa/4.0/). This file is not covered by the MIT licence of the package.
  * Original notice: ©LuxAlgo
  */
 

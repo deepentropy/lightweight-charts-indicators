@@ -8,7 +8,7 @@
  * is above the HA open, else red. The weight can be plotted as a diagnostic.
  *
  * Reference: "Adaptive Heikin Ashi [CHE]" by chervolino
- * Licence: Mozilla Public License 2.0, as the original Pine script (https://mozilla.org/MPL/2.0/).
+ * Licence: none stated in the original Pine script. This file is not covered by the MIT licence of the package.
  */
 
 import { taStep, color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';
