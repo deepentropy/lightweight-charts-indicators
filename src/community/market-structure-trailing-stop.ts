@@ -65,8 +65,8 @@ export const metadata = {
 // Pine: indicator(..., max_lines_count = 500)
 const MAX_LINES = 500;
 
-// Pine color.new(c, transp) for a hex colour input
-const withTransp = (c: string, transp: number): string => color.from_hex(c, transp) as string;
+// Pine color.new(c, transp): the colour input may be any colour the picker gives, not only a hex
+const withTransp = (c: string, transp: number): string => color.new(c, transp) as string;
 
 type Result = IndicatorResult & { lines: LineDrawingData[] };
 type Point = { time: number; value: number; color?: string };
