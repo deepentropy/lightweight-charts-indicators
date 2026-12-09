@@ -133,7 +133,9 @@ before, and the indicator pane keeps its height across a redraw.
 - **Bar colours** (`barcolor`) repaint the bars of `mainSeries` (candlestick or bar series, Heikin Ashi included)
   without changing its data. Without `mainSeries`, bar colours are not drawn.
 - **Drawings placed on the pane** (`xloc.pane` of oakscriptjs): the times of the drawing are percents of the pane's width;
-  it stays in place while the chart scrolls and zooms, and the price pane's autoscale leaves it out.
+  it stays in place while the chart scrolls and zooms, and the price pane's autoscale leaves it out. With `yloc.pane`
+  the prices of the drawing are percents of the pane's height (0 bottom edge, 100 top edge): it stays at that height
+  while the price scale moves, and no autoscale counts it.
 - **Bars after the last bar**: drawings on future bars are placed without adding time-scale slots; pass
   `extendTimeScale: true` to add them.
 - **`preserveEmptyPane: true`** keeps the pane when `clear()` empties it.

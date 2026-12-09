@@ -34279,4 +34279,4 @@ export {
 } from './other-symbol';
 
 // Package version
-export const version = '0.28.1';
+export const version = '0.29.0';

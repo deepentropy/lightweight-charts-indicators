@@ -54,10 +54,23 @@ export function onPane(item: object): boolean {
   return (item as { xloc?: string }).xloc === 'pane';
 }
 
+/** The y coordinates of a drawing are percents of the pane's height (yloc.pane): the prices hold them */
+export function onPaneHeight(item: object): boolean {
+  return (item as { yloc?: string }).yloc === 'pane';
+}
+
 /** x coordinate of a time of a drawing (a percent of the pane's width with xloc.pane) */
 function drawingX(env: DrawEnv, item: object, time: number): number | null {
   return onPane(item) ? (env.width * time) / 100 : env.grid.x(env.timeScale, time, scriptTimes(item));
 }
+
+/** y coordinate of a price of a drawing (a percent of the pane's height with yloc.pane, 0 at the bottom edge) */
+function drawingY(env: DrawEnv, item: object, price: number): number | null {
+  return onPaneHeight(item) ? env.height * (1 - price / 100) : env.series.priceToCoordinate(price);
+}
+
+/** Price converter of a pane whose scale shows no value: only drawings placed on the pane's height are drawn. */
+const NO_PRICES: Pick<ISeriesApi<SeriesType, Time>, 'priceToCoordinate'> = { priceToCoordinate: () => null };
 
 /**
  * Bars of the chart and the slots after the last bar.
@@ -1114,8 +1127,7 @@ export class DrawingPrimitive<T> extends BasePrimitive {
     const series = this._series;
     if (!chart || !series) return;
     const timeScale = chart.timeScale();
-    const prices = priceConverter(series);
-    if (!prices) return;
+    const prices = priceConverter(series) ?? NO_PRICES;
     target.useMediaCoordinateSpace(({ context: ctx, mediaSize }) => {
       const env: DrawEnv = { ctx, width: mediaSize.width, height: mediaSize.height, series: prices, grid: this._grid, timeScale };
       for (const item of this._items) {
@@ -1187,9 +1199,9 @@ export function arrowHead(ctx: CanvasRenderingContext2D, tipX: number, tipY: num
  */
 export function linePoints(env: DrawEnv, line: LineDrawingData): [number, number, number, number] | null {
   const x1 = drawingX(env, line, line.time1);
-  const y1 = env.series.priceToCoordinate(line.price1);
+  const y1 = drawingY(env, line, line.price1);
   const x2 = drawingX(env, line, line.time2);
-  const y2 = env.series.priceToCoordinate(line.price2);
+  const y2 = drawingY(env, line, line.price2);
   if (x1 == null || y1 == null || x2 == null || y2 == null) return null;
   const extend = line.extend ?? 'none';
   const left = extend === 'left' || extend === 'both';
@@ -1271,7 +1283,7 @@ export function drawPolyline(env: DrawEnv, poly: PolylineData): void {
   const pts: Array<[number, number]> = [];
   for (const p of poly.points) {
     const x = drawingX(env, poly, p.time);
-    const y = env.series.priceToCoordinate(p.price);
+    const y = drawingY(env, poly, p.price);
     if (x != null && y != null) pts.push([x, y as number]);
   }
   if (pts.length < 2) return;
@@ -1445,9 +1457,9 @@ export function drawBoxText(ctx: CanvasRenderingContext2D, box: BoxData, left: n
 
 export function drawBox(env: DrawEnv, box: BoxData): void {
   const x1 = drawingX(env, box, box.time1);
-  const y1 = env.series.priceToCoordinate(box.price1);
+  const y1 = drawingY(env, box, box.price1);
   const x2 = drawingX(env, box, box.time2);
-  const y2 = env.series.priceToCoordinate(box.price2);
+  const y2 = drawingY(env, box, box.price2);
   if (x1 == null || y1 == null || x2 == null || y2 == null) return;
   const { ctx } = env;
 
@@ -1500,15 +1512,16 @@ export const LABEL_CORNERS: Record<string, [number, number]> = {
  * (label_lower_left ...) = box with that corner at the point, label_center = box centred on the point; the shape
  * styles (xcross, triangleup, ...) draw the shape at the point with the text above it (below for arrowup /
  * triangleup); none = text only; text_outline = text outlined with the label colour. yloc abovebar / belowbar: the
- * point is the bar high / low, and a centred box, a shape or a text is moved above / below it.
+ * point is the bar high / low, and a centred box, a shape or a text is moved above / below it. yloc pane: the price is
+ * a percent of the pane's height.
  */
 export function drawLabel(env: DrawEnv, label: LabelData): void {
   const x = drawingX(env, label, label.time);
   if (x == null) return;
   const yloc = label.yloc ?? 'price';
   let y: number | null;
-  if (yloc === 'price') {
-    y = env.series.priceToCoordinate(label.price);
+  if (yloc === 'price' || yloc === 'pane') {
+    y = drawingY(env, label, label.price);
   } else {
     const bar = env.grid.byTime.get(label.time);
     if (!bar) return;

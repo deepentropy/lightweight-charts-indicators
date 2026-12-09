@@ -68,6 +68,7 @@ import {
   BarGrid,
   anchorData,
   onPane,
+  onPaneHeight,
   scriptTimes,
   type FutureSlots,
   type FuturePrice,
@@ -1069,8 +1070,10 @@ export class IndicatorRenderer {
       const anchor = this.anchor(p, autoscale);
       const future: FuturePrice[] = [];
       const all = group.flatMap(points);
-      const data = anchorData(all.filter((pt) => !pt.pane), this.grid, future);
-      const always = p !== 0 && autoscale ? all.filter((pt) => pt.pane && Number.isFinite(pt.value)).map((pt) => pt.value) : [];
+      // a point on the pane's height has no price: on no scale
+      const priced = all.filter((pt) => !pt.paneY);
+      const data = anchorData(priced.filter((pt) => !pt.pane), this.grid, future);
+      const always = p !== 0 && autoscale ? priced.filter((pt) => pt.pane && Number.isFinite(pt.value)).map((pt) => pt.value) : [];
       // a pane with these drawings only: a point for its price scale
       if (!data.length && always.length && Number.isFinite(this.grid.lastTime)) data.push({ time: this.grid.lastTime as unknown as Time, value: always[0] });
       this.setData(anchor, data);
@@ -1406,10 +1409,12 @@ function samePoint(a: unknown, b: unknown): boolean {
   return n === 0;
 }
 
-/** A point of a drawing: `script`, its time is given by the script; `pane`, its time is a percent of the pane's width */
-type DrawingPoint = { time: number; value: number; script?: boolean; pane?: boolean };
+/** A point of a drawing: `script`, its time is given by the script; `pane`, its time is a percent of the pane's width;
+ *  `paneY`, its value is a percent of the pane's height */
+type DrawingPoint = { time: number; value: number; script?: boolean; pane?: boolean; paneY?: boolean };
 
-const drawingPoint = (item: object, time: number, value: number): DrawingPoint => ({ time, value, script: scriptTimes(item), pane: onPane(item) });
+const drawingPoint = (item: object, time: number, value: number): DrawingPoint =>
+  ({ time, value, script: scriptTimes(item), pane: onPane(item), paneY: onPaneHeight(item) });
 
 /** Latest time of the outputs (last non-na plot points, markers, arrows, drawings) */
 function lastOutputSlot(r: Record<string, any>, grid: BarGrid): number {
