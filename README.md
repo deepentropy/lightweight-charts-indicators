@@ -2,7 +2,7 @@
 
 **[Live Demo](https://deepentropy.github.io/lightweight-charts-indicators/)**
 
-1869 technical analysis indicators for the lightweight-charts library — 117 standard indicators, 1707 community indicators, and 45 candlestick patterns. PineScript v6 compatible with full drawing primitive support (lines, boxes, labels, tables).
+1869 technical analysis indicators for the lightweight-charts library — 117 standard indicators, 1707 community indicators, and 45 candlestick patterns, with full drawing primitive support (lines, boxes, labels, tables).
 
 ## Installation
 
@@ -395,11 +395,11 @@ chart.timeScale().subscribeVisibleLogicalRangeChange(range => {
 
 ### Community Indicators (1,551)
 
-1707 community indicators ported from PineScript sources, covering trend systems, divergence detectors, multi-MA strategies, volume analysis, market structure, and more. Full list in [docs/INDICATOR_INVENTORY_COMMUNITY.md](docs/INDICATOR_INVENTORY_COMMUNITY.md).
+1707 community indicators, ports of scripts published by their authors, covering trend systems, divergence detectors, multi-MA strategies, volume analysis, market structure, and more. Full list in [docs/INDICATOR_INVENTORY_COMMUNITY.md](docs/INDICATOR_INVENTORY_COMMUNITY.md).
 
 Categories include: Hyper Trend, AlphaTrend, HalfTrend, QQE MOD, Hull Suite, SuperTrend variants, Market Structure Trailing Stop, Liquidity Levels, Order Blocks, ZigZag Fibonacci, Trendlines with Breaks, and many more.
 
-Drawing primitive support: Lines (`LineDrawingData`), Boxes (`BoxData`), Labels (`LabelData`), Linefills (`LinefillData`), Polylines (`PolylineData`), Tables (`tables: TableData[]`), Markers, Bar Colors, Background Colors, Plot Candles and Plot Bars. These are the oakscriptjs `IndicatorResult` types, shared with scripts run with `executeScript`: a property that is not set is omitted (the PineScript default applies) and an na colour is `'transparent'`.
+Drawing primitive support: Lines (`LineDrawingData`), Boxes (`BoxData`), Labels (`LabelData`), Linefills (`LinefillData`), Polylines (`PolylineData`), Tables (`tables: TableData[]`), Markers, Bar Colors, Background Colors, Plot Candles and Plot Bars. These are the oakscriptjs `IndicatorResult` types, shared with scripts run with `executeScript`: a property that is not set is omitted (the default applies) and an na colour is `'transparent'`.
 
 ### Candlestick Patterns (45)
 

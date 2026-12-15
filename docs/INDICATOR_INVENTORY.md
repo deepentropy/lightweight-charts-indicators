@@ -1,6 +1,6 @@
 # OakScriptJS Indicator Inventory
 
-This document provides a comprehensive inventory of the standard PineScript indicators,
+This document provides a comprehensive inventory of the standard indicators,
 ranked by complexity. It tracks implementation status in OakScriptJS.
 
 ## Summary Statistics
@@ -17,7 +17,7 @@ ranked by complexity. It tracks implementation status in OakScriptJS.
 
 > 131 scored rows below (85 implemented / 46 pending) + 16 built-in studies listed separately
 > (all 16 implemented). The complexity buckets cover the scored table only (the 16 built-in
-> rows await Pine-source scoring). Note `src/` registers 1869 indicators in total — the bulk are
+> rows await scoring). Note `src/` registers 1869 indicators in total — the bulk are
 > community/candlestick ports tracked in `INDICATOR_INVENTORY_COMMUNITY.md` /
 > `INDICATOR_INVENTORY_CANDLESTICK.md`, not in this standard-library table.
 
@@ -176,7 +176,7 @@ Complexity is calculated based on:
 
 These 16 built-in **studies** are not in the table above. Six were already implemented and the
 other ten were added later. All 16 are now implemented. Complexity scores are left
-blank pending Pine-source analysis and so are excluded from the bucket counts above.
+blank pending analysis and so are excluded from the bucket counts above.
 
 | Indicator | Status | Implementation / Notes |
 |-----------|--------|------------------------|
@@ -231,7 +231,7 @@ src/
 
 ## Notes
 
-- CVD, Net Volume, and Volume Delta use the PineScript `ta.requestVolumeDelta` / `ta.requestUpAndDownVolume`, which analyze intrabar data from lower timeframes
+- CVD, Net Volume, and Volume Delta use `ta.requestVolumeDelta` / `ta.requestUpAndDownVolume`, which analyze intrabar data from lower timeframes
 - Our implementation approximates up/down volume using close vs open price comparison
 
 ---

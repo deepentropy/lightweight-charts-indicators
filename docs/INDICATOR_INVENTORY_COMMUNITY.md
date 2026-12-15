@@ -1,8 +1,8 @@
 # Community Indicator Inventory
 
-Community indicators of `lightweight-charts-indicators`: TypeScript ports of community PineScript scripts, built on
-[oakscriptjs](https://github.com/deepentropy/oakscriptJS). Each port has the inputs, plots and drawings of its Pine
-source. This list is generated from the indicator registry (`indicatorRegistry` in `src/index.ts`).
+Community indicators of `lightweight-charts-indicators`: TypeScript ports of community scripts, built on
+[oakscriptjs](https://github.com/deepentropy/oakscriptJS). Each port has the inputs, plots and drawings of its
+original script. This list is generated from the indicator registry (`indicatorRegistry` in `src/index.ts`).
 
 ## Summary
 
@@ -28,8 +28,8 @@ source. This list is generated from the indicator registry (`indicatorRegistry` 
 
 - **Id**: the registry id (`indicatorRegistry.find((e) => e.id === id)`).
 - **Pane**: `price` for an overlay indicator, `own` for an indicator in its own pane (some plots, backgrounds or
-  candles of an `own` indicator can still be drawn on the price pane, as Pine `force_overlay`).
-- **Author**: the author of the Pine source, from the port header (empty when the header does not name one).
+  candles of an `own` indicator can still be drawn on the price pane, with `force_overlay`).
+- **Author**: the author of the original script, from the port header (empty when the header does not name one).
 - **Check**: the batch in which the port was compared with reference outputs (BITSTAMP:BTCUSD 1D and NASDAQ:AAPL 1D,
   full histories, default inputs and input variants: plots, colours, fills, markers, bar / background colours and
   candles; for the most liked set also lines, boxes, labels and tables, and intraday bars). Empty for the
@@ -1242,7 +1242,7 @@ source. This list is generated from the indicator registry (`indicatorRegistry` 
 | 1201 | RSI - 5UP | `rsi-5up` | Oscillators | own | Marrulk | batch 29 |
 | 1202 | RSI Bands | `rsi-bands` | Channels & Bands | price |  |  |
 | 1203 | RSI Bars - OnlyFlow | `rsi-bars-onlyflow` | Momentum | price | ofderk | batch 10 |
-| 1204 | RSI BB StdDev Signal | `rsi-bb-stddev-signal` | Oscillators | own | trade_lexx (Pine title "RSI Signal [trade_lexx]") | batch 8 |
+| 1204 | RSI BB StdDev Signal | `rsi-bb-stddev-signal` | Oscillators | own | trade_lexx (original title "RSI Signal [trade_lexx]") | batch 8 |
 | 1205 | RSI Candle Color | `rsi-candle-color` | Momentum | price | The_Peaceful_Lizard | batch 39 |
 | 1206 | RSI Candles | `rsi-candles` | Momentum | own | Glaz |  |
 | 1207 | RSI Confirm Trend with Williams (W%R) | `rsi-confirm-trend-with-williams` | Momentum | own | javageek | batch 11 |
@@ -1439,7 +1439,7 @@ source. This list is generated from the indicator registry (`indicatorRegistry` 
 | 1398 | Swing Failure Pattern (SFP) | `swing-failure-pattern` | Trend | price | LuxAlgo | most liked |
 | 1399 | Swing Failure Signals | `swing-failure-signals` | Trend | price | AlgoAlpha | most liked |
 | 1400 | Swing High/Low (ZigZag) | `swing-high-low` | Trend | price | ChartPrime | most liked |
-| 1401 | Swing Highs/Lows & Candle Patterns | `swing-highs-lows-patterns` | Candlestick Patterns | price | LuxAlgo (Pine v5) |  |
+| 1401 | Swing Highs/Lows & Candle Patterns | `swing-highs-lows-patterns` | Candlestick Patterns | price | LuxAlgo |  |
 | 1402 | Swing Levels and Liquidity - By Leviathan | `swing-levels-and-liquidity-by-leviathan` | Trend | price | LeviathanCapital | most liked |
 | 1403 | Swing Points | `swing-points` | Trend | price | CrossTradeTeam | batch 14 |
 | 1404 | Swing Profile | `swing-profile` | Volume | price | BigBeluga | most liked |
@@ -1513,7 +1513,7 @@ source. This list is generated from the indicator registry (`indicatorRegistry` 
 | 1472 | Trend Line Auto | `trend-line-auto` | Trend | price | HarryBot |  |
 | 1473 | Trend Lines | `trend-lines` | Trend | price | LonesomeTheBlue | most liked |
 | 1474 | Trend Lines for RSI, CCI, Momentum, OBV | `trend-lines-for-rsi-cci-momentum-obv` | Oscillators | own | LonesomeTheBlue | most liked |
-| 1475 | Trend Lines v2 | `trend-lines-v2` | Trend | price | LonesomeTheBlue (Pine v4) |  |
+| 1475 | Trend Lines v2 | `trend-lines-v2` | Trend | price | LonesomeTheBlue |  |
 | 1476 | Trend Magic | `trend-magic` | Trend | price |  |  |
 | 1477 | Trend Meter | `trend-meter` | Trend | own | Lij_MC | most liked |
 | 1478 | Trend Predictor Ribbon Clone - Fixed roj karo moj karo | `trend-predictor-ribbon` | Trend | price | ronitjain18 | batch 6 |
@@ -1717,7 +1717,7 @@ source. This list is generated from the indicator registry (`indicatorRegistry` 
 | 1676 | Whale Volume Absorption & Aggression @MaxMaserati 3.0 | `whale-volume-absorption-aggression-maxmaserati-3-0` | Volume | own | MaxMaserati | batch 22 |
 | 1677 | Wick Volume Alert | `wick-volume-alert` | Candlestick Patterns | price | Shazam77 | batch 41 |
 | 1678 | WICK.ED Fractals | `wicked-fractals` | Oscillators | price | Mit Nayi (community) |  |
-| 1679 | Williams Alligator + Fractals | `williams-combo` | Trend | price | vlkvr (Pine v3) |  |
+| 1679 | Williams Alligator + Fractals | `williams-combo` | Trend | price | vlkvr |  |
 | 1680 | Williams BBDiv Signal | `williams-bbdiv-signal` | Oscillators | own | trade_lexx | batch 20 |
 | 1681 | Williams Percent Range with Threshold | `williams-percent-range-with-threshold` | Oscillators | own | xdextra | batch 29 |
 | 1682 | Williams Vix Fix | `williams-vix-fix` | Volatility | own | ChrisMoody |  |

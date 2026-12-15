@@ -393,7 +393,7 @@ export class IndicatorUI {
         }
 
         case 'time': {
-          // Pine input.time: UNIX time in ms, shown and edited in UTC
+          // input.time: UNIX time in ms, shown and edited in UTC
           const ms = Number(value);
           const iso = new Date(Number.isFinite(ms) ? ms : 0).toISOString().slice(0, 16);
           return `

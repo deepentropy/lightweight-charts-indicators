@@ -1,6 +1,6 @@
 # OakScriptJS Candlestick Pattern Inventory
 
-This document provides a comprehensive inventory of the standard PineScript candlestick pattern indicators. It tracks implementation status in OakScriptJS.
+This document provides a comprehensive inventory of the standard candlestick pattern indicators. It tracks implementation status in OakScriptJS.
 
 ## Summary Statistics
 

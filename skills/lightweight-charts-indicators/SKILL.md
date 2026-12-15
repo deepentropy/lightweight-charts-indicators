@@ -1,11 +1,11 @@
 ---
 name: lightweight-charts-indicators
-description: Find, run, draw and add technical indicators with the lightweight-charts-indicators library (standard indicators, community PineScript ports and candlestick patterns that turn OHLCV bars into plots, fills, levels, markers and drawings, plus a renderer for lightweight-charts 5). Use when you need an indicator id, its inputs or outputs, when you calculate an indicator on price bars or draw its result on a chart, or when you add, port or test an indicator in this repository.
+description: Find, run, draw and add technical indicators with the lightweight-charts-indicators library (standard indicators, ports of community scripts and candlestick patterns that turn OHLCV bars into plots, fills, levels, markers and drawings, plus a renderer for lightweight-charts 5). Use when you need an indicator id, its inputs or outputs, when you calculate an indicator on price bars or draw its result on a chart, or when you add, port or test an indicator in this repository.
 ---
 
 # lightweight-charts-indicators
 
-A TypeScript library of indicators built on `oakscriptjs` (the PineScript runtime it depends on). Every indicator is a
+A TypeScript library of indicators built on `oakscriptjs` (the script runtime it depends on). Every indicator is a
 pure function `calculate(bars, inputs?, chart?)` described by a registry entry: its id, inputs, plots, levels and
 fills. `lightweight-charts-indicators/render` draws any result on a lightweight-charts 5 chart.
 

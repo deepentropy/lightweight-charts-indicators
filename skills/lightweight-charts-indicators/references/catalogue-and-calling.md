@@ -20,7 +20,7 @@ Groups (`entry.group`) and where their code lives:
 | Group | Source | Content |
 |---|---|---|
 | `standard` | `src/standard/<file>.ts` | Built-in indicators (RSI, MACD, Bollinger Bands, VWAP, pivots, ...) with the inputs of their originals |
-| `community` | `src/community/<id>.ts` | Ports of community PineScript scripts (licence and author in the file header) |
+| `community` | `src/community/<id>.ts` | Ports of community scripts (licence and author in the file header) |
 | `candlestick` | `src/candlestick-port/` | Candlestick patterns, one entry per pattern plus `all-patterns` |
 
 Categories (`entry.category`): `Moving Averages`, `Momentum`, `Volatility`, `Volume`, `Trend`, `Oscillators`,
