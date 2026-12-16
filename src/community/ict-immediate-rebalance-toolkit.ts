@@ -40,7 +40,7 @@
  */
 
 import { ta, Series, color, time, timeframe, barTime, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';
-import type { BgColorData, BoxData, LabelData, LineDrawingData, PineSize } from '../types';
+import type { BgColorData, BoxData, LabelData, LineDrawingData, ScriptSize } from '../types';
 import { chartTimeframe } from '../anchor-period';
 import { foregroundColorOf, lastBarConfirmedOf, type ChartContext } from '../chart-context';
 
@@ -310,11 +310,11 @@ interface Bx extends Obj {
   /** undefined: the default background of a box */
   bg?: string;
   border: string;
-  text?: string; textSize?: PineSize; hAlign?: 'left' | 'center' | 'right'; vAlign?: 'top' | 'center' | 'bottom'; textColor?: string;
+  text?: string; textSize?: ScriptSize; hAlign?: 'left' | 'center' | 'right'; vAlign?: 'top' | 'center' | 'bottom'; textColor?: string;
 }
 interface Lb extends Obj {
   x: number; y: number; text: string; color: string; textColor: string;
-  style: 'label_center' | 'label_down'; size: PineSize; tooltip?: string;
+  style: 'label_center' | 'label_down'; size: ScriptSize; tooltip?: string;
 }
 
 /**
@@ -392,13 +392,13 @@ export function calculate(
   };
 
   // ---- Immediate rebalances
-  const irSize: PineSize = cfg.irSZ === 'Small' ? 'small' : cfg.irSZ === 'Normal' ? 'normal' : 'large';
+  const irSize: ScriptSize = cfg.irSZ === 'Small' ? 'small' : cfg.irSZ === 'Normal' ? 'normal' : 'large';
   const irWidth = cfg.irSZ === 'Small' || cfg.irSZ === 'Normal' ? 2 : 3;
   const bIR: Ir[] = [];
   const aIR: Ir[] = [];
 
   // ---- Macros
-  const macroSize: PineSize = cfg.mcLSZ === 'Tiny' ? 'tiny' : cfg.mcLSZ === 'Small' ? 'small' : 'normal';
+  const macroSize: ScriptSize = cfg.mcLSZ === 'Tiny' ? 'tiny' : cfg.mcLSZ === 'Small' ? 'small' : 'normal';
   const tfM = tf.multiplier <= 15 && tf.isminutes;
   const site = (on: boolean, session: string, css: string, text: string): MacroSite =>
     ({ on, session, css, text, max: NaN, mid: NaN, min: NaN, sbT: NaN, xt: false, xb: false, prev: false });
@@ -445,7 +445,7 @@ export function calculate(
   const upper = A(ta.highest(highS, obbLN));
   const lower = A(ta.lowest(lowS, obbLN));
   const obbMP = cfg.obbMT === 'Closing Price';
-  const obbSize: PineSize = cfg.obbLSZ === 'Tiny' ? 'tiny' : cfg.obbLSZ === 'Small' ? 'small' : 'normal';
+  const obbSize: ScriptSize = cfg.obbLSZ === 'Tiny' ? 'tiny' : cfg.obbLSZ === 'Small' ? 'small' : 'normal';
   const maxOf = (i: number) => (cfg.obbUB ? Math.max(C(i), O(i)) : H(i));
   const minOf = (i: number) => (cfg.obbUB ? Math.min(C(i), O(i)) : L(i));
   let os = 0;
@@ -830,7 +830,7 @@ export function calculate(
         LQV.push(boxes.add({
           dead: false, byTime: false, left: i - 2, top: base + k * stp, right: i, bottom: base + (k + 1) * stp,
           bg: css, border: 'transparent',
-          ...(label ? { text: 'Liquidity Void   ', textSize: 'tiny' as PineSize, hAlign: 'right' as const, vAlign: label, textColor: 'transparent' } : {}),
+          ...(label ? { text: 'Liquidity Void   ', textSize: 'tiny' as ScriptSize, hAlign: 'right' as const, vAlign: label, textColor: 'transparent' } : {}),
         }));
       };
       if (bLQV) {

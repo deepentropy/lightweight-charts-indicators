@@ -35,7 +35,7 @@ import {
   ta, color, array, Series, line, label, box as pineBox, linefill, resetDrawings, setDrawingBar, varDrawing,
   type IndicatorResult, type InputConfig, type PlotConfig, type Bar,
 } from 'oakscriptjs';
-import type { BarColorData, BoxData, LabelData, LineDrawingData, LinefillData, PineSize } from '../types';
+import type { BarColorData, BoxData, LabelData, LineDrawingData, LinefillData, ScriptSize } from '../types';
 import { lastBarConfirmedOf, type ChartContext } from '../chart-context';
 
 export interface IctInstitutionalOrderFlowInputs {
@@ -1098,7 +1098,7 @@ export function calculate(
   }));
   const labels: LabelData[] = label.all().map((l) => ({
     time: l.x, price: l.y, text: l.text ?? '', color: String(l.color), textColor: String(l.textcolor),
-    style: l.style as 'label_down' | 'label_up', size: l.size as PineSize,
+    style: l.style as 'label_down' | 'label_up', size: l.size as ScriptSize,
   }));
   const linefills: LinefillData[] = linefill.all()
     .map((f) => ({ line1: lineData(f.line1), line2: lineData(f.line2), color: String(f.color) }))

@@ -39,7 +39,7 @@
 import {
   array, timeframe, time as pineTime, barInterval, type IndicatorResult, type InputConfig, type PlotConfig, type Bar,
 } from 'oakscriptjs';
-import type { LineDrawingData, LabelData, PineSize } from '../types';
+import type { LineDrawingData, LabelData, ScriptSize } from '../types';
 import { securityStarts, chartTimeframe, hasCalendar, barsAfterLastBar } from '../anchor-period';
 import { nowOf, type ChartContext } from '../chart-context';
 
@@ -351,7 +351,7 @@ export function calculate(
   const text = (own: boolean, shortText: string, longText: string) => (short(own) ? shortText : longText);
 
   const width = cfg.lineSize === 'Medium' ? 2 : cfg.lineSize === 'Large' ? 3 : 1;
-  const size: PineSize = cfg.labelSize === 'Medium' ? 'normal' : cfg.labelSize === 'Large' ? 'large' : 'small';
+  const size: ScriptSize = cfg.labelSize === 'Medium' ? 'normal' : cfg.labelSize === 'Large' ? 'large' : 'small';
   const style = cfg.lineStyle === 'Dashed' ? 'dashed' : cfg.lineStyle === 'Dotted' ? 'dotted' : 'solid';
   const rightAnchored = cfg.displayStyle === 'Right Anchored';
 

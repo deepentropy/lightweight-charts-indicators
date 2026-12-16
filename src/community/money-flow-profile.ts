@@ -25,7 +25,7 @@
  */
 
 import { array, color, compare, str, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';
-import type { BoxData, LabelData, PineSize, PolylineData } from '../types';
+import type { BoxData, LabelData, ScriptSize, PolylineData } from '../types';
 import { barInterval, barTime } from '../bar-time';
 import { currencyOf, foregroundColorOf, mintickOf, type ChartContext } from '../chart-context';
 import { createBarRun, fullResult, type BarRunState, type BarStudy, type IndicatorRun } from '../live-run';
@@ -209,7 +209,7 @@ interface BoxObj {
   halign?: 'left' | 'right';
 }
 
-const SIZES: Record<string, PineSize> = { Tiny: 'tiny', Small: 'small', Normal: 'normal', Auto: 'auto' };
+const SIZES: Record<string, ScriptSize> = { Tiny: 'tiny', Small: 'small', Normal: 'normal', Auto: 'auto' };
 
 type Result = IndicatorResult & { boxes: BoxData[]; labels: LabelData[]; polylines: PolylineData[] };
 

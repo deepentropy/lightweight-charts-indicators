@@ -39,7 +39,7 @@ import {
   ta, Series, label, resetDrawings, setDrawingBar, varDrawing, type IndicatorResult, type InputConfig, type PlotConfig,
   type Bar, type Label,
 } from 'oakscriptjs';
-import type { LabelData, LineDrawingData, MarkerData, PineSize } from '../types';
+import type { LabelData, LineDrawingData, MarkerData, ScriptSize } from '../types';
 
 export interface TrendDirectionHelperInputs {
   /** == TREND DIRECTION == (a title in the original; no effect) */
@@ -353,7 +353,7 @@ export function calculate(
     }
   }
 
-  const size: PineSize = cfg.size;
+  const size: ScriptSize = cfg.size;
   const labels: LabelData[] = label.all().map((obj) => labelInfo.get(obj)!).map((l) => ({
     time: bars[l.bar].time, price: NaN, yloc: l.above ? 'abovebar' : 'belowbar', text: l.up ? cfg.textUp : cfg.textDn,
     color: l.up ? LABEL_UP : LABEL_DN, textColor: l.up ? TEXT_UP : TEXT_DN, style: l.up ? 'label_up' : 'label_down', size,

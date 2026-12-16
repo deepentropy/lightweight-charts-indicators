@@ -29,7 +29,7 @@ import {
   ta, str, color, array, Series, line, box, label, resetDrawings, setDrawingBar, drawingOutputs,
   type IndicatorResult, type InputConfig, type PlotConfig, type ShapeConfig, type Bar,
 } from 'oakscriptjs';
-import type { MarkerData, PineSize } from '../types';
+import type { MarkerData, ScriptSize } from '../types';
 import type { StudyDrawingKind } from '../style-outputs';
 import { foregroundColorOf, type ChartContext } from '../chart-context';
 
@@ -71,7 +71,7 @@ export const plotConfig: PlotConfig[] = [];
 /** Default label / box text colour of this version of the language */
 const V6_TEXT = '#ffffff';
 
-const SIZES: PineSize[] = ['tiny', 'small', 'normal', 'large', 'huge'];
+const SIZES: ScriptSize[] = ['tiny', 'small', 'normal', 'large', 'huge'];
 
 /** The five plotshape() calls (untitled in the original): one per bubble size */
 export const shapeConfig: ShapeConfig[] = SIZES.map((size, k) => ({

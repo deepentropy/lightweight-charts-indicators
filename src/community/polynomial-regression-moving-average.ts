@@ -16,7 +16,7 @@
 
 import {
   taStep, color, matrix, math, type IndicatorResult, type InputConfig, type PlotConfig, type Bar,
-  type SourceType, type PineMatrix,
+  type SourceType, type ScriptMatrix,
 } from 'oakscriptjs';
 import type { MarkerData } from '../types';
 import type { ChartContext } from '../chart-context';
@@ -85,33 +85,33 @@ const gt = (a: number, b: number) => a - b > EPS;
 const lt = (a: number, b: number) => b - a > EPS;
 
 /** get_ols_weights(length, deg): x_last * (X'X)^-1 * X' (1 x length matrix) */
-function olsWeights(length: number, deg: number): PineMatrix<number> {
+function olsWeights(length: number, deg: number): ScriptMatrix<number> {
   const X = matrix.new_matrix<number>(length, deg + 1, 0.0);
   for (let i = 0; i < length; i++) {
     for (let j = 0; j <= deg; j++) matrix.set(X, i, j, math.pow(i, j) as number);
   }
   const Xt = matrix.transpose(X);
-  const XtX = matrix.mult(Xt, X) as PineMatrix<number>;
+  const XtX = matrix.mult(Xt, X) as ScriptMatrix<number>;
   const XtXInv = matrix.inv(XtX);
   // Pine runtime error on a singular X'X (e.g. length 3, degree 4)
   if (XtXInv === null) {
     throw new Error("In the 'matrix.inv()' function. Cannot inverse a singular matrix (matrix  determinant is zero).");
   }
-  const hFull = matrix.mult(XtXInv, Xt) as PineMatrix<number>;
+  const hFull = matrix.mult(XtXInv, Xt) as ScriptMatrix<number>;
   const xLast = matrix.new_matrix<number>(1, deg + 1, 0.0);
   for (let j = 0; j <= deg; j++) matrix.set(xLast, 0, j, math.pow(length - 1, j) as number);
-  return matrix.mult(xLast, hFull) as PineMatrix<number>;
+  return matrix.mult(xLast, hFull) as ScriptMatrix<number>;
 }
 
 /** mat_scale(m, s) / mat_add(m1, m2) of the Pine script */
-function matScale(m: PineMatrix<number>, s: number): PineMatrix<number> {
+function matScale(m: ScriptMatrix<number>, s: number): ScriptMatrix<number> {
   const r = matrix.rows(m);
   const c = matrix.columns(m);
   const res = matrix.new_matrix<number>(r, c, 0.0);
   for (let i = 0; i < r; i++) for (let j = 0; j < c; j++) matrix.set(res, i, j, matrix.get(m, i, j) * s);
   return res;
 }
-function matAdd(m1: PineMatrix<number>, m2: PineMatrix<number>): PineMatrix<number> {
+function matAdd(m1: ScriptMatrix<number>, m2: ScriptMatrix<number>): ScriptMatrix<number> {
   const r = matrix.rows(m1);
   const c = matrix.columns(m1);
   const res = matrix.new_matrix<number>(r, c, 0.0);

@@ -29,7 +29,7 @@ import {
   ta, Series, color, str, line, label, resetDrawings, setDrawingBar, timeframe, mapToChart,
   type IndicatorResult, type InputConfig, type PlotConfig, type Bar,
 } from 'oakscriptjs';
-import type { AlertCall, LabelData, LineDrawingData, PineSize } from '../types';
+import type { AlertCall, LabelData, LineDrawingData, ScriptSize } from '../types';
 import type { ChartContext } from '../chart-context';
 import { chartTimeframe, higherTimeframeBars } from '../anchor-period';
 
@@ -333,7 +333,7 @@ export function calculate(
   };
 
   const lineStyle = (t: LineType) => (t === 'Dashed' ? 'dashed' : t === 'Dotted' ? 'dotted' : 'solid') as 'solid' | 'dashed' | 'dotted';
-  const textSize = (t: TextSize) => t.toLowerCase() as PineSize;
+  const textSize = (t: TextSize) => t.toLowerCase() as ScriptSize;
   const times = bars.map((b) => b.time);
   /** time[k] on bar i (k truncated; na reads the current bar; before the first bar: na) */
   const timeAt = (i: number, k: number) => {
@@ -505,7 +505,7 @@ export function calculate(
     })),
     labels: label.all().filter((l) => !isNaN(l.x) && !isNaN(l.y)).map((l) => ({
       time: l.x, price: l.y, text: l.text ?? '', color: 'transparent', textColor: String(l.textcolor),
-      style: l.style as 'label_up' | 'label_down', size: l.size as PineSize,
+      style: l.style as 'label_up' | 'label_down', size: l.size as ScriptSize,
     })),
     alertCalls,
   };

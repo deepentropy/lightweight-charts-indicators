@@ -36,7 +36,7 @@ import {
   ta, str, color, timeframe, time as pineTime, Series, line, box, label, resetDrawings, setDrawingBar, varDrawing,
   drawingOutputs, type Line, type Label, type Box, type IndicatorResult, type InputConfig, type PlotConfig, type Bar,
 } from 'oakscriptjs';
-import type { BgColorData, BoxData, LabelData, LineDrawingData, MarkerData, PineSize, TableCellData, TableData } from '../types';
+import type { BgColorData, BoxData, LabelData, LineDrawingData, MarkerData, ScriptSize, TableCellData, TableData } from '../types';
 import { barInterval } from '../bar-time';
 import { chartTimeframe, higherTimeframeBars } from '../anchor-period';
 import { lastBarConfirmedOf, mintickOf, type ChartContext } from '../chart-context';
@@ -519,8 +519,8 @@ export function calculate(
   const liveLast = !lastBarConfirmedOf(chart);
   const swingLen = Math.trunc(cfg.swingLen);
   const internalLen = Math.trunc(cfg.internalLen);
-  const chartSize = cfg.chartLabelSize as PineSize;
-  const panelSize = cfg.panelTextSize as PineSize;
+  const chartSize = cfg.chartLabelSize as ScriptSize;
+  const panelSize = cfg.panelTextSize as ScriptSize;
   const { bullColor, bearColor, sweepColor, idmColor, sigLongColor, sigShortColor } = cfg;
 
   const high = bars.map((b) => b.high);
@@ -1480,7 +1480,7 @@ export function calculate(
   if (cfg.showInfoPanel && n > 0) {
     const i = n - 1;
     const cells: TableCellData[] = [];
-    const cell = (column: number, row: number, text: string, textColor?: string, textSize: PineSize = panelSize) => {
+    const cell = (column: number, row: number, text: string, textColor?: string, textSize: ScriptSize = panelSize) => {
       cells.push({ column, row, text, ...(textColor !== undefined ? { textColor: String(textColor) } : {}), textSize });
     };
     const gray = color.gray;

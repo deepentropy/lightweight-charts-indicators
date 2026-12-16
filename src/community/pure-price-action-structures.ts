@@ -22,7 +22,7 @@
  */
 
 import { color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';
-import type { BoxData, LabelData, LineDrawingData, PineSize } from '../types';
+import type { BoxData, LabelData, LineDrawingData, ScriptSize } from '../types';
 import type { ChartContext } from '../chart-context';
 import { createBarRun, fullResult, type BarRunState, type BarStudy, type IndicatorRun } from '../live-run';
 
@@ -145,7 +145,7 @@ interface Lb {
   /** null = na (not drawn) */
   textColor: string | null;
   style: 'label_up' | 'label_down';
-  size: PineSize;
+  size: ScriptSize;
   deleted: boolean;
 }
 interface Ln {
@@ -183,7 +183,7 @@ const newSwings = (): Swings => ({
   lastLabel: null, midLabel: null, isCrossed: false,
 });
 
-const textSize = (s: SizeText): PineSize => (s === 'Tiny' ? 'tiny' : s === 'Small' ? 'small' : s === 'Normal' ? 'normal' : 'large');
+const textSize = (s: SizeText): ScriptSize => (s === 'Tiny' ? 'tiny' : s === 'Small' ? 'small' : s === 'Normal' ? 'normal' : 'large');
 const lineStyle = (s: StyleText) => (s === 'Solid' ? 'solid' : s === 'Dotted' ? 'dotted' : 'dashed');
 
 /** Three-point swing pattern: the middle one is the extreme */

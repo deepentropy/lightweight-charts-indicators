@@ -53,7 +53,7 @@ import {
   type DrawingVariable,
 } from 'oakscriptjs';
 import type {
-  AlertCall, BoxData, LabelData, LabelStyle, LineDrawingData, PineSize, TableCellData, TableData, TablePosition,
+  AlertCall, BoxData, LabelData, LabelStyle, LineDrawingData, ScriptSize, TableCellData, TableData, TablePosition,
 } from '../types';
 import { periodStarts, chartTimeframe, securityBars } from '../anchor-period';
 import { backgroundColorOf, lastBarConfirmedOf, mintickOf, tickerOf, tickeridOf, type ChartContext } from '../chart-context';
@@ -259,7 +259,7 @@ const ne = (a: number, b: number) => Math.abs(a - b) > EPS;
 const safeDiv = (num: number, den: number, fallback = 0.0) =>
   (ne(den, 0) && !Number.isNaN(num) && !Number.isNaN(den) ? num / den : fallback);
 
-const sizeFromString = (s: string): PineSize =>
+const sizeFromString = (s: string): ScriptSize =>
   (s === 'Tiny' ? 'tiny' : s === 'Small' ? 'small' : s === 'Normal' ? 'normal' : s === 'Large' ? 'large' : s === 'Huge' ? 'huge' : 'small');
 
 const cornerOf = (s: string): TablePosition => {
@@ -1070,7 +1070,7 @@ export function calculate(
     })),
     labels: label.all().map((l) => ({
       time: X(l.x, l.xloc), price: l.y, text: l.text ?? '', color: String(l.color), textColor: String(l.textcolor),
-      style: l.style as LabelStyle, size: l.size as PineSize,
+      style: l.style as LabelStyle, size: l.size as ScriptSize,
       ...(l.yloc !== 'price' ? { yloc: l.yloc as 'abovebar' | 'belowbar' } : {}),
     })),
     tables,

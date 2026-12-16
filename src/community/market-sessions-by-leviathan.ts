@@ -37,7 +37,7 @@ import {
   box, label, line, color, str, timeframe, time as pineTime, resetDrawings, setDrawingBar, varDrawing, periodTime,
   type SessionContext, type DrawingVariable, type IndicatorResult, type InputConfig, type PlotConfig, type Bar,
 } from 'oakscriptjs';
-import type { MarkerData, BarColorData, BgColorData, LineDrawingData, BoxData, LabelData, PineSize } from '../types';
+import type { MarkerData, BarColorData, BgColorData, LineDrawingData, BoxData, LabelData, ScriptSize } from '../types';
 import { barTime } from '../bar-time';
 import { chartTimeframe } from '../anchor-period';
 import { mintickOf, nowOf, timezoneOf, type ChartContext } from '../chart-context';
@@ -246,7 +246,7 @@ export function calculate(
   const lineStyle = (x: LineStyleName) => x.toLowerCase() as 'solid' | 'dashed' | 'dotted';
   const borderStyle = lineStyle(cfg.borderStyle);
   const levelsStyle = lineStyle(cfg.levelsStyle);
-  const labelSize = cfg.labelSize.toLowerCase() as PineSize;
+  const labelSize = cfg.labelSize.toLowerCase() as ScriptSize;
   const borderWidth = Math.trunc(cfg.borderWidth);
   const candles = cfg.colorcandles || cfg.displayType === 'Candles';
   const zones = cfg.displayType === 'Zones';

@@ -27,7 +27,7 @@ import {
   ta, Series, color, math, str, callsite, line, label, resetDrawings, setDrawingBar,
   type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type FillData,
 } from 'oakscriptjs';
-import type { BarColorData, LabelData, LineDrawingData, PineSize, TableCellData, TableData } from '../types';
+import type { BarColorData, LabelData, LineDrawingData, ScriptSize, TableCellData, TableData } from '../types';
 import { barInterval, barTime } from '../bar-time';
 import { backgroundColorOf, mintickOf, type ChartContext } from '../chart-context';
 
@@ -513,7 +513,7 @@ export function calculate(
   const tables: TableData[] = [];
   if (n > 0) {
     const position = cfg.dashLoc === 'Bottom Left' ? 'bottom_left' : cfg.dashLoc === 'Top Right' ? 'top_right' : 'bottom_right';
-    const textSize = cfg.textSize.toLowerCase() as PineSize;
+    const textSize = cfg.textSize.toLowerCase() as ScriptSize;
     const cells: TableCellData[] = [];
     if (cfg.showDash) {
       const cell = (column: number, row: number, text: string, extra: Partial<TableCellData> = {}) => {
@@ -577,7 +577,7 @@ export function calculate(
     })),
     labels: label.all().map((lb) => ({
       time: T(lb.x), price: lb.y, text: lb.text ?? '', color: String(lb.color ?? 'transparent'),
-      textColor: String(lb.textcolor), style: lb.style as 'label_up' | 'label_down', size: lb.size as PineSize,
+      textColor: String(lb.textcolor), style: lb.style as 'label_up' | 'label_down', size: lb.size as ScriptSize,
       ...(lb.tooltip ? { tooltip: lb.tooltip } : {}),
     })),
     tables,

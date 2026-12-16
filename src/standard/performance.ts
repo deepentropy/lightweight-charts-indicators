@@ -28,7 +28,7 @@
  * without it the cell shows the symbol as written.
  */
 
-import { str, time as pineTime, timeframe as pineTimeframe, color, array as pineArray, type Bar, type IndicatorResult, type InputConfig, type PlotConfig } from 'oakscriptjs';
+import { str, time as scriptTime, timeframe as scriptTimeframe, color, array as scriptArray, type Bar, type IndicatorResult, type InputConfig, type PlotConfig } from 'oakscriptjs';
 import type { TableCellData, TableData, TablePosition } from '../types';
 import {
   symbolBarsOf, timezoneOf, tickeridOf, tickerOf, foregroundColorOf, type ChartContext, type SymbolInfo, type SymbolRequest,
@@ -144,7 +144,7 @@ function symbolsOf(cfg: PerformanceInputs, chart?: ChartContext): { symbols: str
 
 /** The chart symbol's row uses the chart bars on a daily chart, else its daily bars from the context */
 function isDaily(tf: string): boolean {
-  return tf !== '' && pineTimeframe.in_seconds(tf) === 86400;
+  return tf !== '' && scriptTimeframe.in_seconds(tf) === 86400;
 }
 
 /** Daily bars the table needs: every symbol of the list, and the chart symbol on a chart that is not daily */
@@ -165,13 +165,13 @@ function tfMult(period: string): number {
 
 /** ValueAtTime periodToTimestamp: the time `period` behind `referenceTime` (ms) in the time zone `tz` */
 function periodToTimestamp(period: string, referenceTime: number, tz: string): number {
-  const refYear = pineTime.year(referenceTime, tz);
-  const refMonth = pineTime.month(referenceTime, tz);
-  const refDay = pineTime.dayofmonth(referenceTime, tz);
-  const refHour = pineTime.hour(referenceTime, tz);
-  const refMin = pineTime.minute(referenceTime, tz);
-  if (period === 'YTD') return pineTime.timestamp(tz, refYear, 1, 1, 0, 0);
-  if (period.endsWith('Y')) return pineTime.timestamp(tz, refYear - tfMult(period), refMonth, refDay, refHour, refMin);
+  const refYear = scriptTime.year(referenceTime, tz);
+  const refMonth = scriptTime.month(referenceTime, tz);
+  const refDay = scriptTime.dayofmonth(referenceTime, tz);
+  const refHour = scriptTime.hour(referenceTime, tz);
+  const refMin = scriptTime.minute(referenceTime, tz);
+  if (period === 'YTD') return scriptTime.timestamp(tz, refYear, 1, 1, 0, 0);
+  if (period.endsWith('Y')) return scriptTime.timestamp(tz, refYear - tfMult(period), refMonth, refDay, refHour, refMin);
   if (period.endsWith('M')) {
     const totalMonths = refYear * 12 + refMonth - tfMult(period);
     let pastYear = Math.trunc(totalMonths / 12);
@@ -180,10 +180,10 @@ function periodToTimestamp(period: string, referenceTime: number, tz: string): n
       pastYear -= 1;
       pastMonth = 12;
     }
-    return pineTime.timestamp(tz, pastYear, pastMonth, refDay, refHour, refMin);
+    return scriptTime.timestamp(tz, pastYear, pastMonth, refDay, refHour, refMin);
   }
   if (period.endsWith('W') || (period.endsWith('D') && !period.includes('YTD'))) {
-    return referenceTime - pineTimeframe.in_seconds(period) * 1000;
+    return referenceTime - scriptTimeframe.in_seconds(period) * 1000;
   }
   throw new Error(
     `Invalid period: '${period}'. The period must use one of the following units: 'Y', 'M', 'W', 'D', 'YTD'. `
@@ -213,9 +213,9 @@ function dataAtPeriodOffsets(daily: ReadonlyArray<Bar>, j: number, periods: stri
   const values: number[] = [];
   const found: number[] = [];
   for (const period of periods) {
-    const index = pineArray.binary_search_leftmost(times, periodToTimestamp(period, lastBarTime, tz));
-    values.push(pineArray.get(closes, index));
-    found.push(pineArray.get(times, index));
+    const index = scriptArray.binary_search_leftmost(times, periodToTimestamp(period, lastBarTime, tz));
+    values.push(scriptArray.get(closes, index));
+    found.push(scriptArray.get(times, index));
   }
   return { values, times: found, close: closes[j] };
 }

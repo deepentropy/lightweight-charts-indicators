@@ -16,7 +16,7 @@ import {
   DEFAULT_BOX_TEXT_COLOR,
   DEFAULT_LABEL_TEXT_COLOR,
   DEFAULT_TABLE_TEXT_COLOR,
-  PINE_BLUE,
+  DRAWING_BLUE,
   type DrawEnv,
 } from '../../src/render/primitives';
 
@@ -358,7 +358,7 @@ describe('drawing defaults (a property the result omits)', () => {
     expect(DEFAULT_LABEL_TEXT_COLOR).toBe('#FFFFFF');
     expect(DEFAULT_BOX_TEXT_COLOR).toBe('#FFFFFF');
     expect(DEFAULT_TABLE_TEXT_COLOR).toBe('#363A45');
-    expect(PINE_BLUE).toBe('#2962FF');
+    expect(DRAWING_BLUE).toBe('#2962FF');
   });
 
   it('label: blue label_down box, white centred text of normal size', () => {

@@ -33,7 +33,7 @@ export const metadata = {
 };
 
 /** Pine default colour of a plotshape without a colour */
-const PINE_BLUE = '#2962FF';
+const DRAWING_BLUE = '#2962FF';
 
 /** Pine float comparisons: a > b only when a - b > 1e-10 (na compares false) */
 const EPS = 1e-10;
@@ -89,7 +89,7 @@ function study(): BarStudy<OrbRun, Result> {
       // breakout_up = close > orb_high and open < orb_high and high - close > (high - low) * 0.5
       const breakoutUp = gt(b.close, orbHigh) && lt(b.open, orbHigh) && gt(b.high - b.close, (b.high - b.low) * 0.5);
       // plotshape(breakout_up): shape.xcross above the bar, default colour
-      if (breakoutUp) s.markers.push({ time: b.time, position: 'aboveBar', shape: 'xcross', color: PINE_BLUE });
+      if (breakoutUp) s.markers.push({ time: b.time, position: 'aboveBar', shape: 'xcross', color: DRAWING_BLUE });
     },
     result(s) {
       return {

@@ -25,7 +25,7 @@ import {
   array, color, compare, str, taStep,
   type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType,
 } from 'oakscriptjs';
-import type { BoxData, LabelData, LineDrawingData, PineSize, PolylineData } from '../types';
+import type { BoxData, LabelData, LineDrawingData, ScriptSize, PolylineData } from '../types';
 import { barInterval, barTime } from '../bar-time';
 import { foregroundColorOf, type ChartContext } from '../chart-context';
 import { barSource, createBarRun, fullResult, isBarSource, WindowExtreme, WindowSma, WindowVwma, type BarRunState, type BarStudy, type Committable, type IndicatorRun } from '../live-run';
@@ -376,7 +376,7 @@ function study(inputs: Partial<SwingProfileInputs>): BarStudy<SwingRun, Result> 
       const interval = barInterval(bars);
       const time = (x: number) => barTime(bars, start + x, interval);
       const drawn = (...v: number[]) => v.every((x) => !Number.isNaN(x));
-      const size: PineSize = cfg.dataSize === 'Small' ? 'small' : cfg.dataSize === 'Normal' ? 'normal'
+      const size: ScriptSize = cfg.dataSize === 'Small' ? 'small' : cfg.dataSize === 'Normal' ? 'normal'
         : cfg.dataSize === 'Large' ? 'large' : cfg.dataSize === 'Huge' ? 'huge' : 'tiny';
 
       return {

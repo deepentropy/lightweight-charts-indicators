@@ -31,7 +31,7 @@ import type {
   PolylineData,
   TableData,
   MarkerData,
-  PineSize,
+  ScriptSize,
 } from '../types';
 import { isTransparent, parseColor, type GradientPart, gradientPart } from './color';
 
@@ -250,12 +250,12 @@ export const DEFAULT_PLOT_FILL_COLOR = '#2962FF40';
 export const BUILTIN_MARKER_SHAPES = new Set(['arrowUp', 'arrowDown', 'circle', 'square']);
 
 /** Marker size multiplier of a Pine size */
-export const PINE_SIZE_MULT: Record<PineSize, number> = { auto: 1, tiny: 0.5, small: 0.75, normal: 1, large: 1.5, huge: 2 };
+export const SIZE_MULT: Record<ScriptSize, number> = { auto: 1, tiny: 0.5, small: 0.75, normal: 1, large: 1.5, huge: 2 };
 
 export function markerSizeMult(size: MarkerData['size']): number {
   if (size == null) return 1;
   if (typeof size === 'number') return Math.max(0, size);
-  return PINE_SIZE_MULT[size] ?? 1;
+  return SIZE_MULT[size] ?? 1;
 }
 
 /** A price a drawing reaches on the k-th bar slot after the last bar */
@@ -1049,7 +1049,7 @@ export function drawExtendedShape(
  * PineScript default colour of drawings (color.blue). Drawing properties follow the oakscriptjs rules: a property
  * the script did not set is omitted and the PineScript default applies; a colour set to na is 'transparent'.
  */
-export const PINE_BLUE = '#2962FF';
+export const DRAWING_BLUE = '#2962FF';
 
 /**
  * Text colours of drawings whose result omits them: the defaults of PineScript v6 (the current language version).
@@ -1168,10 +1168,10 @@ export function lineDash(style: string | undefined): number[] {
 }
 
 /** Font size (px) of label and box text */
-export const TEXT_SIZES: Record<PineSize, number> = { auto: 13, tiny: 9, small: 11, normal: 13, large: 16, huge: 20 };
+export const TEXT_SIZES: Record<ScriptSize, number> = { auto: 13, tiny: 9, small: 11, normal: 13, large: 16, huge: 20 };
 
 /** Font size (px) of a PineScript size: a size.* constant or a size in points */
-export function textPx(size: PineSize | number | undefined): number {
+export function textPx(size: ScriptSize | number | undefined): number {
   if (typeof size === 'number') return Math.max(1, size);
   return TEXT_SIZES[size ?? 'normal'] ?? 13;
 }
@@ -1218,7 +1218,7 @@ export function linePoints(env: DrawEnv, line: LineDrawingData): [number, number
 }
 
 export function drawLine(env: DrawEnv, line: LineDrawingData): void {
-  const color = line.color ?? PINE_BLUE;
+  const color = line.color ?? DRAWING_BLUE;
   const width = line.width ?? 1;
   const p = linePoints(env, line);
   if (!p || !shown(color) || width <= 0) return;
@@ -1237,7 +1237,7 @@ export function drawLine(env: DrawEnv, line: LineDrawingData): void {
 
 /** linefill.new: the area between the two lines as drawn (their extensions included) */
 export function drawLinefill(env: DrawEnv, fill: LinefillData): void {
-  const color = fill.color ?? PINE_BLUE;
+  const color = fill.color ?? DRAWING_BLUE;
   if (!shown(color)) return;
   const a = linePoints(env, fill.line1);
   const b = linePoints(env, fill.line2);
@@ -1293,7 +1293,7 @@ export function drawPolyline(env: DrawEnv, poly: PolylineData): void {
     ctx.fillStyle = poly.fillColor;
     ctx.fill(path);
   }
-  const color = poly.lineColor ?? PINE_BLUE;
+  const color = poly.lineColor ?? DRAWING_BLUE;
   const width = poly.lineWidth ?? 1;
   if (!shown(color) || width <= 0) return;
   ctx.strokeStyle = color;
@@ -1471,12 +1471,12 @@ export function drawBox(env: DrawEnv, box: BoxData): void {
   const width = right - left;
   const height = Math.abs(y2 - y1);
 
-  const bg = box.bgColor ?? PINE_BLUE;
+  const bg = box.bgColor ?? DRAWING_BLUE;
   if (shown(bg)) {
     ctx.fillStyle = bg;
     ctx.fillRect(left, top, width, height);
   }
-  const border = box.borderColor ?? PINE_BLUE;
+  const border = box.borderColor ?? DRAWING_BLUE;
   const borderWidth = box.borderWidth ?? 1;
   if (shown(border) && borderWidth > 0) {
     ctx.strokeStyle = border;
@@ -1499,7 +1499,7 @@ export const LABEL_SHAPES: Record<string, string> = {
 };
 
 /** Half size (px) of a label shape */
-export const LABEL_SHAPE_HALF: Record<PineSize, number> = { auto: 5, tiny: 3, small: 4, normal: 6, large: 9, huge: 13 };
+export const LABEL_SHAPE_HALF: Record<ScriptSize, number> = { auto: 5, tiny: 3, small: 4, normal: 6, large: 9, huge: 13 };
 
 /** Corner label styles: side of the box from the point (x: 1 right, -1 left; y: 1 below, -1 above) */
 export const LABEL_CORNERS: Record<string, [number, number]> = {
@@ -1532,7 +1532,7 @@ export function drawLabel(env: DrawEnv, label: LabelData): void {
 
   const { ctx } = env;
   const style = label.style ?? 'label_down';
-  const color = label.color ?? PINE_BLUE;
+  const color = label.color ?? DRAWING_BLUE;
   const textColor = label.textColor ?? DEFAULT_LABEL_TEXT_COLOR;
   const px = textPx(label.size);
   ctx.font = fontOf(px, label.fontFamily, label.textFormatting);
@@ -1633,7 +1633,7 @@ export function drawLabel(env: DrawEnv, label: LabelData): void {
 }
 
 /** Font size (px) of table text */
-export const TABLE_TEXT_SIZES: Record<PineSize, number> = { auto: 11, tiny: 9, small: 10, normal: 11, large: 13, huge: 16 };
+export const TABLE_TEXT_SIZES: Record<ScriptSize, number> = { auto: 11, tiny: 9, small: 10, normal: 11, large: 13, huge: 16 };
 
 /**
  * DOM table of a table.new table: merged cells (table.merge_cells), frame and cell borders, cell width / height in %

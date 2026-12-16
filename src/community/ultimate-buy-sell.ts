@@ -18,7 +18,7 @@
  */
 
 import { ta, taCore, Series, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';
-import type { MarkerData, BgColorData, PlotCandleData, PineSize } from '../types';
+import type { MarkerData, BgColorData, PlotCandleData, ScriptSize } from '../types';
 import { alertStates, type AlertConditionDecl, type AlertConditionState } from '../alert-states';
 import { lastBarConfirmedOf, type ChartContext } from '../chart-context';
 
@@ -135,8 +135,8 @@ const BAND_DOWN = 'rgba(242,54,69,0.3)';
 const BUY_WATCH = 'rgba(255,152,0,0.8)';
 const SELL_WATCH = 'rgba(224,64,251,0.8)';
 /** Colours (orange / fuchsia at transparency 50, 65, 85) and sizes of the 3 signal circles */
-const CIRCLES_BUY: [string, PineSize][] = [['rgba(255,152,0,0.5)', 'tiny'], ['rgba(255,152,0,0.35)', 'small'], ['rgba(255,152,0,0.15)', 'normal']];
-const CIRCLES_SELL: [string, PineSize][] = [['rgba(224,64,251,0.5)', 'tiny'], ['rgba(224,64,251,0.35)', 'small'], ['rgba(224,64,251,0.15)', 'normal']];
+const CIRCLES_BUY: [string, ScriptSize][] = [['rgba(255,152,0,0.5)', 'tiny'], ['rgba(255,152,0,0.35)', 'small'], ['rgba(255,152,0,0.15)', 'normal']];
+const CIRCLES_SELL: [string, ScriptSize][] = [['rgba(224,64,251,0.5)', 'tiny'], ['rgba(224,64,251,0.35)', 'small'], ['rgba(224,64,251,0.15)', 'normal']];
 
 export const metadata = {
   title: 'Ultimate Buy & Sell',

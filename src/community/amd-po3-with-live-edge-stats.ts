@@ -39,7 +39,7 @@ import {
   type IndicatorResult, type InputConfig, type PlotConfig, type Bar,
 } from 'oakscriptjs';
 import type {
-  AlertCall, BgColorData, BoxData, LabelData, LabelStyle, LineDrawingData, PineSize, TableCellData, TableData, TableMergeData,
+  AlertCall, BgColorData, BoxData, LabelData, LabelStyle, LineDrawingData, ScriptSize, TableCellData, TableData, TableMergeData,
   TablePosition,
 } from '../types';
 import { barTime } from '../bar-time';
@@ -443,8 +443,8 @@ function textOn(bg: string): string {
 }
 
 const lineStyleOf = (s: LineStyleName): 'solid' | 'dashed' | 'dotted' => (s === 'Dashed' ? 'dashed' : s === 'Dotted' ? 'dotted' : 'solid');
-const sizeOf = (s: string): PineSize => (s === 'Tiny' ? 'tiny' : s === 'Normal' ? 'normal' : s === 'Large' ? 'large' : s === 'Huge' ? 'huge' : 'small');
-const sizeDownOf = (s: string): PineSize => (s === 'Normal' ? 'small' : s === 'Large' ? 'normal' : s === 'Huge' ? 'large' : 'tiny');
+const sizeOf = (s: string): ScriptSize => (s === 'Tiny' ? 'tiny' : s === 'Normal' ? 'normal' : s === 'Large' ? 'large' : s === 'Huge' ? 'huge' : 'small');
+const sizeDownOf = (s: string): ScriptSize => (s === 'Normal' ? 'small' : s === 'Large' ? 'normal' : s === 'Huge' ? 'large' : 'tiny');
 
 interface BoxObj {
   x1: number; top: number; x2: number; bottom: number;
@@ -452,7 +452,7 @@ interface BoxObj {
 }
 interface LineObj { x1: number; y: number; x2: number; color: string; style: 'solid' | 'dashed' | 'dotted'; width: number; deleted: boolean }
 interface LabelObj {
-  x: number; y: number; text: string; style: LabelStyle; color: string; textColor: string; size: PineSize;
+  x: number; y: number; text: string; style: LabelStyle; color: string; textColor: string; size: ScriptSize;
   tooltip?: string; deleted: boolean;
 }
 interface Registered<T> { obj: T; cycle: number }
@@ -673,7 +673,7 @@ export function calculate(
     regLines.push({ obj: l, cycle: cycleId });
     return l;
   };
-  const newLabel = (x: number, y: number, text: string, style: LabelStyle, col: string, textColor: string, size: PineSize, tooltip?: string) => {
+  const newLabel = (x: number, y: number, text: string, style: LabelStyle, col: string, textColor: string, size: ScriptSize, tooltip?: string) => {
     const l: LabelObj = { x, y, text, style, color: col, textColor, size, tooltip, deleted: false };
     allLabels.push(l);
     regLabs.push({ obj: l, cycle: cycleId });
@@ -1237,13 +1237,13 @@ export function calculate(
     const totalRows = 2 + marketRows + cycleRows + statsRows;
     const cells: TableCellData[] = [];
     const merges: TableMergeData[] = [];
-    const cell = (column: number, row: number, text: string, textColor: string, textSize: PineSize, bgColor?: string, tooltip?: string) => {
+    const cell = (column: number, row: number, text: string, textColor: string, textSize: ScriptSize, bgColor?: string, tooltip?: string) => {
       const c: TableCellData = { column, row, text, textColor, textSize };
       if (bgColor !== undefined) c.bgColor = bgColor;
       if (tooltip !== undefined) c.tooltip = tooltip;
       cells.push(c);
     };
-    const merged = (row: number, text: string, textColor: string, textSize: PineSize, bgColor?: string) => {
+    const merged = (row: number, text: string, textColor: string, textSize: ScriptSize, bgColor?: string) => {
       cell(0, row, text, textColor, textSize, bgColor);
       merges.push({ startColumn: 0, startRow: row, endColumn: 1, endRow: row });
     };

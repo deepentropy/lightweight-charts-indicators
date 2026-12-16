@@ -71,10 +71,10 @@ export const metadata = {
   overlay: true,
 };
 
-type PineMatrix = ReturnType<typeof matrix.new_matrix<number>>;
+type ScriptMatrix = ReturnType<typeof matrix.new_matrix<number>>;
 
 /** kernel_matrix(X1, X2, l): exp(-(x1 - x2)^2 / (2 * l^2)) */
-function kernelMatrix(x1: number[], x2: number[], l: number): PineMatrix {
+function kernelMatrix(x1: number[], x2: number[], l: number): ScriptMatrix {
   const km = matrix.new_matrix<number>(x1.length, x2.length, NaN);
   x1.forEach((a, i) => x2.forEach((b, j) => matrix.set(km, i, j, Math.exp(-Math.pow(a - b, 2) / (2.0 * Math.pow(l, 2))))));
   return km;
@@ -87,11 +87,11 @@ export function gprKernelRow(window: number, forecast: number, sigma: number): n
   const xtest = Array.from({ length: window + forecast }, (_, i) => i);
   const identity = matrix.new_matrix<number>(window, window, 0);
   for (let i = 0; i < window; i++) matrix.set(identity, i, i, 1);
-  const s = matrix.mult(identity, sigma * sigma) as PineMatrix;
+  const s = matrix.mult(identity, sigma * sigma) as ScriptMatrix;
   const kTrain = matrix.sum(kernelMatrix(xtrain, xtrain, window), s);
   const kInv = matrix.pinv(kTrain);
   const kStar = kernelMatrix(xtrain, xtest, window);
-  const prod = matrix.mult(matrix.transpose(kStar), kInv) as PineMatrix;
+  const prod = matrix.mult(matrix.transpose(kStar), kInv) as ScriptMatrix;
   const r = window + forecast - 1;
   return Array.from({ length: window }, (_, i) => matrix.get(prod, r, i));
 }

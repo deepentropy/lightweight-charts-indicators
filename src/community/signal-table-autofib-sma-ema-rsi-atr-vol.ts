@@ -44,7 +44,7 @@ import {
 } from 'oakscriptjs';
 import { hasCalendar, periodChanges } from '../anchor-period';
 import type {
-  BoxData, LabelData, LineDrawingData, MarkerData, PineSize, PolylineData, TableCellData, TableData, TablePosition,
+  BoxData, LabelData, LineDrawingData, MarkerData, ScriptSize, PolylineData, TableCellData, TableData, TablePosition,
 } from '../types';
 import { mintickOf, visibleRangeOf, type ChartContext } from '../chart-context';
 import {
@@ -509,7 +509,7 @@ export function calculate(bars: Bar[], inputs: Partial<MulticatorTableInputs> = 
     : cfg.tablePos === 'Middle Right' ? 'middle_right'
       : cfg.tablePos === 'Bottom Center' ? 'bottom_center'
         : cfg.tablePos === 'Bottom Left' ? 'bottom_left' : 'top_right';
-  const textSz: PineSize = cfg.tableSize === 'Large' ? 'large' : cfg.tableSize === 'Normal' ? 'normal' : 'small';
+  const textSz: ScriptSize = cfg.tableSize === 'Large' ? 'large' : cfg.tableSize === 'Normal' ? 'normal' : 'small';
 
   // ── Series ──
   const open = bars.map((b) => b.open);

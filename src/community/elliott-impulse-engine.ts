@@ -36,7 +36,7 @@ import {
   ta, str, color, Series, line, label, box, resetDrawings, setDrawingBar, varDrawing,
   type Box, type Label, type Line, type IndicatorResult, type InputConfig, type PlotConfig, type Bar,
 } from 'oakscriptjs';
-import type { AlertCall, BoxData, LabelData, LineDrawingData, PineSize, TableCellData, TableData, TablePosition } from '../types';
+import type { AlertCall, BoxData, LabelData, LineDrawingData, ScriptSize, TableCellData, TableData, TablePosition } from '../types';
 import type { StudyDrawingKind } from '../style-outputs';
 import { alertStates, type AlertConditionDecl, type AlertConditionState } from '../alert-states';
 import { barInterval, barTime } from '../bar-time';
@@ -326,10 +326,10 @@ const min2 = (a: number, b: number) => (isNaN(a) || isNaN(b) ? NaN : Math.min(a,
 /** Pine math.round: half away from zero */
 const round = (x: number) => Math.sign(x) * Math.round(Math.abs(x));
 
-const sizeFromString = (s: string): PineSize => (s === 'Tiny' ? 'tiny' : s === 'Small' ? 'small' : s === 'Normal' ? 'normal'
+const sizeFromString = (s: string): ScriptSize => (s === 'Tiny' ? 'tiny' : s === 'Small' ? 'small' : s === 'Normal' ? 'normal'
   : s === 'Large' ? 'large' : s === 'Huge' ? 'huge' : 'small');
 /** One step smaller: the dashboard version footer */
-const sizeDownFromString = (s: string): PineSize => (s === 'Tiny' ? 'tiny' : s === 'Small' ? 'tiny' : s === 'Normal' ? 'small'
+const sizeDownFromString = (s: string): ScriptSize => (s === 'Tiny' ? 'tiny' : s === 'Small' ? 'tiny' : s === 'Normal' ? 'small'
   : s === 'Large' ? 'normal' : s === 'Huge' ? 'large' : 'tiny');
 
 const POSITIONS: Record<string, TablePosition> = {
@@ -1317,7 +1317,7 @@ export function calculate(
     const critStr = isNaN(critLevelLast) ? '—' : str.tostring(critLevelLast, 'mintick', MINTICK);
     const critCol = isNaN(critLevelLast) ? TEXT_MUTED : BEAR_TEXT;
     const cells: TableCellData[] = [];
-    const cell = (column: number, row: number, text: string, textColor: string, textSize: PineSize, extra: Partial<TableCellData> = {}) =>
+    const cell = (column: number, row: number, text: string, textColor: string, textSize: ScriptSize, extra: Partial<TableCellData> = {}) =>
       cells.push({ column, row, text, textColor, textSize, ...extra });
     cell(0, 0, '◆ EIE', HEADER_TEXT, dashFontSize, { bgColor: HEADER_BG, textHAlign: 'center' });
     cell(0, 1, 'State', TEXT_MUTED, dashFontSize, { tooltip: 'Current phase of the impulse count state machine' });
@@ -1359,7 +1359,7 @@ export function calculate(
   }));
   const labels: LabelData[] = label.all().filter((l) => !isNaN(l.x) && !isNaN(l.y)).map((l) => ({
     time: T(l.x), price: l.y, text: l.text ?? '', color: String(l.color ?? 'transparent'), textColor: String(l.textcolor ?? '#FFFFFF'),
-    style: l.style as LabelData['style'], size: l.size as PineSize, ...(l.tooltip ? { tooltip: l.tooltip } : {}),
+    style: l.style as LabelData['style'], size: l.size as ScriptSize, ...(l.tooltip ? { tooltip: l.tooltip } : {}),
   }));
   const boxes: BoxData[] = box.all().filter((b) => !isNaN(b.left) && !isNaN(b.top) && !isNaN(b.bottom)).map((b) => ({
     time1: T(b.left), price1: b.top, time2: T(b.right), price2: b.bottom, bgColor: String(b.bgcolor ?? 'transparent'),

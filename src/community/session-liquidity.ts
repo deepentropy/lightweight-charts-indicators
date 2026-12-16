@@ -22,7 +22,7 @@ import {
   ta, str, time, timeframe, color, line, label, resetDrawings, setDrawingBar, varDrawing, getSourceSeries,
   type Bar, type IndicatorResult, type InputConfig, type Label, type Line, type PlotConfig,
 } from 'oakscriptjs';
-import type { LabelData, LineDrawingData, PineSize } from '../types';
+import type { LabelData, LineDrawingData, ScriptSize } from '../types';
 import type { StudyDrawingKind } from '../style-outputs';
 import { barInterval, barTime } from '../bar-time';
 import { chartTimeframe } from '../anchor-period';
@@ -193,8 +193,8 @@ const LABEL_BG = String(color.new('#131722', 100));
 
 const lineStyleOf = (s: string): 'solid' | 'dotted' | 'dashed' =>
   s === 'dotted (┈)' ? 'dotted' : s === 'dashed (╌)' ? 'dashed' : 'solid';
-const textSizeOf = (s: string): PineSize =>
-  (({ Tiny: 'tiny', Small: 'small', Normal: 'normal', Large: 'large', Huge: 'huge', Auto: 'auto' }) as Record<string, PineSize>)[s];
+const textSizeOf = (s: string): ScriptSize =>
+  (({ Tiny: 'tiny', Small: 'small', Normal: 'normal', Large: 'large', Huge: 'huge', Auto: 'auto' }) as Record<string, ScriptSize>)[s];
 
 export function calculate(
   bars: Bar[],
@@ -344,7 +344,7 @@ export function calculate(
     .filter((l) => !Number.isNaN(l.x) && !Number.isNaN(l.y))
     .map((l) => ({
       time: T(l.x), price: l.y, text: l.text ?? '', color: LABEL_BG, textColor: String(l.textcolor),
-      size: l.size as PineSize, tooltip: l.tooltip ?? '',
+      size: l.size as ScriptSize, tooltip: l.tooltip ?? '',
     }));
 
   return {

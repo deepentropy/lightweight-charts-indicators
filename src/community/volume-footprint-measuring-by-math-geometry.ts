@@ -235,18 +235,18 @@ export const inputConfig: InputConfig[] = [
 
 const COL_FWD = '#2979FF';
 const COL_REV = '#FF1744';
-const PINE_BLUE = '#2962FF';
+const DRAWING_BLUE = '#2962FF';
 
 export const plotConfig: PlotConfig[] = [
   { id: 'plot0', title: 'Buy Volume', color: COL_FWD, lineWidth: 1, display: 'data_window', editable: false },
   { id: 'plot1', title: 'Sell Volume', color: COL_REV, lineWidth: 1, display: 'data_window', editable: false },
-  { id: 'plot2', title: 'Total Volume', color: PINE_BLUE, lineWidth: 1, display: 'data_window', editable: false },
+  { id: 'plot2', title: 'Total Volume', color: DRAWING_BLUE, lineWidth: 1, display: 'data_window', editable: false },
   { id: 'plot3', title: 'Buy Share %', color: COL_FWD, lineWidth: 1, display: 'data_window', editable: false },
   { id: 'plot4', title: 'Sell Share %', color: COL_REV, lineWidth: 1, display: 'data_window', editable: false },
-  { id: 'plot5', title: 'Residual PPM', color: PINE_BLUE, lineWidth: 1, display: 'data_window', editable: false },
-  { id: 'plot6', title: 'Balance Tilt %', color: PINE_BLUE, lineWidth: 1, display: 'data_window', editable: false },
-  { id: 'plot7', title: 'Dashboard POC', color: PINE_BLUE, lineWidth: 1, display: 'data_window', editable: false },
-  { id: 'plot8', title: 'Chart POC', color: PINE_BLUE, lineWidth: 1, display: 'data_window', editable: false },
+  { id: 'plot5', title: 'Residual PPM', color: DRAWING_BLUE, lineWidth: 1, display: 'data_window', editable: false },
+  { id: 'plot6', title: 'Balance Tilt %', color: DRAWING_BLUE, lineWidth: 1, display: 'data_window', editable: false },
+  { id: 'plot7', title: 'Dashboard POC', color: DRAWING_BLUE, lineWidth: 1, display: 'data_window', editable: false },
+  { id: 'plot8', title: 'Chart POC', color: DRAWING_BLUE, lineWidth: 1, display: 'data_window', editable: false },
 ];
 
 export const drawingKinds: StudyDrawingKind[] = ['line', 'label', 'polyline', 'table'];

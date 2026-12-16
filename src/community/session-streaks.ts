@@ -28,7 +28,7 @@ import {
   ta, Series, color, str, array, line, label, resetDrawings, setDrawingBar, timeframe,
   type Line, type Label, type IndicatorResult, type InputConfig, type PlotConfig, type Bar,
 } from 'oakscriptjs';
-import type { LabelData, LineDrawingData, TableCellData, TableData, TableMergeData, PineSize } from '../types';
+import type { LabelData, LineDrawingData, TableCellData, TableData, TableMergeData, ScriptSize } from '../types';
 import type { ChartContext } from '../chart-context';
 import { lastBarConfirmedOf } from '../chart-context';
 import { chartTimeframe, periodStarts, sessionFlags } from '../anchor-period';
@@ -157,7 +157,7 @@ export function calculate(
   const streak = { bias: '', number: 0 };
   let wasLastBullish = true;
 
-  const sizeOf: Record<Size, PineSize> = { Tiny: 'tiny', Small: 'small', Normal: 'normal', Large: 'large', Huge: 'huge' };
+  const sizeOf: Record<Size, ScriptSize> = { Tiny: 'tiny', Small: 'small', Normal: 'normal', Large: 'large', Huge: 'huge' };
   const dashSize = sizeOf[cfg.dashboardSize];
   const position = cfg.dashboardPosition === 'Bottom Right' ? 'bottom_right' : cfg.dashboardPosition === 'Bottom Left' ? 'bottom_left' : 'top_right';
   const cells = new Map<string, TableCellData>();

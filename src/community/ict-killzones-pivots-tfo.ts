@@ -50,7 +50,7 @@ import { chartTimeframe, hasCalendar, periodChanges } from '../anchor-period';
 import { backgroundColorOf, foregroundColorOf, mintickOf, type ChartContext } from '../chart-context';
 import { createBarRun, fullResult, type BarRunState, type BarStudy, type IndicatorRun } from '../live-run';
 import type {
-  AlertCall, BoxData, LabelData, LabelStyle, LineDrawingData, MarkerData, PineSize, TableCellData, TableData, TablePosition,
+  AlertCall, BoxData, LabelData, LabelStyle, LineDrawingData, MarkerData, ScriptSize, TableCellData, TableData, TablePosition,
 } from '../types';
 
 /** The original makes alert() calls */
@@ -362,7 +362,7 @@ interface Ln {
 interface Bx { left: number; top: number; right: number; bottom: number; border: string; bg: string; dead: boolean }
 interface Lb {
   x: number; y: number; byTime: boolean; text: string; color: string; textColor: string; style: LabelStyle;
-  size: PineSize; tooltip: string; dead: boolean;
+  size: ScriptSize; tooltip: string; dead: boolean;
 }
 
 /** Live drawings of one kind: above max + 5 objects the oldest are deleted until max remain */
@@ -527,8 +527,8 @@ function study(inputs: Partial<IctKillzonesPivotsTfoInputs>): BarStudy<IctRun, R
   const labelRight = cfg.label_right === 'Right';
   const extCurrent = cfg.ext_which === 'Most Recent';
   const extPast = cfg.ext_pivots === 'Past Mitigation';
-  const lblSize = cfg.lbl_size.toLowerCase() as PineSize;
-  const dataSize = cfg.data_size.toLowerCase() as PineSize;
+  const lblSize = cfg.lbl_size.toLowerCase() as ScriptSize;
+  const dataSize = cfg.data_size.toLowerCase() as ScriptSize;
   const kzpStyle = lineType(cfg.kzp_style);
   const kzmStyle = lineType(cfg.kzm_style);
   const lvStyle = lineType(cfg.lv_style);

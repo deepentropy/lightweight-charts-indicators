@@ -42,10 +42,10 @@ export const inputConfig: InputConfig[] = [
 ];
 
 /** Pine default plot colour */
-const PINE_BLUE = '#2962FF';
+const DRAWING_BLUE = '#2962FF';
 
 export const plotConfig: PlotConfig[] = [
-  { id: 'plot0', title: 'Plot', color: PINE_BLUE, lineWidth: 1 },
+  { id: 'plot0', title: 'Plot', color: DRAWING_BLUE, lineWidth: 1 },
   { id: 'plot1', title: 'EMA 15', color: color.blue, lineWidth: 1 },
   { id: 'plot2', title: 'RSI Value', color: color.purple, lineWidth: 1, display: 'none' },
 ];

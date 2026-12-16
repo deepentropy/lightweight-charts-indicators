@@ -34,14 +34,14 @@ export const inputConfig: InputConfig[] = [
 ];
 
 /** Pine default plot colour (plots without a colour) */
-const PINE_BLUE = '#2962FF';
+const DRAWING_BLUE = '#2962FF';
 
 export const plotConfig: PlotConfig[] = [
   { id: 'plot0', title: 'Fisher', color: String(color.new(color.blue, 0)), lineWidth: 2 },
   { id: 'plot1', title: 'Trigger', color: String(color.new(color.orange, 0)), lineWidth: 1 },
   // fill(plot(fish1), plot(fish2), ...): plots without a colour, drawn with the Pine default colour
-  { id: 'plot2', title: 'Fisher (fill)', color: PINE_BLUE, lineWidth: 1 },
-  { id: 'plot3', title: 'Trigger (fill)', color: PINE_BLUE, lineWidth: 1 },
+  { id: 'plot2', title: 'Fisher (fill)', color: DRAWING_BLUE, lineWidth: 1 },
+  { id: 'plot3', title: 'Trigger (fill)', color: DRAWING_BLUE, lineWidth: 1 },
 ];
 
 export const metadata = {

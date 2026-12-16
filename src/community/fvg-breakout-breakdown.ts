@@ -42,7 +42,7 @@ const gt = (a: number, b: number) => a - b > EPS;
 const lt = (a: number, b: number) => b - a > EPS;
 
 /** Pine default plotshape text colour */
-const PINE_BLUE = '#2962FF';
+const DRAWING_BLUE = '#2962FF';
 
 /** timestamp("2024-01-01 15:59 +0000") and timestamp("2024-01-04 00:00 +0000"), in seconds (bar time unit) */
 const FRIDAY_CLOSE_TIME = Date.UTC(2024, 0, 1, 15, 59) / 1000;
@@ -102,11 +102,11 @@ function study(): BarStudy<FvgRun, Result> {
       // plotshape(freshBreakout, location.belowbar, color.purple, shape.labelup, text = "BUY"): default text colour
       if (freshBreakout) {
         s.markers.push({ time: b.time, position: 'belowBar', shape: 'labelUp', color: color.purple, text: 'BUY',
-          textColor: PINE_BLUE, size: 'auto', id: 'shape2' });
+          textColor: DRAWING_BLUE, size: 'auto', id: 'shape2' });
       }
       if (freshBreakdown) {
         s.markers.push({ time: b.time, position: 'aboveBar', shape: 'labelDown', color: color.red, text: 'SELL',
-          textColor: PINE_BLUE, size: 'auto', id: 'shape3' });
+          textColor: DRAWING_BLUE, size: 'auto', id: 'shape3' });
       }
       s.highData[i] = { time: b.time, value: val(nwogHigh), color: color.green };
       s.lowData[i] = { time: b.time, value: val(nwogLow), color: color.red };

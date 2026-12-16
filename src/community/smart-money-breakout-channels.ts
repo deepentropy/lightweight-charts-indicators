@@ -51,7 +51,7 @@ import {
   ta, Series, color, math, str, timeframe, callsite, barTime, box, line, resetDrawings, setDrawingBar,
   type Box, type Line, type IndicatorResult, type InputConfig, type PlotConfig, type Bar,
 } from 'oakscriptjs';
-import type { BoxData, LabelData, LineDrawingData, MarkerData, PineSize, PlotCandleData, TableData } from '../types';
+import type { BoxData, LabelData, LineDrawingData, MarkerData, ScriptSize, PlotCandleData, TableData } from '../types';
 import { chartTimeframe } from '../anchor-period';
 import { foregroundColorOf, type ChartContext } from '../chart-context';
 import { upDownVolumeOfChartBars } from '../lower-tf-volume';
@@ -408,7 +408,7 @@ export function calculate(
     ...(bandBoxes.has(b) ? { text: b.text ?? '' } : {}),
     // the text design is set together with a text that is not empty
     ...(b.text_halign === 'right'
-      ? { textHAlign: 'right' as const, textColor: String(b.text_color), textSize: b.text_size as PineSize }
+      ? { textHAlign: 'right' as const, textColor: String(b.text_color), textSize: b.text_size as ScriptSize }
       : {}),
   }));
   const lineOut: LineDrawingData[] = line.all().map((ln) => ({

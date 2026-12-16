@@ -31,7 +31,7 @@ import {
   ta, Series, color, compare, math, str, line, box, label, resetDrawings, setDrawingBar,
   type Line, type IndicatorResult, type InputConfig, type PlotConfig, type Bar,
 } from 'oakscriptjs';
-import type { BarColorData, BoxData, LabelData, LabelStyle, LineDrawingData, PineSize, PolylineData } from '../types';
+import type { BarColorData, BoxData, LabelData, LabelStyle, LineDrawingData, ScriptSize, PolylineData } from '../types';
 import { foregroundColorOf, lastBarConfirmedOf, type ChartContext } from '../chart-context';
 
 type TextSize = 'Tiny' | 'Small' | 'Normal' | 'Large' | 'Huge';
@@ -242,10 +242,10 @@ interface RawBox {
   left: number; right: number; top: number; bottom: number; border: string; bg: string; width?: number; extend?: 'right';
 }
 interface RawLabel {
-  x: number; y: number; text: string; color: string; textColor?: string; style: LabelStyle; size: PineSize; index?: boolean;
+  x: number; y: number; text: string; color: string; textColor?: string; style: LabelStyle; size: ScriptSize; index?: boolean;
 }
 
-const txSz = (s: string): PineSize => s.toLowerCase() as PineSize;
+const txSz = (s: string): ScriptSize => s.toLowerCase() as ScriptSize;
 
 /** Pine `c ? a : b` on the mitigation method (an unknown method gives na: false) */
 function below(method: Mitigation, o: number, c: number, l: number, level: number, avg: number): boolean {
@@ -1026,7 +1026,7 @@ export function calculate(
   }));
   const labels: LabelData[] = label.all().filter((l) => ok(l.x, l.y) && (l.xloc !== 'bar_index' || l.x >= 0)).map((l) => ({
     time: l.xloc === 'bar_index' ? (bars[l.x].time as number) : tOut(l.x), price: l.y, text: l.text ?? '', color: String(l.color),
-    ...(l.textcolor !== undefined ? { textColor: String(l.textcolor) } : {}), style: l.style as LabelStyle, size: l.size as PineSize,
+    ...(l.textcolor !== undefined ? { textColor: String(l.textcolor) } : {}), style: l.style as LabelStyle, size: l.size as ScriptSize,
   }));
 
   return {

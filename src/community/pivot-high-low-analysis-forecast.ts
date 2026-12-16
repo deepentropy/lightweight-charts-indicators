@@ -18,7 +18,7 @@
 
 import {
   ta, str, Series, line, label, resetDrawings, setDrawingBar, drawingOutputs,
-  type Bar, type IndicatorResult, type InputConfig, type Line, type PlotConfig, type PineSize, type TablePosition,
+  type Bar, type IndicatorResult, type InputConfig, type Line, type PlotConfig, type ScriptSize, type TablePosition,
 } from 'oakscriptjs';
 import type { TableData } from '../types';
 import type { StudyDrawingKind } from '../style-outputs';
@@ -171,7 +171,7 @@ export function calculate(bars: Bar[], inputs: Partial<PivotHighLowAnalysisForec
   const position: TablePosition = cfg.dashLoc === 'Top Left' ? 'top_left'
     : cfg.dashLoc === 'Bottom Left' ? 'bottom_left'
       : cfg.dashLoc === 'Top Right' ? 'top_right' : 'bottom_right';
-  const textSize: PineSize = cfg.textSize === 'Tiny' ? 'tiny'
+  const textSize: ScriptSize = cfg.textSize === 'Tiny' ? 'tiny'
     : cfg.textSize === 'Small' ? 'small'
       : cfg.textSize === 'Normal' ? 'normal' : 'large';
   const tables: TableData[] = [];

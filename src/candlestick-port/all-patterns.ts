@@ -61,7 +61,7 @@ const FAMILY_DEFAULTS: ReadonlyArray<readonly [string, boolean]> = [
 ];
 
 /** Pattern names in the order the composite evaluates them (and creates their labels). */
-const PINE_ORDER: readonly string[] = [
+const PATTERN_ORDER: readonly string[] = [
   'On Neck - Bearish',
   'Rising Window - Bullish',
   'Falling Window - Bearish',
@@ -108,7 +108,7 @@ const PINE_ORDER: readonly string[] = [
   'Kicking - Bearish',
 ];
 
-const PATTERNS: readonly PatternDef[] = PINE_ORDER.map((name) => {
+const PATTERNS: readonly PatternDef[] = PATTERN_ORDER.map((name) => {
   const def = getPattern(name);
   if (!def) throw new Error(`candlestick-port: unknown pattern ${name}`);
   return def;

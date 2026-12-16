@@ -30,7 +30,7 @@
  */
 
 import { taStep, str, color, math, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';
-import type { LabelData, LineDrawingData, MarkerData, PineSize, TableCellData, TableData, TableMergeData, TablePosition } from '../types';
+import type { LabelData, LineDrawingData, MarkerData, ScriptSize, TableCellData, TableData, TableMergeData, TablePosition } from '../types';
 import { foregroundColorOf, type ChartContext } from '../chart-context';
 import { createBarRun, fullResult, type BarRunState, type BarStudy, type IndicatorRun } from '../live-run';
 
@@ -704,7 +704,7 @@ function study(inputs: Partial<SignalForgeInputs>): BarStudy<SignalForgeRun, Res
       const { ind, main, netProfitPct, grossProfit, grossLoss, bullArr, bearArr, longCond, shortCond } = s.vars;
 
       // ── Dashboards (tables of the last bar) ──
-      const sizeOf: Record<string, PineSize> = { Tiny: 'tiny', Small: 'small', Normal: 'normal', Large: 'large', Huge: 'huge' };
+      const sizeOf: Record<string, ScriptSize> = { Tiny: 'tiny', Small: 'small', Normal: 'normal', Large: 'large', Huge: 'huge' };
       const textSize = sizeOf[cfg.dashboardSize];
       const tableOf = (position: string, columns: number, rows: number): TableData & { merges: TableMergeData[] } => ({
         position: cornerOf(position), columns, rows, cells: [], merges: [],

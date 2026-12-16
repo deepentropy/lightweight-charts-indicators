@@ -50,7 +50,7 @@ import {
   chartSessions, periodTime, type Label, type SessionContext, type IndicatorResult, type InputConfig, type PlotConfig,
   type Bar,
 } from 'oakscriptjs';
-import type { BgColorData, LineDrawingData, LabelData, PineSize } from '../types';
+import type { BgColorData, LineDrawingData, LabelData, ScriptSize } from '../types';
 import { chartTimeframe, hasCalendar, periodStarts, securityBars } from '../anchor-period';
 import { mintickOf, nowOf, timezoneOf, type ChartContext } from '../chart-context';
 import { alertStates, type AlertConditionDecl, type AlertConditionState } from '../alert-states';
@@ -310,7 +310,7 @@ const WEEKDAYS = ':23456';
 const MAX_LABELS = 50;
 const ONE_DAY = 1000 * 60 * 60 * 24;
 
-interface ScriptLabel { time: number; price: number; text: string; style: 'label_up' | 'none'; textColor?: string; size?: PineSize; noColor: boolean }
+interface ScriptLabel { time: number; price: number; text: string; style: 'label_up' | 'none'; textColor?: string; size?: ScriptSize; noColor: boolean }
 /** A label of the script and its object in the drawing registry (count limit, deletes) */
 type RegisteredLabel = ScriptLabel & { ref: Label };
 
@@ -362,7 +362,7 @@ export function calculate(
   const info = period === '' ? null : timeframe.info(period);
   const col = (name: string) => COLORS[name] ?? COLORS.black;
   const style = (name: string): StyleName => (name === 'dashed' || name === 'dotted' ? name : 'solid');
-  const size = (name: string): PineSize => (SIZES.includes(name) ? name as PineSize : 'normal');
+  const size = (name: string): ScriptSize => (SIZES.includes(name) ? name as ScriptSize : 'normal');
 
   // ADR reset period: `if (dayofweek.sunday)` and `if (dayofweek.saturday)` test constants: 2 days are always added
   const dailyAdr = Math.trunc(cfg.dailyAdrUser) + 2;
@@ -457,7 +457,7 @@ export function calculate(
     const back = period === '1' ? 180 : period === '3' ? 60 : period === '5' ? 36 : period === '15' ? 12 : period === '60' ? 3 : 12;
     return timeAt(i - back);
   };
-  const rangeLabel = (i: number, s: typeof asian, text: string, textColor: string, labelSize: PineSize) => {
+  const rangeLabel = (i: number, s: typeof asian, text: string, textColor: string, labelSize: ScriptSize) => {
     addLabel({ time: labelOffset(i), price: s.prevLow, text, style: 'label_up', textColor, size: labelSize, noColor: true });
   };
 

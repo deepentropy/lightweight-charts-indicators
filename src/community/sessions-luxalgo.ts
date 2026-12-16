@@ -33,7 +33,7 @@ import {
   box, label, line, color, str, time as pineTime, timeframe, resetDrawings, setDrawingBar, varDrawing, type DrawingVariable,
   type IndicatorResult, type InputConfig, type PlotConfig, type Bar,
 } from 'oakscriptjs';
-import type { MarkerData, LineDrawingData, BoxData, LabelData, TableData, TableCellData, TableMergeData, PineSize } from '../types';
+import type { MarkerData, LineDrawingData, BoxData, LabelData, TableData, TableCellData, TableMergeData, ScriptSize } from '../types';
 import { chartTimeframe } from '../anchor-period';
 import { mintickOf, timezoneOf, type ChartContext } from '../chart-context';
 
@@ -362,7 +362,7 @@ export function calculate(
   const advanced = cfg.dashboard && cfg.advancedDashboard;
   const columnCount = cfg.advancedDashboard ? 5 : 2;
   const lastColumn = columnCount - 1;
-  const textSize = cfg.dashboardSize.toLowerCase() as PineSize;
+  const textSize = cfg.dashboardSize.toLowerCase() as ScriptSize;
   const cells = new Map<string, TableCellData>();
   const merges: TableMergeData[] = [];
   const cell = (column: number, row: number, text: string, textColor: string = DATA,

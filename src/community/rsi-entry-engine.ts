@@ -29,7 +29,7 @@ import {
   ta, Series, getSourceSeries, color, math, str, barTime,
   type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type FillConfig, type Bar, type SourceType,
 } from 'oakscriptjs';
-import type { BgColorData, BoxData, LabelData, LabelStyle, LineDrawingData, PineSize, TableCellData, TableData, TablePosition } from '../types';
+import type { BgColorData, BoxData, LabelData, LabelStyle, LineDrawingData, ScriptSize, TableCellData, TableData, TablePosition } from '../types';
 import { lastBarConfirmedOf, mintickOf, type ChartContext } from '../chart-context';
 import { alertStates, crossedOver, crossedUnder, type AlertConditionDecl, type AlertConditionState } from '../alert-states';
 
@@ -338,7 +338,7 @@ export function calculate(
     index: number, price: number, text: string, style: LabelStyle, bg: string, tooltip: string, overlay: boolean,
   ) => {
     labels.push({
-      time: barTime(bars, index), price, text, style, color: bg, textColor: CLR_TEXT, size: labelSize as PineSize,
+      time: barTime(bars, index), price, text, style, color: bg, textColor: CLR_TEXT, size: labelSize as ScriptSize,
       textFormatting: BOLD_ITALIC, tooltip, ...(overlay ? { forceOverlay: true } : {}),
     });
     if (labels.length > MAX_LABELS + 5) labels = labels.slice(labels.length - MAX_LABELS);
@@ -462,7 +462,7 @@ export function calculate(
   // Status panel: var table, filled on the last bar
   const panelPos = ({ 'Top Left': 'top_left', 'Bottom Right': 'bottom_right', 'Bottom Left': 'bottom_left' } as Record<string, TablePosition>)[cfg.panelPosition]
     ?? 'top_right';
-  const panelSize: PineSize = cfg.panelTextSize === 'Tiny' ? 'tiny' : cfg.panelTextSize === 'Normal' ? 'normal' : 'small';
+  const panelSize: ScriptSize = cfg.panelTextSize === 'Tiny' ? 'tiny' : cfg.panelTextSize === 'Normal' ? 'normal' : 'small';
   const cells: TableCellData[] = [];
   if (n > 0) {
     const last = n - 1;

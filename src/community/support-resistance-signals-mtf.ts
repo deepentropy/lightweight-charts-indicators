@@ -33,7 +33,7 @@
  */
 
 import { ta, str, compare, Series, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';
-import type { AlertCall, LabelData, LineDrawingData, BoxData, PineSize } from '../types';
+import type { AlertCall, LabelData, LineDrawingData, BoxData, ScriptSize } from '../types';
 import { barInterval, barTime } from '../bar-time';
 import { mintickOf, tickerOf, type ChartContext } from '../chart-context';
 import { chartTimeframe } from '../anchor-period';
@@ -199,7 +199,7 @@ export const metadata = {
 /** A box / line / label as Pine keeps it: x coordinates are bar indexes */
 interface Bx { left: number; top: number; right: number; bottom: number; bg: string; deleted: boolean }
 interface Ln { x1: number; y1: number; x2: number; y2: number; color: string; width: number; deleted: boolean }
-interface Lb { x: number; y: number; text: string; color: string; style: 'label_up' | 'label_down'; textColor: string; size: PineSize; tooltip: string }
+interface Lb { x: number; y: number; text: string; color: string; style: 'label_up' | 'label_down'; textColor: string; size: ScriptSize; tooltip: string }
 /** Pine type SnR: zone box, manipulation box, level line, breakout / test / retest / manipulation status, margin */
 interface SnR { bx: Bx | null; lq: Bx | null; ln: Ln | null; b: boolean; t: boolean; r: boolean; l: boolean; m: number }
 
@@ -209,7 +209,7 @@ const pmin = (a: number, b: number) => (Number.isNaN(a) || Number.isNaN(b) ? NaN
 const { gt, lt, ge, le, ne, eq } = compare;
 
 /** Pine f_getSize */
-function labelSize(s: string): PineSize {
+function labelSize(s: string): ScriptSize {
   switch (s) {
     case 'Tiny': return 'tiny';
     case 'Small': return 'small';

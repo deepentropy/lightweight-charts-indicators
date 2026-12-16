@@ -24,7 +24,7 @@
  */
 
 import {
-  box, timeframe as pineTimeframe, heikinAshi, resetDrawings, setDrawingBar, varDrawing, drawingOutputs,
+  box, timeframe as scriptTimeframe, heikinAshi, resetDrawings, setDrawingBar, varDrawing, drawingOutputs,
   type Bar, type Box, type IndicatorResult, type InputConfig, type PlotConfig,
 } from 'oakscriptjs';
 import { chartTimeframe, higherTimeframeBars, periodChanges } from '../anchor-period';
@@ -115,8 +115,8 @@ const lt = (a: number, b: number) => b - a > 1e-10;
 
 /** selectAutoTimeframe() */
 function selectAutoTimeframe(chartTf: string): string {
-  const info = pineTimeframe.info(chartTf);
-  const secondsInTF = pineTimeframe.in_seconds(chartTf);
+  const info = scriptTimeframe.info(chartTf);
+  const secondsInTF = scriptTimeframe.in_seconds(chartTf);
   if (info.isseconds) return '120';
   if (secondsInTF < 86400) return '1440';
   if (secondsInTF < 604800) return '1W';
@@ -192,8 +192,8 @@ export function calculate(bars: Bar[], inputs: Partial<MultiTimePeriodChartsInpu
     // bar of a period gets that period's bar and the bar before it
     let htf: Bar[];
     let group: number[];
-    const tfSeconds = pineTimeframe.in_seconds(tf.trim() === '' ? chartTf : tf);
-    const chartSeconds = chartTf === '' ? tfSeconds : pineTimeframe.in_seconds(chartTf);
+    const tfSeconds = scriptTimeframe.in_seconds(tf.trim() === '' ? chartTf : tf);
+    const chartSeconds = chartTf === '' ? tfSeconds : scriptTimeframe.in_seconds(chartTf);
     if (tfSeconds === chartSeconds) {
       htf = bars;
       group = bars.map((_, i) => i);

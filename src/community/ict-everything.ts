@@ -34,7 +34,7 @@ import {
   drawingOutputs, type Line, type Label, type Box, type Linefill, type IndicatorResult, type InputConfig,
   type PlotConfig, type Bar,
 } from 'oakscriptjs';
-import type { BoxData, LabelData, LineDrawingData, LinefillData, MarkerData, PineSize, TableCellData, TableData, TablePosition } from '../types';
+import type { BoxData, LabelData, LineDrawingData, LinefillData, MarkerData, ScriptSize, TableCellData, TableData, TablePosition } from '../types';
 import { chartTimeframe, periodStarts } from '../anchor-period';
 import {
   currencyOf, lastBarConfirmedOf, mintickOf, nowOf, symbolTypeOf, timezoneOf, type ChartContext,
@@ -570,7 +570,7 @@ const widthOf = (w: string) => (w === '1px' ? 1 : w === '2px' ? 2 : w === '3px' 
 const placeOf = (p: string): TablePosition => (p === 'Top Left' ? 'top_left' : p === 'Top Center' ? 'top_center'
   : p === 'Top Right' ? 'top_right' : p === 'Middle Left' ? 'middle_left' : p === 'Middle Right' ? 'middle_right'
     : p === 'Bottom Left' ? 'bottom_left' : p === 'Bottom Center' ? 'bottom_center' : 'bottom_right');
-const sizeOf = (s: string): PineSize => (s === 'Auto' ? 'auto' : s === 'Tiny' ? 'tiny' : s === 'Small' ? 'small'
+const sizeOf = (s: string): ScriptSize => (s === 'Auto' ? 'auto' : s === 'Tiny' ? 'tiny' : s === 'Small' ? 'small'
   : s === 'Normal' ? 'normal' : s === 'Large' ? 'large' : 'huge');
 
 /** math.round(str.tonumber(str.substring(session, from, to))): na when the text is not a number */

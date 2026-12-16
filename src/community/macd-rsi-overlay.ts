@@ -20,7 +20,7 @@
  */
 
 import { taCore, math, color, compare, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';
-import type { TableData, TablePosition, PineSize } from '../types';
+import type { TableData, TablePosition, ScriptSize } from '../types';
 import { backgroundColorOf, type ChartContext } from '../chart-context';
 import { alertStates, crossedOver, crossedUnder, type AlertConditionDecl, type AlertConditionState } from '../alert-states';
 
@@ -164,7 +164,7 @@ export function calculate(
     const trendCol = bull && bear ? color.orange : bull ? color.lime : '#FF5252';
     table.cells.push({
       column: 0, row: 0, text: h1, textColor: '#FFFFFF', bgColor: String(color.new(trendCol, 30)),
-      textSize: cfg.tableSize as PineSize,
+      textSize: cfg.tableSize as ScriptSize,
     });
   }
 

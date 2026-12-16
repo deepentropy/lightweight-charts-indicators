@@ -35,7 +35,7 @@ import {
   ta, str, math, array, color, Series, barInterval, barTime, line, label, linefill, resetDrawings, setDrawingBar,
   type IndicatorResult, type InputConfig, type PlotConfig, type Bar,
 } from 'oakscriptjs';
-import type { AlertCall, LabelData, LabelStyle, LineDrawingData, LinefillData, PineSize, TableCellData, TableData } from '../types';
+import type { AlertCall, LabelData, LabelStyle, LineDrawingData, LinefillData, ScriptSize, TableCellData, TableData } from '../types';
 
 type Target1 = '.382 AD' | '.5 AD' | '.618 AD' | '.382 XA' | '.5 XA' | '.618 XA' | '1.272 XA' | '1.618 XA' | '.382 CD' | '.5 CD'
   | '.618 CD' | '1.272 CD' | '1.618 CD' | 'A' | 'B' | 'C';
@@ -606,7 +606,7 @@ export function calculate(
   const deleteLine = (l: Ln | null) => {
     if (l) line.delete(l);
   };
-  const newLabel = (x: number, y: number, text: string, style: LabelStyle, css: string, textColor: string, size: PineSize, tooltip = ''): Lb =>
+  const newLabel = (x: number, y: number, text: string, style: LabelStyle, css: string, textColor: string, size: ScriptSize, tooltip = ''): Lb =>
     label.new(Math.trunc(x), y, text, 'bar_index', 'price', css, style, textColor, size, undefined, tooltip);
   const deleteLabel = (l: Lb | null) => {
     if (l) label.delete(l);
@@ -1688,7 +1688,7 @@ export function calculate(
       .map((f) => ({ line1: outLine(f.line1), line2: outLine(f.line2), color: String(f.color) })),
     labels: label.all().filter((l) => !na(l.x) && !na(l.y)).map((l) => ({
       time: T(l.x), price: l.y, text: l.text ?? '', color: String(l.color), textColor: String(l.textcolor),
-      style: l.style as LabelStyle, size: l.size as PineSize,
+      style: l.style as LabelStyle, size: l.size as ScriptSize,
       ...(l.tooltip ? { tooltip: l.tooltip } : {}),
     })),
     tables,

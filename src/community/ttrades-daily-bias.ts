@@ -32,7 +32,7 @@
  */
 
 import { chartSessions, color, periodTime, str, timeframe, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SessionContext } from 'oakscriptjs';
-import type { AlertCall, LabelData, LineDrawingData, MarkerData, PineSize, TableCellData, TablePosition } from '../types';
+import type { AlertCall, LabelData, LineDrawingData, MarkerData, ScriptSize, TableCellData, TablePosition } from '../types';
 import { type AlertConditionDecl, type AlertConditionState } from '../alert-states';
 import { chartTimeframe, hasCalendar } from '../anchor-period';
 import { backgroundColorOf, foregroundColorOf, type ChartContext } from '../chart-context';
@@ -522,7 +522,7 @@ function study(inputs: Partial<TtradesDailyBiasInputs>): BarStudy<TtradesRun, Re
       const { dInfo, wInfo, dLevels, wLevels, lineCount, labelCount } = s.vars;
       // Table (cells are set on the last bar)
       const position = cfg.tblLoc.toLowerCase().replace(' ', '_') as TablePosition;
-      const textSize = cfg.tblSize.toLowerCase() as PineSize;
+      const textSize = cfg.tblSize.toLowerCase() as ScriptSize;
       const cells: TableCellData[] = [];
       if (n > 0) {
         const cell = (column: number, row: number, text: string, bgColor?: string) => {

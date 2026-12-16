@@ -32,14 +32,14 @@ export const inputConfig: InputConfig[] = [
 ];
 
 /** Pine default plot colour (the SMI plot has no colour argument) */
-const PINE_BLUE = '#2962FF';
+const DRAWING_BLUE = '#2962FF';
 /** Pine v1 colour constants */
 const RED = '#FF0000';
 const GREEN = '#008000';
 const BLUE = '#0000FF';
 
 export const plotConfig: PlotConfig[] = [
-  { id: 'plot0', title: 'Stochastic Momentum Index', color: PINE_BLUE, lineWidth: 1 },
+  { id: 'plot0', title: 'Stochastic Momentum Index', color: DRAWING_BLUE, lineWidth: 1 },
   { id: 'plot1', title: 'SMI Signal Line', color: RED, lineWidth: 1 },
   { id: 'plot2', title: 'Over Bought', color: RED, lineWidth: 1 },
   { id: 'plot3', title: 'Over Sold', color: GREEN, lineWidth: 1 },

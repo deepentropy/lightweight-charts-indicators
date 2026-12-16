@@ -32,7 +32,7 @@ export interface OutputDecl {
 export type OutputValues = Record<string, { time: number; value: number }[]>;
 
 export type {
-  PineSize,
+  ScriptSize,
   MarkerData,
   MarkerPosition,
   MarkerShape,

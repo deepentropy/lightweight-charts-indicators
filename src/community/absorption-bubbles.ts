@@ -21,7 +21,7 @@
  */
 
 import { ta, Series, color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';
-import type { BarColorData, MarkerData, PineSize } from '../types';
+import type { BarColorData, MarkerData, ScriptSize } from '../types';
 import { backgroundColorOf, lastBarConfirmedOf, type ChartContext } from '../chart-context';
 import { alertStates, type AlertConditionDecl, type AlertConditionState } from '../alert-states';
 
@@ -90,7 +90,7 @@ export function calculate(
   const bullBarColor = String(color.rgb(0, 255, 0));
   const bearBarColor = String(color.rgb(255, 132, 132));
   // Sizes of the five bands (condA .. condE)
-  const sizes: PineSize[] = ['tiny', 'small', 'normal', 'large', 'huge'];
+  const sizes: ScriptSize[] = ['tiny', 'small', 'normal', 'large', 'huge'];
 
   const volume = new Series(bars, (b) => b.volume ?? NaN);
   const volStDev = ta.stdev(volume, cfg.lookbackperiod).toArray();

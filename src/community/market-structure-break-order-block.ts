@@ -21,7 +21,7 @@
  */
 
 import { ta, Series, callsite, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';
-import type { AlertCall, LineDrawingData, BoxData, LabelData, PineSize } from '../types';
+import type { AlertCall, LineDrawingData, BoxData, LabelData, ScriptSize } from '../types';
 import { alertStates, type AlertConditionDecl, type AlertConditionState } from '../alert-states';
 
 /** The original makes alert() calls */
@@ -373,7 +373,7 @@ export function calculate(
     if (!ok(b.left, b.top, b.right, b.bottom) || b.left < 0) continue;
     boxes.push({ time1: tm(b.left), price1: b.top, time2: tm(b.right), price2: b.bottom, bgColor: b.bgColor,
       borderColor: b.borderColor, text: b.text, textColor: b.textColor, textHAlign: 'right',
-      textSize: cfg.textSize as PineSize });
+      textSize: cfg.textSize as ScriptSize });
   }
 
   return {

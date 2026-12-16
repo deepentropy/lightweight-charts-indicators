@@ -62,7 +62,7 @@ import {
   chartSessions, type Label, type SessionContext, type IndicatorResult, type InputConfig, type PlotConfig, type Bar,
 } from 'oakscriptjs';
 import type {
-  AlertCall, BgColorData, LabelData, LabelStyle, LineDrawingData, PineSize, TableCellData, TableData, TableMergeData, TablePosition,
+  AlertCall, BgColorData, LabelData, LabelStyle, LineDrawingData, ScriptSize, TableCellData, TableData, TableMergeData, TablePosition,
 } from '../types';
 import { alertStates, type AlertConditionDecl, type AlertConditionState } from '../alert-states';
 import { periodStarts, securityStarts, chartTimeframe, hasCalendar } from '../anchor-period';
@@ -573,7 +573,7 @@ interface LabelObj {
   style: LabelStyle;
   color: string;
   textColor: string;
-  size: PineSize;
+  size: ScriptSize;
   tooltip?: string;
 }
 interface LineObj {
@@ -665,8 +665,8 @@ export function calculate(
     throw new Error('The position estimate needs the quote currency of the symbol (syminfo.currency), which the bars do not carry.');
   }
 
-  const txtSize: PineSize = cfg.textSize === 'Tiny' ? 'tiny' : cfg.textSize === 'Normal' ? 'normal' : 'small';
-  const signalSize: PineSize = cfg.signalSizeInput === 'Tiny' ? 'tiny' : cfg.signalSizeInput === 'Normal' ? 'normal'
+  const txtSize: ScriptSize = cfg.textSize === 'Tiny' ? 'tiny' : cfg.textSize === 'Normal' ? 'normal' : 'small';
+  const signalSize: ScriptSize = cfg.signalSizeInput === 'Tiny' ? 'tiny' : cfg.signalSizeInput === 'Normal' ? 'normal'
     : cfg.signalSizeInput === 'Large' ? 'large' : cfg.signalSizeInput === 'Huge' ? 'huge' : 'small';
   const sideCost = (fillPrice: number) => (Math.abs(fillPrice) * cfg.commissionPct) / 100 + (cfg.spreadTicks * 0.5 + cfg.slipTicks) * MINTICK;
 
@@ -1483,7 +1483,7 @@ export function calculate(
       const merges: TableMergeData[] = [];
       let dataIdx = 0;
       rows.forEach((it, r) => {
-        const merged = (text: string, textCol: string, bg: string, size: PineSize) => {
+        const merged = (text: string, textCol: string, bg: string, size: ScriptSize) => {
           cells.push({ column: 0, row: r, text, textColor: textCol, bgColor: bg, textSize: size, textHAlign: 'center' });
           merges.push({ startColumn: 0, startRow: r, endColumn: 1, endRow: r });
         };

@@ -31,7 +31,7 @@ import {
   ta, str, Series, time as pineTime, line, label, resetDrawings, setDrawingBar, varDrawing,
   type IndicatorResult, type InputConfig, type PlotConfig, type Bar,
 } from 'oakscriptjs';
-import type { LabelData, LineDrawingData, PineSize } from '../types';
+import type { LabelData, LineDrawingData, ScriptSize } from '../types';
 import { barInterval, barTime } from '../bar-time';
 import { mintickOf, type ChartContext } from '../chart-context';
 
@@ -210,7 +210,7 @@ function styleOf(s: string): Style {
 }
 
 /** get_size() */
-function sizeOf(s: string): PineSize {
+function sizeOf(s: string): ScriptSize {
   switch (s) {
     case 'Tiny': return 'tiny';
     case 'Small': return 'small';
@@ -355,7 +355,7 @@ export function calculate(
   }));
   const outLabels: LabelData[] = label.all().filter((l) => !Number.isNaN(l.x)).map((l) => ({
     time: timeOf(l.x), price: l.y, text: l.text ?? '', color: String(l.color), textColor: String(l.textcolor),
-    style: l.style as 'label_left' | 'none', size: l.size as PineSize,
+    style: l.style as 'label_left' | 'none', size: l.size as ScriptSize,
   }));
 
   return {

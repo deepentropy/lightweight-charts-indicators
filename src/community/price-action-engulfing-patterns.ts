@@ -23,10 +23,10 @@ export const defaultInputs: PriceActionEngulfingPatternsInputs = {};
 export const inputConfig: InputConfig[] = [];
 
 /** Pine default plot colour */
-const PINE_BLUE = '#2962FF';
+const DRAWING_BLUE = '#2962FF';
 
 export const plotConfig: PlotConfig[] = [
-  { id: 'plot0', title: 'Plot', color: PINE_BLUE, lineWidth: 1 },
+  { id: 'plot0', title: 'Plot', color: DRAWING_BLUE, lineWidth: 1 },
 ];
 
 export const metadata = {
@@ -61,7 +61,7 @@ function study(): BarStudy<EngulfingRun, Result> {
     bar(s, i, bars) {
       const b = bars[i];
       // plot(close)
-      s.plot0[i] = { time: b.time, value: b.close, color: PINE_BLUE };
+      s.plot0[i] = { time: b.time, value: b.close, color: DRAWING_BLUE };
       if (i < 1) return;
       const p = bars[i - 1];
       // bullish_engulfing = close[1] < open[1] and close > open and close >= open[1] and open <= close[1]
@@ -71,11 +71,11 @@ function study(): BarStudy<EngulfingRun, Result> {
       // plotshape(..., location.belowbar, color.green, shape.labelup, text = "Bullish Engulfing"): default text colour
       if (bullish) {
         s.markers.push({ time: b.time, position: 'belowBar', shape: 'labelUp', color: color.green,
-          text: 'Bullish Engulfing', textColor: PINE_BLUE, size: 'auto' });
+          text: 'Bullish Engulfing', textColor: DRAWING_BLUE, size: 'auto' });
       }
       if (bearish) {
         s.markers.push({ time: b.time, position: 'aboveBar', shape: 'labelDown', color: color.red,
-          text: 'Bearish Engulfing', textColor: PINE_BLUE, size: 'auto' });
+          text: 'Bearish Engulfing', textColor: DRAWING_BLUE, size: 'auto' });
       }
     },
     result(s) {

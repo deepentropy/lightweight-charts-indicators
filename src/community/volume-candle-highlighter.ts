@@ -11,7 +11,7 @@
  */
 
 import { color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';
-import type { BgColorData, MarkerData, PineSize, PlotCandleData } from '../types';
+import type { BgColorData, MarkerData, ScriptSize, PlotCandleData } from '../types';
 import type { ChartContext } from '../chart-context';
 import { createBarRun, fullResult, WindowSma, type BarRunState, type BarStudy, type IndicatorRun } from '../live-run';
 
@@ -93,7 +93,7 @@ export const metadata = {
 /** Pine a >= b: false with na; equal within 1e-10 */
 const ge = (a: number, b: number) => !isNaN(a) && !isNaN(b) && !(b - a > 1e-10);
 
-const SIZES: Record<VolumeCandleHighlighterInputs['markerSize'], PineSize> = {
+const SIZES: Record<VolumeCandleHighlighterInputs['markerSize'], ScriptSize> = {
   Tiny: 'tiny',
   Small: 'small',
   Normal: 'normal',

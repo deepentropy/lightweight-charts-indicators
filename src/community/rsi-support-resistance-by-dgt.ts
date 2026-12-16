@@ -30,7 +30,7 @@ import {
   ta, str, color, Series, barInterval, barTime,
   type IndicatorResult, type InputConfig, type PlotConfig, type FillConfig, type Bar,
 } from 'oakscriptjs';
-import type { LabelData, LineDrawingData, LinefillData, MarkerData, PineSize, TableData } from '../types';
+import type { LabelData, LineDrawingData, LinefillData, MarkerData, ScriptSize, TableData } from '../types';
 import { mintickOf, type ChartContext } from '../chart-context';
 import { alertStates, crossedOver, crossedUnder, type AlertConditionDecl, type AlertConditionState } from '../alert-states';
 
@@ -324,7 +324,7 @@ export function calculate(
 
   if (n > 0 && isPrice && cfg.showRRSI) {
     // f_rrsiLabel(): five labels two bars after the last bar
-    const size: PineSize = cfg.rrsiSize === 'Normal' ? 'normal' : cfg.rrsiSize === 'Small' ? 'small' : 'tiny';
+    const size: ScriptSize = cfg.rrsiSize === 'Normal' ? 'normal' : cfg.rrsiSize === 'Small' ? 'small' : 'tiny';
     const close = bars[last].close;
     const rrsiLabel = (price: number, target: number, css: string) => {
       if (isNaN(price)) return;

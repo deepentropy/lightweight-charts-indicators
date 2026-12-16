@@ -30,7 +30,7 @@
  */
 
 import { color, math, str, barTime, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';
-import type { BoxData, LabelData, LineDrawingData, PineSize } from '../types';
+import type { BoxData, LabelData, LineDrawingData, ScriptSize } from '../types';
 import type { ChartContext } from '../chart-context';
 import { createBarRun, fullResult, WindowExtreme, type BarRunState, type BarStudy, type IndicatorRun } from '../live-run';
 
@@ -273,7 +273,7 @@ const gt = (a: number, b: number) => a - b > EPS;
 const ge = (a: number, b: number) => a - b >= -EPS;
 const eq = (a: number, b: number) => Math.abs(a - b) <= EPS;
 
-const sizeOf = (name: SizeName): PineSize =>
+const sizeOf = (name: SizeName): ScriptSize =>
   (name === 'Tiny' ? 'tiny' : name === 'Small' ? 'small' : name === 'Large' ? 'large' : name === 'Huge' ? 'huge' : 'normal');
 const lower = <T extends string>(name: T) => name.toLowerCase() as Lowercase<T>;
 

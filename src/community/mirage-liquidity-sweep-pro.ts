@@ -43,7 +43,7 @@ import {
   type IndicatorResult, type InputConfig, type PlotConfig, type Bar,
 } from 'oakscriptjs';
 import type {
-  AlertCall, LabelData, LabelStyle, LineDrawingData, MarkerData, PineSize, TableCellData, TableData, TableMergeData, TablePosition,
+  AlertCall, LabelData, LabelStyle, LineDrawingData, MarkerData, ScriptSize, TableCellData, TableData, TableMergeData, TablePosition,
 } from '../types';
 import { periodStarts, chartTimeframe, securityBars } from '../anchor-period';
 import { backgroundColorOf, lastBarConfirmedOf, mintickOf, tickeridOf, type ChartContext } from '../chart-context';
@@ -273,13 +273,13 @@ const ne = (a: number, b: number) => Math.abs(a - b) > EPS;
 type DrawStyle = 'solid' | 'dashed' | 'dotted';
 /** Drawings as the script handles them: x is a bar index */
 interface Ln { x1: number; y1: number; x2: number; y2: number; color: string; style: DrawStyle; width: number }
-interface Lb { x: number; y: number; text: string; color: string; textColor: string; style: LabelStyle; size: PineSize; tooltip?: string }
+interface Lb { x: number; y: number; text: string; color: string; textColor: string; style: LabelStyle; size: ScriptSize; tooltip?: string }
 
 const lineStyleFromString = (s: string): DrawStyle => (s === 'Dashed' ? 'dashed' : s === 'Dotted' ? 'dotted' : 'solid');
-const sizeFromString = (s: string): PineSize =>
+const sizeFromString = (s: string): ScriptSize =>
   (s === 'Tiny' ? 'tiny' : s === 'Small' ? 'small' : s === 'Normal' ? 'normal' : s === 'Large' ? 'large' : s === 'Huge' ? 'huge' : 'small');
 /** One step smaller: the section dividers and the version footer */
-const sizeDownFromString = (s: string): PineSize =>
+const sizeDownFromString = (s: string): ScriptSize =>
   (s === 'Tiny' ? 'tiny' : s === 'Small' ? 'tiny' : s === 'Normal' ? 'small' : s === 'Large' ? 'normal' : s === 'Huge' ? 'large' : 'tiny');
 const cornerOf = (s: string): TablePosition => {
   switch (s) {
@@ -460,7 +460,7 @@ export function calculate(
     lines.add(l);
     return l;
   };
-  const newLabel = (x: number, y: number, text: string, bg: string, textColor: string, style: LabelStyle, size: PineSize, tooltip?: string): Lb => {
+  const newLabel = (x: number, y: number, text: string, bg: string, textColor: string, style: LabelStyle, size: ScriptSize, tooltip?: string): Lb => {
     const l: Lb = { x, y, text, color: bg, textColor, style, size, ...(tooltip !== undefined ? { tooltip } : {}) };
     labels.add(l);
     return l;
@@ -1006,7 +1006,7 @@ export function calculate(
     let r = 0;
     let zeb = false;
     // a cell over both columns: header, section divider, footer
-    const wide = (text: string, textColor: string, textSize: PineSize, bgColor?: string): void => {
+    const wide = (text: string, textColor: string, textSize: ScriptSize, bgColor?: string): void => {
       cells.push({ column: 0, row: r, text, textColor, textSize, textHAlign: 'center', ...(bgColor !== undefined ? { bgColor } : {}) });
       merges.push({ startColumn: 0, startRow: r, endColumn: 1, endRow: r });
       r += 1;

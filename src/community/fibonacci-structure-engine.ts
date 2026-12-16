@@ -59,7 +59,7 @@ import {
   ta, Series, color, math, str, timeframe, barTime, resample, periodClose, periodTime,
   type SessionContext, type IndicatorResult, type InputConfig, type PlotConfig, type Bar,
 } from 'oakscriptjs';
-import type { BoxData, LabelData, LabelStyle, LineDrawingData, MarkerData, PineSize, TableCellData, TableData, TablePosition } from '../types';
+import type { BoxData, LabelData, LabelStyle, LineDrawingData, MarkerData, ScriptSize, TableCellData, TableData, TablePosition } from '../types';
 import { securityStarts, chartTimeframe, hasCalendar } from '../anchor-period';
 import { backgroundColorOf, lastBarConfirmedOf, mintickOf, tickeridOf, timezoneOf, type ChartContext } from '../chart-context';
 import type { AlertCall } from '../types';
@@ -466,7 +466,7 @@ interface HistoryLabel {
   style: LabelStyle;
   color: string;
   textColor: string;
-  size: PineSize;
+  size: ScriptSize;
   tooltip: string;
 }
 interface HistoryLine {
@@ -516,7 +516,7 @@ export function calculate(
 
   const positionValue: TablePosition = cfg.panelPosition === 'Top Left' ? 'top_left' : cfg.panelPosition === 'Bottom Right' ? 'bottom_right'
     : cfg.panelPosition === 'Bottom Left' ? 'bottom_left' : 'top_right';
-  const textSize: PineSize = cfg.fontSize === 'Tiny' ? 'tiny' : cfg.fontSize === 'Normal' ? 'normal' : 'small';
+  const textSize: ScriptSize = cfg.fontSize === 'Tiny' ? 'tiny' : cfg.fontSize === 'Normal' ? 'normal' : 'small';
   const dark = cfg.themeInput === 'Dark' ? true : cfg.themeInput === 'Light' ? false : (color.r(CHART_BG) as number) < 128;
   const textColor = dark ? '#E0E0E0' : '#1A1A1A';
   const textMuted = dark ? '#9E9E9E' : '#757575';

@@ -41,7 +41,7 @@
  */
 
 import { ta, Series, getSourceSeries, color, str, array, heikinAshi, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';
-import type { AlertCall, BarColorData, MarkerData, PineSize, PlotBarData, PlotCandleData, TableCellData, TableData, TablePosition } from '../types';
+import type { AlertCall, BarColorData, MarkerData, ScriptSize, PlotBarData, PlotCandleData, TableCellData, TableData, TablePosition } from '../types';
 import { executeScript, ta as scriptTa } from 'oakscriptjs/script';
 import { barInterval } from '../bar-time';
 import type { ChartContext } from '../chart-context';
@@ -126,7 +126,7 @@ export interface BjorgumSuperScriptInputs {
   alertSarUp: boolean;
   alertSarDown: boolean;
   /** Table text size */
-  textSize: PineSize;
+  textSize: ScriptSize;
   tableYpos: 'top' | 'middle' | 'bottom';
   tableXpos: 'left' | 'center' | 'right';
   bullRev5: string;

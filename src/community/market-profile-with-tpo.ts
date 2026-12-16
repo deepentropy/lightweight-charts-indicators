@@ -38,7 +38,7 @@ import {
   callsite, color, math, str, time as pineTime, timeframe, periodTime,
   type IndicatorResult, type SessionContext, type InputConfig, type PlotConfig, type Bar,
 } from 'oakscriptjs';
-import type { BoxData, LabelData, LineDrawingData, PineSize, TableData, TableCellData } from '../types';
+import type { BoxData, LabelData, LineDrawingData, ScriptSize, TableData, TableCellData } from '../types';
 import { barInterval, barTime } from '../bar-time';
 import { chartTimeframe } from '../anchor-period';
 import { lastBarConfirmedOf, mintickOf, symbolTypeOf, timezoneOf, type ChartContext } from '../chart-context';
@@ -64,11 +64,11 @@ export interface MarketProfileWithTpoInputs {
   outOfValueTpoColor: string;
   outOfValueBoxColor: string;
   outOfValueBoxTransparency: number;
-  tpoTxtSize: PineSize;
+  tpoTxtSize: ScriptSize;
   currPriceText: string;
   tpoLetterSpace: string;
   showTpoInfo: boolean;
-  infoTableTxtSize: PineSize;
+  infoTableTxtSize: ScriptSize;
   infoTableTextColor: string;
   infoTableColor: string;
   plotTpoLetters: boolean;

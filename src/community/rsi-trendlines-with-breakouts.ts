@@ -30,7 +30,7 @@ import {
   type Bar, type IndicatorResult, type InputConfig, type Line, type PlotConfig, type SourceType,
 } from 'oakscriptjs';
 import type { StudyDrawingKind } from '../style-outputs';
-import type { LabelData, LineDrawingData, PineSize } from '../types';
+import type { LabelData, LineDrawingData, ScriptSize } from '../types';
 import { barTime } from '../bar-time';
 import { lastBarConfirmedOf, type ChartContext } from '../chart-context';
 import { chartTimeframe, higherTimeframeBars } from '../anchor-period';
@@ -377,7 +377,7 @@ export function calculate(
     .filter((l) => !Number.isNaN(l.x) && !Number.isNaN(l.y))
     .map((l) => ({
       time: T(l.x), price: l.y, text: l.text ?? '', color: String(l.color), textColor: String(l.textcolor),
-      style: l.style as LabelData['style'], size: l.size as PineSize,
+      style: l.style as LabelData['style'], size: l.size as ScriptSize,
     }));
   resetDrawings();
 

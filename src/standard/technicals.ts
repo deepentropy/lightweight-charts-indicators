@@ -38,7 +38,7 @@
 
 import {
   ta, Series, color, array, math, timeframe, mapToChart,
-  type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type Bar, type PineSize,
+  type IndicatorResult, type InputConfig, type PlotConfig, type HLineConfig, type Bar, type ScriptSize,
 } from 'oakscriptjs';
 import type { TableData, TableCellData, TablePosition } from '../types';
 import { alertStates, crossedOver, crossedUnder, type AlertConditionDecl, type AlertConditionState } from '../alert-states';
@@ -539,7 +539,7 @@ export function calculate(
     };
     const align = (text: string): 'center' | 'left' =>
       (text === 'MAs' || text === 'Osc' || text === 'All' || text === '-' ? 'center' : 'left');
-    const textSize = cfg.tableSizeInput as PineSize;
+    const textSize = cfg.tableSizeInput as ScriptSize;
     const cells: TableCellData[] = [];
     const addCell = (column: number, row: number, text: string) => {
       cells.push({

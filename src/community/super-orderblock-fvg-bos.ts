@@ -22,7 +22,7 @@
  */
 
 import { taStep, color, compare, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';
-import type { BarColorData, BoxData, MarkerData, PineSize } from '../types';
+import type { BarColorData, BoxData, MarkerData, ScriptSize } from '../types';
 import { barInterval, barTime } from '../bar-time';
 import type { ChartContext } from '../chart-context';
 import { createBarRun, fullResult, PivotStep, type BarRunState, type BarStudy, type IndicatorRun } from '../live-run';
@@ -83,16 +83,16 @@ export interface SuperOrderblockFvgBosInputs {
   obfvgBearColor: string;
   plotLabelOB: boolean;
   obLabelColor: string;
-  obLabelSize: PineSize;
+  obLabelSize: ScriptSize;
   plotLabelFVG: boolean;
   fvgLabelColor: string;
-  fvgLabelSize: PineSize;
+  fvgLabelSize: ScriptSize;
   plotLabelRJB: boolean;
   rjbLabelColor: string;
-  rjbLabelSize: PineSize;
+  rjbLabelSize: ScriptSize;
   plotLabelBOS: boolean;
   bosLabelColor: string;
-  bosLabelSize: PineSize;
+  bosLabelSize: ScriptSize;
 }
 
 // Pine v5 colour constants. An input default made with color.new(c, 90) has the alpha 0.1 (byte 26).
@@ -281,7 +281,7 @@ interface ScriptBox {
   borderColor: string;
   borderStyle: BorderStyle;
   text: string;
-  textSize: PineSize;
+  textSize: ScriptSize;
   textColor: string;
   deleted: boolean;
 }
@@ -395,7 +395,7 @@ function study(inputs: Partial<SuperOrderblockFvgBosInputs>): BarStudy<SobRun, R
 
       const newBox = (
         left: number, top_: number, right: number, bottom_: number, bg: string, borderTransp: number, style: BorderStyle,
-        text: string, size: PineSize, textColor: string,
+        text: string, size: ScriptSize, textColor: string,
       ): ScriptBox => {
         const nb: ScriptBox = {
           left, top: top_, right, bottom: bottom_, bgColor: bg, borderColor: String(color.new_color(bg, borderTransp)),

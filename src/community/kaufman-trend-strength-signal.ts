@@ -19,7 +19,7 @@ import { ta, Series, color, matrix, type IndicatorResult, type InputConfig, type
 import type { MarkerData } from '../types';
 import { lastBarConfirmedOf, type ChartContext } from '../chart-context';
 
-type PineMatrix = ReturnType<typeof matrix.new_matrix<number>>;
+type ScriptMatrix = ReturnType<typeof matrix.new_matrix<number>>;
 
 export interface KaufmanTrendStrengthSignalInputs {
   /** Entry threshold of the trend strength (signals at +threshold and -threshold) */
@@ -70,7 +70,7 @@ export function calculate(
     values.forEach((row, i) => row.forEach((v, j) => matrix.set(m, i, j, v)));
     return m;
   };
-  const mult = (a: PineMatrix, b: PineMatrix | number) => matrix.mult(a, b) as PineMatrix;
+  const mult = (a: ScriptMatrix, b: ScriptMatrix | number) => matrix.mult(a, b) as ScriptMatrix;
 
   let P = mat(2, 2, [[0, 0], [0, 0]]);
   const Q = mat(2, 2, [[processNoise1, 0], [0, processNoise2]]);

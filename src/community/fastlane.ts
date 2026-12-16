@@ -48,7 +48,7 @@ export const metadata = {
 };
 
 /** Pine default colour of a plotshape without a colour */
-const PINE_BLUE = '#2962FF';
+const DRAWING_BLUE = '#2962FF';
 
 /** Pine float comparison: a >= b unless b - a > 1e-10 (na compares false) */
 const EPS = 1e-10;
@@ -84,9 +84,9 @@ function study(inputs: Partial<FastlaneInputs>): BarStudy<FastlaneRun, Result> {
       if (f) s.times[0].push(b.time as number);
       if (!cfg.use) {
         // plotshape(not use ? roc : false, style = shape.circle, location = location.belowbar)
-        if (roc) s.markers.push({ time: b.time, position: 'belowBar', shape: 'circle', color: PINE_BLUE, id: 'shape0' });
+        if (roc) s.markers.push({ time: b.time, position: 'belowBar', shape: 'circle', color: DRAWING_BLUE, id: 'shape0' });
         // plotshape(not use ? check : false): Pine defaults, shape.xcross above the bar
-        if (check) s.markers.push({ time: b.time, position: 'aboveBar', shape: 'xcross', color: PINE_BLUE, id: 'shape1' });
+        if (check) s.markers.push({ time: b.time, position: 'aboveBar', shape: 'xcross', color: DRAWING_BLUE, id: 'shape1' });
       } else if (roc && check) {
         // plotshape(use ? roc and check : false, style = shape.circle, color = color.new(color.yellow, 0),
         //           location = location.belowbar)

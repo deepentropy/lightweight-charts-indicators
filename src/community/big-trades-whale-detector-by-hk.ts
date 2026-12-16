@@ -13,7 +13,7 @@
  */
 
 import { type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';
-import type { MarkerData, PineSize } from '../types';
+import type { MarkerData, ScriptSize } from '../types';
 import type { ChartContext } from '../chart-context';
 import { createBarRun, fullResult, WindowSma, WindowStdev, type BarRunState, type BarStudy, type IndicatorRun } from '../live-run';
 
@@ -78,7 +78,7 @@ interface WhaleRun extends BarRunState<WhaleVars> {
 
 function study(inputs: Partial<BigTradesWhaleDetectorInputs>): BarStudy<WhaleRun, Result> {
   const cfg = { ...defaultInputs, ...inputs };
-  const sizes: PineSize[] = ['small', 'normal', 'large'];
+  const sizes: ScriptSize[] = ['small', 'normal', 'large'];
   // tier 0: t1 and not t2, tier 1: t2 and not t3, tier 2: t3 (t1 / t2 / t3: above avg + std * (mult, mult + 1.5,
   // mult + 3))
   const tier = (raw: number, avg: number, std: number): number => {

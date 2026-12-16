@@ -19,7 +19,7 @@
  */
 
 import {
-  box, label, line, linefill, str, color, time as pineTime, timeframe as pineTimeframe, resetDrawings, setDrawingBar,
+  box, label, line, linefill, str, color, time as scriptTime, timeframe as scriptTimeframe, resetDrawings, setDrawingBar,
   drawingOutputs, type Bar, type Box, type Label, type Line, type IndicatorResult, type InputConfig, type PlotConfig,
 } from 'oakscriptjs';
 import { chartTimeframe, periodChanges } from '../anchor-period';
@@ -134,11 +134,11 @@ export function calculate(bars: Bar[], inputs: Partial<TradingSessionsInputs> = 
   if (n === 0) return result;
 
   const tf = chartTimeframe(bars, chart);
-  if (tf !== '' && pineTimeframe.info(tf).isdwm) {
+  if (tf !== '' && scriptTimeframe.info(tf).isdwm) {
     throw new Error('This indicator can only be used on intraday timeframes.');
   }
   const unit = bars[0].time >= 1e12 ? 1 : 1000;
-  const barMs = tf !== '' ? pineTimeframe.in_seconds(tf) * 1000 : undefined;
+  const barMs = tf !== '' ? scriptTimeframe.in_seconds(tf) * 1000 : undefined;
   const mintick = mintickOf(chart);
   // timeframe.change("1D")
   const isChange = periodChanges(bars, '1D', chart);
@@ -206,7 +206,7 @@ export function calculate(bars: Bar[], inputs: Partial<TradingSessionsInputs> = 
     const t = bars[i].time * unit;
     for (const info of sessionInfos) {
       // not na(time("", session, timezone)): the bar opens inside the session
-      if (pineTime.inSession(t, info.session, info.timezone, barMs)) {
+      if (scriptTime.inSession(t, info.session, info.timezone, barMs)) {
         if (info.active === null || isChange[i]) createSessionDisplay(info, i);
         else updateSessionDisplay(info, i);
       } else if (info.active !== null) {

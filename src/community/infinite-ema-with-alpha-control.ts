@@ -15,7 +15,7 @@
  */
 
 import { color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';
-import type { BgColorData, MarkerData, PineSize } from '../types';
+import type { BgColorData, MarkerData, ScriptSize } from '../types';
 import { type AlertConditionDecl, type AlertConditionState } from '../alert-states';
 import type { ChartContext } from '../chart-context';
 import { createBarRun, fullResult, liveAlertStates, type BarRunState, type BarStudy, type IndicatorRun } from '../live-run';
@@ -153,7 +153,7 @@ function study(inputs: Partial<InfiniteEmaWithAlphaControlInputs>): BarStudy<Inf
     (gt(c, ema) ? bull : lt(c, ema) ? bear : neutral);
   const fillBull = String(color.new(cfg.slowBullColor, cfg.fillAlpha));
   const fillBear = String(color.new(cfg.slowBearColor, cfg.fillAlpha));
-  const size = cfg.signalSize as PineSize;
+  const size = cfg.signalSize as ScriptSize;
   // One plotshape per size: "Bullish Cross Tiny" ... "Large" (shape0-3), "Bearish Cross Tiny" ... (shape4-7)
   const sizeIndex = Math.max(0, (['tiny', 'small', 'normal', 'large'] as const).indexOf(cfg.signalSize));
   const showSignals = cfg.enableFastEMA && cfg.showCrossoverSignals;

@@ -1804,7 +1804,7 @@ export type {
   MarkerData,
   MarkerPosition,
   MarkerShape,
-  PineSize,
+  ScriptSize,
   BarColorData,
   BgColorData,
   PlotCandleData,
@@ -34279,4 +34279,4 @@ export {
 } from './other-symbol';
 
 // Package version
-export const version = '0.29.2';
+export const version = '0.30.0';

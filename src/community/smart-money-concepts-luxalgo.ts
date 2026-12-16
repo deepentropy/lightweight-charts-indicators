@@ -51,7 +51,7 @@ import {
   resample, resetDrawings, setDrawingBar, varDrawing, holdDrawing,
   type Box, type Label, type Line, type DrawingVariable, type IndicatorResult, type InputConfig, type PlotConfig, type Bar,
 } from 'oakscriptjs';
-import type { BoxData, LabelData, LabelStyle, LineDrawingData, PineSize, PlotCandleData } from '../types';
+import type { BoxData, LabelData, LabelStyle, LineDrawingData, ScriptSize, PlotCandleData } from '../types';
 import { periodStarts, chartTimeframe, securityBars } from '../anchor-period';
 import { lastBarConfirmedOf, type ChartContext } from '../chart-context';
 import { alertStates, type AlertConditionDecl, type AlertConditionState } from '../alert-states';
@@ -383,7 +383,7 @@ export function calculate(
   const newLine = (x1: number, y1: number, x2: number, y2: number, lineColor: string, style: LineStyle = 'solid'): Line =>
     line.new(x1, y1, x2, y2, 'bar_time', undefined, lineColor, style);
   /** label.new(): `x` is a time, or a bar index when `byIndex` */
-  const newLabel = (o: { x: number; y: number; byIndex: boolean; text: string; textColor?: string; style: LabelStyle; size: PineSize }): Label =>
+  const newLabel = (o: { x: number; y: number; byIndex: boolean; text: string; textColor?: string; style: LabelStyle; size: ScriptSize }): Label =>
     label.new(o.x, o.y, o.text, o.byIndex ? 'bar_index' : 'bar_time', 'price', TRANSPARENT, o.style, o.textColor, o.size);
   const newBox = (o: { left: number; top: number; right: number; bottom: number; bg?: string; border?: string; extend?: 'right' }): Box =>
     box.new(o.left, o.top, o.right, o.bottom, o.border, undefined, undefined, o.extend, 'bar_time', o.bg);
@@ -464,7 +464,7 @@ export function calculate(
   /** drawStructure(): line and text of a break */
   const drawStructure = (
     site: StructureSite, p: Pivot, tag: string, structureColor: string, lineStyle: LineStyle, labelStyle: LabelStyle,
-    labelSize: PineSize, i: number,
+    labelSize: ScriptSize, i: number,
   ) => {
     if (site.line === null || site.label === null) {
       // var line l_ine = line.new(na, na, na, na, xloc = xloc.bar_time); var label l_abel = label.new(na, na)
@@ -596,7 +596,7 @@ export function calculate(
     }
     const trend = internal ? internalTrend : swingTrend;
     const lineStyle: LineStyle = internal ? 'dashed' : 'solid';
-    const labelSize: PineSize = internal ? cfg.internalStructureSize : cfg.swingStructureSize;
+    const labelSize: ScriptSize = internal ? cfg.internalStructureSize : cfg.swingStructureSize;
     const storeBlocks = (internal && cfg.showInternalOrderBlocks) || (!internal && cfg.showSwingOrderBlocks);
     const shown = (enabled: boolean, show: Show, tag: string) =>
       enabled && (show === ALL || (show === BOS && tag !== CHOCH) || (show === CHOCH && tag === CHOCH));
@@ -906,7 +906,7 @@ export function calculate(
     if (Number.isNaN(o.x) || Number.isNaN(o.y)) continue;
     const time = o.xloc === 'bar_index' ? indexTime(o.x) : onBar(o.x);
     if (Number.isNaN(time)) continue;
-    const out: LabelData = { time, price: o.y, text: o.text ?? '', color: TRANSPARENT, style: o.style as LabelStyle, size: o.size as PineSize };
+    const out: LabelData = { time, price: o.y, text: o.text ?? '', color: TRANSPARENT, style: o.style as LabelStyle, size: o.size as ScriptSize };
     if (o.textcolor !== undefined) out.textColor = String(o.textcolor);
     outLabels.push(out);
   }

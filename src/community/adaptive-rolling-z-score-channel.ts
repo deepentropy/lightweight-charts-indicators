@@ -132,7 +132,7 @@ const THEMES: Record<string, [string, string, string]> = {
 };
 const [NEON_BULL, NEON_BEAR, NEON_NEUTRAL] = THEMES.Neon;
 /** Pine default plot colour */
-const PINE_BLUE = '#2962FF';
+const DRAWING_BLUE = '#2962FF';
 
 export const plotConfig: PlotConfig[] = [
   { id: 'plot0', title: 'Price Anchor', color: String(color.new(color.white, 100)), lineWidth: 1 },
@@ -149,9 +149,9 @@ export const plotConfig: PlotConfig[] = [
   { id: 'plot11', title: 'Inner Upper', color: String(color.new(NEON_BEAR, 55)), lineWidth: 1 },
   { id: 'plot12', title: 'Inner Lower', color: String(color.new(NEON_BULL, 55)), lineWidth: 1 },
   { id: 'plot13', title: 'Basis', color: NEON_NEUTRAL, lineWidth: 2 },
-  { id: 'plot14', title: 'Z-Score', color: PINE_BLUE, lineWidth: 1, display: 'data_window' },
-  { id: 'plot15', title: 'Upper Z', color: PINE_BLUE, lineWidth: 1, display: 'data_window' },
-  { id: 'plot16', title: 'Lower Z', color: PINE_BLUE, lineWidth: 1, display: 'data_window' },
+  { id: 'plot14', title: 'Z-Score', color: DRAWING_BLUE, lineWidth: 1, display: 'data_window' },
+  { id: 'plot15', title: 'Upper Z', color: DRAWING_BLUE, lineWidth: 1, display: 'data_window' },
+  { id: 'plot16', title: 'Lower Z', color: DRAWING_BLUE, lineWidth: 1, display: 'data_window' },
 ];
 
 export const metadata = {
@@ -325,7 +325,7 @@ function study(inputs: Partial<AdaptiveRollingZScoreChannelInputs>): BarStudy<ZC
   const dnFillBot = fillOff ? C(themeBull, 100) : C(themeBull, fNear);
   const NA = 'transparent';
   const anchorCol = C(color.white, 100);
-  const pineBlue = PINE_BLUE;
+  const pineBlue = DRAWING_BLUE;
 
   return {
     fullRunReason: () => (isBarSource(cfg.src) ? null : 'source of another study'),

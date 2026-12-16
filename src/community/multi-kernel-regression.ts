@@ -22,7 +22,7 @@
  */
 
 import { ta, math, Series, getSourceSeries, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';
-import type { LabelData, LineDrawingData, PineSize } from '../types';
+import type { LabelData, LineDrawingData, ScriptSize } from '../types';
 import { lastBarConfirmedOf, type ChartContext } from '../chart-context';
 
 const KERNELS = [
@@ -170,7 +170,7 @@ export function calculate(
   const n = bars.length;
   const bw = cfg.bandwidth;
   const src = getSourceSeries(bars, cfg.source).toArray().map((v) => v ?? NaN);
-  const size = cfg.labelSize.toLowerCase() as PineSize;
+  const size = cfg.labelSize.toLowerCase() as ScriptSize;
   const lineStyle = cfg.style === 'Dotted' ? 'dotted' : cfg.style === 'Dashed' ? 'dashed' : 'solid';
 
   const nrpSum = new Array<number>(n).fill(NaN);

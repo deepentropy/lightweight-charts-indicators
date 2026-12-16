@@ -16,7 +16,7 @@
  */
 
 import { taStep, color, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';
-import type { MarkerData, PineSize } from '../types';
+import type { MarkerData, ScriptSize } from '../types';
 import type { AlertConditionDecl, AlertConditionState } from '../alert-states';
 import type { ChartContext } from '../chart-context';
 import { createBarRun, fullResult, liveAlertStates, type BarRunState, type BarStudy, type Committable, type IndicatorRun } from '../live-run';
@@ -276,7 +276,7 @@ function study(inputs: Partial<BigTradesBubblesInputs>): BarStudy<BigTradesRun, 
       const t = b.time;
       const prev = (a: number[]) => (i > 0 ? a[i - 1] : NaN);
       // id: the plotshape output (shape0..9 in the original's order)
-      const shape = (id: string, price: number, sh: 'circle' | 'diamond', c: string, size: PineSize) => {
+      const shape = (id: string, price: number, sh: 'circle' | 'diamond', c: string, size: ScriptSize) => {
         // plotshape(cond ? y : na, location = location.absolute): nothing drawn when y is na
         if (!isNaN(price)) s.markers.push({ id, time: t, position: 'atPriceMiddle', price, shape: sh, color: c, size });
       };

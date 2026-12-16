@@ -37,7 +37,7 @@ import {
   type IndicatorResult, type InputConfig, type PlotConfig, type Bar,
 } from 'oakscriptjs';
 import type {
-  BarColorData, LabelData, LabelStyle, LineDrawingData, MarkerData, PineSize, TableCellData, TableData, TableMergeData,
+  BarColorData, LabelData, LabelStyle, LineDrawingData, MarkerData, ScriptSize, TableCellData, TableData, TableMergeData,
   TablePosition,
 } from '../types';
 import { mintickOf, timezoneOf, type ChartContext } from '../chart-context';
@@ -226,7 +226,7 @@ const heatmapColor = (val: number, maxV: number, minV: number): string => {
 
 /** Drawings as the script handles them: x is a bar index */
 interface Ln { x1: number; y1: number; x2: number; y2: number; color: string }
-interface Lb { x: number; y: number; text: string; color: string; textColor?: string; style: LabelStyle; size: PineSize }
+interface Lb { x: number; y: number; text: string; color: string; textColor?: string; style: LabelStyle; size: ScriptSize }
 
 /** One take profit or stop loss level of the trade */
 interface Level { active: boolean; px: number; hit: boolean; line: Ln | null; label: Lb | null }
@@ -600,7 +600,7 @@ export function calculate(
 
   // ── Dashboard: var table dash = table.new(position, 24, 30, ...), written on the last bar ──
   const position: TablePosition = cfg.dashPos === 'Top Right' ? 'top_right' : cfg.dashPos === 'Bottom Right' ? 'bottom_right' : 'bottom_left';
-  const dashSize = cfg.dashSize.toLowerCase() as PineSize;
+  const dashSize = cfg.dashSize.toLowerCase() as ScriptSize;
   const cells: TableCellData[] = [];
   const merges: TableMergeData[] = [];
   const tables: TableData[] = [];

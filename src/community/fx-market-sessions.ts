@@ -49,7 +49,7 @@ import {
   type Bar,
 } from 'oakscriptjs';
 import type {
-  MarkerData, LineDrawingData, BoxData, LabelData, LinefillData, TableData, TableCellData, TableMergeData, PineSize,
+  MarkerData, LineDrawingData, BoxData, LabelData, LinefillData, TableData, TableCellData, TableMergeData, ScriptSize,
   BarColorData, PlotCandleData, LabelStyle,
 } from '../types';
 import { barTime } from '../bar-time';
@@ -128,7 +128,7 @@ export interface FxMarketSessionsInputs {
   labelFormatPips: boolean;
   /** Length of the opening range in minutes */
   oMinutes: number;
-  oSize: PineSize;
+  oSize: ScriptSize;
   oColor: ColorOption;
   /** Text of the upper label ("price" shows the price) */
   oLabel1: string;
@@ -149,7 +149,7 @@ export interface FxMarketSessionsInputs {
   fLineStyle: BorderOption;
   fLineWidth: number;
   showInfo: boolean;
-  infoSize: PineSize;
+  infoSize: ScriptSize;
   infoValueType: 'Price' | 'Pips';
   infoPeriod: number;
   alert1Show: boolean;
@@ -414,7 +414,7 @@ interface BoxObj {
   borderStyle: Style; bgColor: string; extend: Extend;
 }
 interface LabelObj {
-  x: number; y: number; text: string; style: LabelStyle; color: string; textColor: string; size: PineSize;
+  x: number; y: number; text: string; style: LabelStyle; color: string; textColor: string; size: ScriptSize;
   yloc: 'price' | 'abovebar'; tooltip?: string; textAlign?: 'left';
 }
 interface FillObj { line1: LineObj; line2: LineObj; color: string }
@@ -510,7 +510,7 @@ export function calculate(
   const bgOpacity2 = cfg.showCandle ? 100 : Math.min(bgOpacity - 4, 100);
   const endOffset = cfg.endOffset ? 0 : 1;
   // Labels
-  const labelSize = cfg.labelSize.toLowerCase() as PineSize;
+  const labelSize = cfg.labelSize.toLowerCase() as ScriptSize;
   const labelY = cfg.labelPositionY.toLowerCase();
   const labelSide = cfg.labelPositionS.toLowerCase();
   // f_get_label_position()

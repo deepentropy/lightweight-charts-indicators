@@ -29,7 +29,7 @@
  */
 
 import { taStep, color, str, barTime, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';
-import type { BoxData, LineDrawingData, PineSize, TableCellData, TableData } from '../types';
+import type { BoxData, LineDrawingData, ScriptSize, TableCellData, TableData } from '../types';
 import { foregroundColorOf, type ChartContext } from '../chart-context';
 import type { AlertConditionDecl, AlertConditionState } from '../alert-states';
 import { createBarRun, fullResult, liveAlertStates, type BarRunState, type BarStudy, type IndicatorRun } from '../live-run';
@@ -356,7 +356,7 @@ function study(inputs: Partial<ImbalanceDetectorInputs>): BarStudy<ImbalanceRun,
       const tables: TableData[] = [];
       if (cfg.showDash && n > 0) {
         const position = cfg.dashLoc === 'Bottom Left' ? 'bottom_left' : cfg.dashLoc === 'Top Right' ? 'top_right' : 'bottom_right';
-        const size: PineSize = cfg.textSize === 'Tiny' ? 'tiny' : cfg.textSize === 'Small' ? 'small' : 'normal';
+        const size: ScriptSize = cfg.textSize === 'Tiny' ? 'tiny' : cfg.textSize === 'Small' ? 'small' : 'normal';
         const cells = new Map<string, TableCellData>();
         const cell = (column: number, row: number, text: string, textColor: string, left = false) => {
           cells.set(`${column},${row}`, { column, row, text, textColor, textSize: size, ...(left ? { textHAlign: 'left' as const } : {}) });

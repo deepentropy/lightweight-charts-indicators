@@ -28,7 +28,7 @@
  */
 
 import { array, color, compare, math, str, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';
-import type { BoxData, LabelData, LineDrawingData, PineSize, PolylineData } from '../types';
+import type { BoxData, LabelData, LineDrawingData, ScriptSize, PolylineData } from '../types';
 import { barInterval, barTime } from '../bar-time';
 import { backgroundColorOf, currencyOf, foregroundColorOf, mintickOf, type ChartContext } from '../chart-context';
 import { createBarRun, fullResult, type BarRunState, type BarStudy, type IndicatorRun } from '../live-run';
@@ -138,8 +138,8 @@ const BLUE = '#2962FF';
 const YELLOW = '#FFEB3B';
 
 /** f_gTxtSz(): any other value is size.auto */
-const SIZES: Record<string, PineSize> = { Tiny: 'tiny', Small: 'small', Normal: 'normal' };
-const textSize = (name: string): PineSize => SIZES[name] ?? 'auto';
+const SIZES: Record<string, ScriptSize> = { Tiny: 'tiny', Small: 'small', Normal: 'normal' };
+const textSize = (name: string): ScriptSize => SIZES[name] ?? 'auto';
 
 /** A box with bar indexes */
 interface BoxObj {
@@ -151,7 +151,7 @@ interface BoxObj {
   bg: string;
   text?: string;
   textColor?: string;
-  size?: PineSize;
+  size?: ScriptSize;
   halign?: 'left' | 'right';
 }
 interface LineObj { x1: number; y1: number; x2: number; y2: number; color: string }

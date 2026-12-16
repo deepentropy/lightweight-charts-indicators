@@ -29,7 +29,7 @@ import {
   ta, str, color, Series, line, box, label, resetDrawings, setDrawingBar,
   type IndicatorResult, type InputConfig, type PlotConfig, type Bar,
 } from 'oakscriptjs';
-import type { BoxData, LabelData, LineDrawingData, PineSize, TableCellData, TableData, TablePosition } from '../types';
+import type { BoxData, LabelData, LineDrawingData, ScriptSize, TableCellData, TableData, TablePosition } from '../types';
 import { barInterval, barTime } from '../bar-time';
 
 type Method = 'Pivots' | 'Donchian' | 'CSID' | 'ZigZag';
@@ -216,7 +216,7 @@ export function calculate(
   const newBox = (left: number, top: number, right: number, bottom: number, byTime: boolean, c: string): Bx =>
     box.new(left, top, right, bottom, NONE_COLOR, undefined, undefined, undefined, xlocOf(byTime), String(color.new(c, 85)));
   const newLabel = (
-    x: number, y: number, byTime: boolean, text: string, textColor: string, style: 'label_center' | 'label_left', size: PineSize,
+    x: number, y: number, byTime: boolean, text: string, textColor: string, style: 'label_center' | 'label_left', size: ScriptSize,
   ): Lb => label.new(x, y, text, xlocOf(byTime), 'price', NONE_COLOR, style, textColor, size);
   /** x.delete(); the field becomes na */
   const drop = (o: Ln | Bx | Lb | null): null => {
@@ -544,7 +544,7 @@ export function calculate(
     const positions: Record<string, TablePosition> = {
       'Top Right': 'top_right', 'Bottom Right': 'bottom_right', 'Bottom Left': 'bottom_left',
     };
-    const sizes: Record<string, PineSize> = { Tiny: 'tiny', Small: 'small', Normal: 'normal', Large: 'large', Huge: 'huge' };
+    const sizes: Record<string, ScriptSize> = { Tiny: 'tiny', Small: 'small', Normal: 'normal', Large: 'large', Huge: 'huge' };
     const size = sizes[cfg.dashboardSizeInput];
     const cells: TableCellData[] = [];
     const cell = (column: number, row: number, text: string, textColor: string, align: 'left' | 'center' | 'right' = 'right') => {
@@ -602,7 +602,7 @@ export function calculate(
     })),
     labels: label.all().filter((l) => !isNaN(l.y) && !isNaN(l.x)).map((l) => ({
       time: T(l.x, l.xloc), price: l.y, text: l.text ?? '', color: NONE_COLOR, textColor: String(l.textcolor),
-      style: l.style as 'label_center' | 'label_left', size: l.size as PineSize,
+      style: l.style as 'label_center' | 'label_left', size: l.size as ScriptSize,
     })),
     tables,
   };

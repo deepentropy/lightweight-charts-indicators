@@ -39,7 +39,7 @@ import {
   resetDrawings, setDrawingBar, varDrawing,
   type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type Line, type Label, type Box,
 } from 'oakscriptjs';
-import type { LineDrawingData, BoxData, LabelData, LinefillData, PineSize } from '../types';
+import type { LineDrawingData, BoxData, LabelData, LinefillData, ScriptSize } from '../types';
 import { barInterval, barTime } from '../bar-time';
 import { periodStarts, chartTimeframe, sessionFlags } from '../anchor-period';
 import { mintickOf, type ChartContext } from '../chart-context';
@@ -197,8 +197,8 @@ export function calculate(
     throw new Error('Timeframe is too High! Please Reduce Timeframe to be Less-Than 1 Day.');
   }
   const useBias = cfg.useBias !== 'No Bias';
-  const sigSize = cfg.sigSize.toLowerCase() as PineSize;
-  const txtSize = cfg.txtSize.toLowerCase() as PineSize;
+  const sigSize = cfg.sigSize.toLowerCase() as ScriptSize;
+  const txtSize = cfg.txtSize.toLowerCase() as ScriptSize;
   const tPer = cfg.tPer * 0.01;
   const maLen = Math.trunc(cfg.maLen);
   const targetStyle = cfg.tStyle === '___' ? 'solid' : cfg.tStyle === '- - -' ? 'dashed' : 'dotted';
@@ -500,7 +500,7 @@ export function calculate(
   }));
   const labels: LabelData[] = label.all().map((l) => ({
     time: T(l.x), price: l.y, text: l.text ?? '', ...(l.tooltip !== undefined ? { tooltip: l.tooltip } : {}),
-    style: l.style as LabelData['style'], color: String(l.color), textColor: String(l.textcolor), size: l.size as PineSize,
+    style: l.style as LabelData['style'], color: String(l.color), textColor: String(l.textcolor), size: l.size as ScriptSize,
   }));
   // A linefill is drawn while its two lines live
   const linefills: LinefillData[] = [];

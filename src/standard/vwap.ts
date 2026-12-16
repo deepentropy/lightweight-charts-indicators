@@ -30,7 +30,7 @@
  * Reference: common definition, no single author.
  */
 
-import { barInterval, barTime, chartSessions, periodTime, time as pineTime, timeframe as pineTimeframe, type SessionContext, type FillData, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';
+import { barInterval, barTime, chartSessions, periodTime, time as scriptTime, timeframe as scriptTimeframe, type SessionContext, type FillData, type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType } from 'oakscriptjs';
 
 import { calendarOf, hasCalendar, periodStarts, chartTimeframe } from '../anchor-period';
 import { timezoneOf, type ChartContext } from '../chart-context';
@@ -171,7 +171,7 @@ function study(inputs: Partial<VWAPInputs>): BarStudy<VwapRun, Result> {
       const n = bars.length;
       const interval = barInterval(bars);
       const day = n > 0 && bars[0].time < 1e12 ? 86400 : 86400000;
-      const isDwm = c?.timeframe ? pineTimeframe.info(chartTimeframe(bars, c)).isdwm : interval >= day;
+      const isDwm = c?.timeframe ? scriptTimeframe.info(chartTimeframe(bars, c)).isdwm : interval >= day;
       hidden = cfg.hideOnDWM && isDwm;
       const s: VwapRun = {
         values: [[], [], [], [], [], [], []], points: offset === 0 ? [[], [], [], [], [], [], []] : [],
@@ -204,7 +204,7 @@ function study(inputs: Partial<VWAPInputs>): BarStudy<VwapRun, Result> {
         const change = i > 0 && key !== v.prevKey;
         v.prevKey = key;
         isNew = change;
-        const year = exchangeYear ? pineTime.year(d.getTime(), timezone) : d.getUTCFullYear();
+        const year = exchangeYear ? scriptTime.year(d.getTime(), timezone) : d.getUTCFullYear();
         if (anchor === 'Decade') isNew = change && year % 10 === 0;
         else if (anchor === 'Century') isNew = change && year % 100 === 0;
         // if na(src[1]) and not isEsdAnchor: isNewPeriod := true

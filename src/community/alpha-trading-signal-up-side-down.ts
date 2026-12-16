@@ -57,12 +57,12 @@ const GREEN = String(color.new(color.green, 0));
 const RED = String(color.new(color.red, 0));
 const WHITE = String(color.new(color.white, 0));
 /** Pine default plot colour (the OHLC4 plot has no colour) */
-const PINE_BLUE = '#2962FF';
+const DRAWING_BLUE = '#2962FF';
 
 export const plotConfig: PlotConfig[] = [
   { id: 'plot0', title: 'Up Trend', color: GREEN, lineWidth: 2, style: 'linebr' },
   { id: 'plot1', title: 'Down Trend', color: RED, lineWidth: 2, style: 'linebr' },
-  { id: 'plot2', title: 'OHLC4', color: PINE_BLUE, lineWidth: 1, style: 'circles' },
+  { id: 'plot2', title: 'OHLC4', color: DRAWING_BLUE, lineWidth: 1, style: 'circles' },
 ];
 
 export const metadata = {
@@ -172,7 +172,7 @@ function study(inputs: Partial<AlphaTradingSignalUpSideDownInputs>): BarStudy<Al
 
       s.plot0[i] = { time, value: trend === 1 ? u : NaN, color: GREEN };
       s.plot1[i] = { time, value: trend === 1 ? NaN : d, color: RED };
-      s.plot2[i] = { time, value: (b.open + b.high + b.low + b.close) / 4, color: PINE_BLUE };
+      s.plot2[i] = { time, value: (b.open + b.high + b.low + b.close) / 4, color: DRAWING_BLUE };
       // fill(mPlot, upPlot, color = highlighting ? trend == 1 ? color.green : color.white : color.white)
       s.upColors[i] = cfg.highlighting && trend === 1 ? GREEN : WHITE;
       // fill(mPlot, dnPlot, color = highlighting ? trend == -1 ? color.red : color.white : color.white)

@@ -17,7 +17,7 @@
  * Reference: mean synodic month (astronomy).
  */
 
-import { array, time as pineTime, periodClose, type SessionContext, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';
+import { array, time as scriptTime, periodClose, type SessionContext, type IndicatorResult, type InputConfig, type PlotConfig, type Bar } from 'oakscriptjs';
 import type { MarkerData, BgColorData, OutputDecl, OutputValues } from '../types';
 import type { ChartContext } from '../chart-context';
 import { chartTimeframe, hasCalendar } from '../anchor-period';
@@ -68,7 +68,7 @@ const isUtc = (timezone: string) => timezone === 'Etc/UTC' || timezone === 'UTC'
 /** year(time), month(time), dayofmonth(time) in the exchange time zone */
 function getYearMonthDay(timeMs: number, timezone: string): { year: number; month: number; day: number } {
   if (!isUtc(timezone)) {
-    return { year: pineTime.year(timeMs, timezone), month: pineTime.month(timeMs, timezone), day: pineTime.dayofmonth(timeMs, timezone) };
+    return { year: scriptTime.year(timeMs, timezone), month: scriptTime.month(timeMs, timezone), day: scriptTime.dayofmonth(timeMs, timezone) };
   }
   const d = new Date(timeMs);
   return { year: d.getUTCFullYear(), month: d.getUTCMonth() + 1, day: d.getUTCDate() };
@@ -120,7 +120,7 @@ function getUNIXTimeFromJD(julianDay: number, timezone: string): number {
   const _second = secondTotal % 60;
 
   // timestamp(_year, _month, _day, _hour, _minute, _second): a wall time of the exchange time zone
-  if (!isUtc(timezone)) return pineTime.timestamp(timezone, _year, _month, _day, _hour, _minute, _second);
+  if (!isUtc(timezone)) return scriptTime.timestamp(timezone, _year, _month, _day, _hour, _minute, _second);
   return Date.UTC(_year, _month - 1, _day, _hour, _minute, _second);
 }
 

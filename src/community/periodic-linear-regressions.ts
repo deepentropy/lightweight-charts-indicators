@@ -19,7 +19,7 @@
 
 import {
   array, color, line, resetDrawings, setDrawingBar, getSourceSeries,
-  type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType, type Line, type PineArray,
+  type IndicatorResult, type InputConfig, type PlotConfig, type Bar, type SourceType, type Line, type ScriptArray,
 } from 'oakscriptjs';
 import type { LineDrawingData, TableData } from '../types';
 import { barInterval, barTime } from '../bar-time';
@@ -134,8 +134,8 @@ export function calculate(
   let ln: Line | undefined;
   let lnU: Line | undefined;
   let lnD: Line | undefined;
-  const aX: PineArray<number> = array.new_float();
-  const aY: PineArray<number> = array.new_float();
+  const aX: ScriptArray<number> = array.new_float();
+  const aY: ScriptArray<number> = array.new_float();
   let Ex = 0;
   let Ey = 0;
   let Ex2 = 0;

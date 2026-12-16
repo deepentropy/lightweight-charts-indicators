@@ -21,7 +21,7 @@ import {
   ta, taStep, getSourceSeries, Series, math, color, timeframe, heikinAshi, mapToChart,
   type IndicatorResult, type InputConfig, type PlotConfig, type Bar,
 } from 'oakscriptjs';
-import type { MarkerData, PineSize } from '../types';
+import type { MarkerData, ScriptSize } from '../types';
 import { alertStates, type AlertConditionDecl, type AlertConditionState } from '../alert-states';
 import { chartTimeframe, higherTimeframeBars } from '../anchor-period';
 import type { ChartContext } from '../chart-context';
@@ -483,7 +483,7 @@ function study(inputs: Partial<MarketCipherBInputs>): BarStudy<McbRun, McbResult
       f[8]![i] = wtCross && wtCrossDown;
 
       // plotchar(..., location = location.absolute): the character at the price, on the bar (offset applied)
-      const char = (id: string, at: number, price: number, ch: string, css: string, size: PineSize): MarkerData =>
+      const char = (id: string, at: number, price: number, ch: string, css: string, size: ScriptSize): MarkerData =>
         ({ id, time: bars[at].time, position: 'atPriceMiddle', price, shape: 'circle', char: ch, color: css, size });
       let a: MarkerData[] | null = null;
       if (cfg.wtBuyShow && buySignal) (a ??= []).push(char('char4', i, -107, '·', buyCircle, 'small'));

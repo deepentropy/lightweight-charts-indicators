@@ -33,7 +33,7 @@ import {
   ta, color, Series, barInterval, barTime,
   type IndicatorResult, type InputConfig, type PlotConfig, type Bar,
 } from 'oakscriptjs';
-import type { AlertCall, BoxData, LabelData, LabelStyle, PineSize } from '../types';
+import type { AlertCall, BoxData, LabelData, LabelStyle, ScriptSize } from '../types';
 import { lastBarConfirmedOf, type ChartContext } from '../chart-context';
 import { alertStates, type AlertConditionDecl, type AlertConditionState } from '../alert-states';
 
@@ -369,7 +369,7 @@ export function calculate(
 
   const interval = barInterval(bars);
   const X = (index: number) => barTime(bars, index, interval);
-  const size: PineSize = cfg.labelSize;
+  const size: ScriptSize = cfg.labelSize;
   return {
     metadata: { title: metadata.title, shorttitle: metadata.shortTitle, overlay: metadata.overlay },
     plots: {},
